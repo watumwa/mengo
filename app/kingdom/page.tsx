@@ -74,7 +74,7 @@ export default function Kingdom() {
           <div className={styles.shell}>
             <div className={styles.heroBody}>
               <p className={styles.kicker}>THE KINGDOM OF BUGANDA</p>
-              <h1 id="kingdom-title">Rooted in heritage.<br /><em>Alive with purpose.</em></h1>
+              <h1 id="kingdom-title">The Kingdom<br /><em>of Buganda</em></h1>
               <p className={styles.heroText}>Explore Buganda through its history, traditional leadership, culture and the people who sustain its communities.</p>
               <div className={styles.heroActions}>
                 <Link href="/kingdom/history" className={styles.primaryAction}>Discover Our Heritage <ArrowRight size={17} aria-hidden="true" /></Link>
@@ -90,11 +90,11 @@ export default function Kingdom() {
             <div className={styles.introGrid} data-chamber-reveal>
               <div>
                 <p className={styles.sectionKicker}>THE HEART OF BUGANDA</p>
-                <h2 id="intro-title">A living Kingdom with a remarkable story.</h2>
+                <h2 id="intro-title">History, institutions and identity</h2>
               </div>
               <div className={styles.introText}>
                 <p>Buganda's identity can be seen in its institutions, its traditional counties, its language and its everyday cultural life. From Bulange in Mengo to gatherings across the Kingdom, these connections continue to shape communities.</p>
-                <p>Explore these stories through genuine photographs of places, people and activities — with a focus on what each image actually shows.</p>
+                <p>Its cultural heritage, traditional leadership and institutions remain central to community life.</p>
               </div>
             </div>
           </div>
@@ -104,7 +104,7 @@ export default function Kingdom() {
           <div className={styles.shell}>
             <div className={styles.discoverHeading}>
               <div><p className={styles.sectionKicker}>EXPLORE THE KINGDOM</p><h2 id="discover-title">Heritage, leadership and community life.</h2></div>
-              <p>Discover the places, institutions and experiences that tell Buganda's story.</p>
+              <p>Learn about the Kingdom's heritage, leadership and communities.</p>
             </div>
             <div className={styles.storyGrid}>
               {stories.map(story => (

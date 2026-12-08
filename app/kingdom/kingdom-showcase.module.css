@@ -79,3 +79,12 @@
   .storyCard:hover .readMore svg,.storyCard:focus-visible .readMore svg,
   .linkGrid>a:hover>svg:last-child,.linkGrid>a:focus-visible>svg:last-child{transform:none}
 }
+
+/* Board review: natural photography and aligned typography. */
+.heroShade { background: linear-gradient(90deg,rgba(0,0,0,.85),rgba(0,0,0,.64) 48%,rgba(0,0,0,.12)); }
+.intro h2,.discover h2,.community h2 { color: #0b2042; }
+.discover { background: #f7f6f2; }
+.storyCard { border-color: #d6dfe7; border-radius: 6px; box-shadow: none; }
+.storyCard:focus-visible,.primaryAction:focus-visible,.secondaryAction:focus-visible { outline: 3px solid #b99a55; outline-offset: 3px; }
+.primaryAction,.secondaryAction { min-height: 44px; }
+@media(max-width:480px) { .hero h1 { font-size: clamp(36px,9vw,45px); } .heroBody { padding-block: 64px 90px; } .heroActions { gap: 10px; } }

@@ -2,9 +2,9 @@ import { BlueprintPage } from "../../BlueprintPage";
 import { realPhotos } from "../../realPhotos";
 
 export default function CultureTourism() {
-  return <BlueprintPage presentation="feature"
+  return <BlueprintPage presentation="feature" kingdomTheme="culture"
     eyebrow="Culture & Tourism"
-    title="Discover Buganda's Cultural Heritage"
+    title="Culture & Tourism in Buganda"
     description="Historic places, traditional dress, crafts, language and ceremony are part of Buganda's living cultural landscape."
     image={realPhotos.culturalPerformance}
     imageCaption="Performers in traditional dress at a cultural gathering."
@@ -16,7 +16,7 @@ export default function CultureTourism() {
     ]} sections={[
   {
     "eyebrow": "Places and traditions",
-    "title": "A heritage worth exploring",
+    "title": "Historic places and living traditions",
     "text": "Buganda's cultural landscape includes important places such as Bulange and the Kasubi Tombs, alongside traditions sustained through community life.",
     "cards": [
       {
@@ -35,7 +35,7 @@ export default function CultureTourism() {
   },
   {
     "eyebrow": "Visiting respectfully",
-    "title": "People, places and context",
+    "title": "Visitor guidance",
     "text": "Cultural experiences are most meaningful when the people, places and traditions are represented accurately and respectfully.",
     "cards": [
       {

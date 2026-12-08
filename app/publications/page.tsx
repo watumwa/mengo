@@ -29,7 +29,7 @@ export default function Publications() {
   {
     "eyebrow": "Official resources",
     "title": "Published material",
-    "text": "Formal documents and reports should be obtained from their issuing organisations. This page does not currently offer an official downloadable publication library.",
+    "text": "Official downloadable reports are not currently available here. Obtain formal documents from the issuing organisation.",
     "cards": [
       {
         "title": "Source and context",

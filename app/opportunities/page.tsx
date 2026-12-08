@@ -24,7 +24,7 @@ export default function Opportunities(){
   },
   {
     "eyebrow": "Opportunity notices",
-    "title": "Check live availability",
+    "title": "Current opportunity notices",
     "text": "There are no independently verified live offers or tenders listed in this section at present. Confirm any specific commercial opportunity with the organisation issuing it.",
     "cards": [
       {

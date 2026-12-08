@@ -89,7 +89,7 @@ for (const [section, photos] of Object.entries(groups)) {
 // History and culture each need their own lead photograph.
 const history = read("app/kingdom/history/page.tsx");
 const culture = read("app/kingdom/culture-tourism/page.tsx");
-const heroPhoto = (source) => source.match(/\bimage=\{realPhotos\.([A-Za-z]\w*)\}/)?.[1];
+const heroPhoto = (source) => source.match(/\bimage=\{realPhotos\.([A-Za-z]\w*)\}/)?.[1] ?? source.match(/<ResponsivePhoto\s+photo=\{realPhotos\.([A-Za-z]\w*)\}[^>]*\bfetchPriority="high"/)?.[1];
 assert(heroPhoto(history) && heroPhoto(culture), "Missing Kingdom editorial hero");
 assert(heroPhoto(history) !== heroPhoto(culture), "Kingdom history and culture share the same hero");
 

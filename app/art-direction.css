@@ -1034,3 +1034,126 @@ main:not(.mc-nema-home):not(.business-directory-page) .connect-match-grid articl
     align-self: flex-start;
   }
 }
+
+
+/* Board review: shared public editorial finish. Keep page-specific layouts and authentic photographs. */
+:root {
+  --mc-board-navy: #0b2042;
+  --mc-board-ink: #182e49;
+  --mc-board-muted: #465b70;
+  --mc-board-paper: #f7f6f2;
+  --mc-board-rule: #d6dfe7;
+  --mc-board-gold: #b99a55;
+}
+.bp-header .bp-nav-wrap { background: var(--mc-board-navy); }
+.bp-header :is(.bp-nav-link,.bp-nav-trigger)[aria-current="page"]::after { opacity: 1; transform: scaleX(1); background: #f1d17b; }
+.bp-header .bp-search-button { min-width: 44px; min-height: 44px; }
+.bp-footer { background: var(--mc-board-navy); }
+.bp-editorial-page .bp-editorial-section { padding-block: clamp(48px,5.8vw,80px); }
+.bp-editorial-page .bp-editorial-section-soft { background: var(--mc-board-paper); }
+.bp-editorial-page .bp-editorial-section h2 { color: var(--mc-board-navy); font-size: clamp(30px,3.4vw,49px); line-height: 1.14; }
+.bp-editorial-page .bp-editorial-lead { color: var(--mc-board-muted); font-size: clamp(16px,1.3vw,18px); line-height: 1.75; }
+.bp-editorial-page .bp-editorial-card-grid article h3 { color: var(--mc-board-navy); overflow-wrap: anywhere; }
+.bp-editorial-page .bp-editorial-card-grid article p { color: var(--mc-board-muted); font-size: 15px; line-height: 1.7; }
+.bp-editorial-page:not(.bp-editorial--journal) .bp-editorial-card-grid article { border: 1px solid var(--mc-board-rule); border-radius: 6px; box-shadow: none; }
+.bp-editorial-page .bp-editorial-card-grid article a { gap: 8px; }
+.bp-editorial-page .bp-editorial-card-grid article a svg { margin-top: 0; flex-shrink: 0; }
+.bp-editorial-page .bp-editorial-media-card { border-radius: 6px; box-shadow: 0 8px 24px rgba(11,32,66,.08); }
+.bp-editorial-page .bp-editorial-media-meta { flex-wrap: wrap; }
+.bp-editorial-page .bp-editorial-media-meta figcaption { color: var(--mc-board-muted); font-size: 13px; }
+.bp-editorial-page .bp-editorial-cta { background: var(--mc-board-navy); padding-block: clamp(32px,5vw,60px); }
+.bp-editorial-page .bp-editorial-cta h2 { font-size: clamp(27px,3vw,42px); }
+.bp-editorial-page .bp-editorial-cta a { min-height: 44px; }
+.bp-membership-invitation { background: var(--mc-board-paper); padding-block: 28px; border-bottom: 1px solid var(--mc-board-rule); }
+.bp-membership-invitation > .bp-shell { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px; }
+.bp-membership-invitation h2 { margin: 0; color: var(--mc-board-navy); font: 700 clamp(22px,2.5vw,30px)/1.2 Georgia,serif; }
+.bp-membership-invitation p { margin: 8px 0 0; color: var(--mc-board-muted); font-size: 15px; line-height: 1.6; }
+.bp-membership-invitation a { display: inline-flex; align-items: center; justify-content: center; gap: 12px; min-height: 48px; padding: 12px 20px; color: white; background: var(--mc-board-navy); border-radius: 5px; font-weight: 700; }
+.bp-membership-invitation a:hover { background: #163d73; }
+.bp-editorial--feature .bp-membership-invitation + .bp-editorial-media { padding-top: 24px; }
+.bp-editorial--feature .bp-membership-invitation + .bp-editorial-media > .bp-shell { margin-top: 0; }
+@media(max-width:760px) {
+  .bp-editorial-page .bp-editorial-card-grid { grid-template-columns: minmax(0,1fr); }
+  .bp-editorial-page .bp-editorial-card-grid article:last-child:nth-child(odd) { grid-column: auto; }
+  .bp-editorial-page .bp-editorial-media-meta { align-items: flex-start; }
+  .bp-editorial-page .bp-editorial-media-meta .bp-source-link { white-space: normal; min-height: 44px; }
+  .bp-editorial-page .bp-editorial-cta a { white-space: normal; }
+}
+
+
+/* Board review — page families outside the shared BlueprintPage component. */
+.bp-header :is(.bp-nav-link,.bp-nav-trigger)[aria-current]::after { opacity: 1; transform: scaleX(1); }
+.bp-mega-links a[aria-current],.bp-mobile-nav a[aria-current] { background: #edf2f7; color: #0b2042; }
+.bp-utility-contact { color: inherit; font-size: 12px; text-decoration: underline; text-underline-offset: 3px; }
+.bp-footer-bottom { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; }
+.bp-footer-bottom a { color: inherit; }
+.mc-nema-home .mc-nema-hero::before { background-image: linear-gradient(90deg,rgba(0,0,0,.83),rgba(0,0,0,.55) 48%,rgba(0,0,0,.10)),url("https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Buganda_Court_Building1.jpg/1920px-Buganda_Court_Building1.jpg"); }
+.mc-nema-home .mc-nema-hero-copy .mc-nema-twezimbe { margin-block: 19px 9px; }
+.mc-nema-home .mc-nema-hero-summary { max-width: 560px; font-size: clamp(16px,1.3vw,18px); line-height: 1.65; }
+.mc-nema-home .mc-nema-hero-actions a { min-height: 48px; }
+.mc-nema-home .mc-nema-quick-grid a span { font-size: 14px; line-height: 1.65; }
+.mc-nema-home .mc-nema-role-grid a span { font-size: 14px; line-height: 1.65; }
+.mc-content-hub,.mc-dir { color: #182e49; background: #f7f6f2; }
+.mc-content-hub .mc-content-hero,.mc-dir .mc-dir-hero { background: #0b2042; }
+.mc-content-hub .mc-content-hero h1,.mc-dir .mc-dir-hero h1,.mc-board-strategy .connect-hero h1,.mcc-governance .connect-hero h1 { font-family: Georgia,"Times New Roman",serif; text-transform: none; text-wrap: balance; font-size: clamp(36px,4.5vw,62px); line-height: 1.12; }
+.mc-board-strategy .connect-hero,.mcc-governance .connect-hero { background: #0b2042; }
+.mc-content-hub .mc-content-card,.mc-content-hub .mc-content-feature,.mc-dir .mc-dir-empty,.mc-content-hub .mc-content-message { border-color: #d6dfe7; border-radius: 6px; box-shadow: none; }
+.mc-content-hub .mc-content-card h3,.mc-content-hub .mc-content-section-heading h2 { color: #0b2042; }
+.mc-content-hub .mc-content-card p:not(.mc-content-label) { color: #465b70; font-size: 15px; }
+.mc-content-hub .mc-content-label { color: #795b29; }
+.mc-content-hub .mc-content-search :is(input,button),.mc-dir .mc-dir-filters :is(input,select,button) { min-height: 44px; }
+.detail-editorial .detail-feature { min-width: 0; border-radius: 6px; }
+.detail-editorial .detail-feature p { font-size: 15px; line-height: 1.7; }
+.detail-editorial .detail-related-grid a { overflow-wrap: anywhere; }
+@media(max-width:760px) {
+  .mc-nema-home .mc-nema-hero::before { background-image: linear-gradient(90deg,rgba(0,0,0,.83),rgba(0,0,0,.52)),url("https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Buganda_Court_Building1.jpg/1920px-Buganda_Court_Building1.jpg"); }
+  .mc-content-hub .mc-content-section-heading { align-items: flex-start; flex-direction: column; }
+  .mc-content-hub .mc-content-search input { min-width: 0; max-width: 100%; }
+  .mc-content-hub .mc-content-card h3,.mc-dir h1 { overflow-wrap: anywhere; }
+}
+@media(max-width:420px) {
+  .bp-utility-contact { display: none; }
+  .mc-nema-home .mc-nema-hero-actions { align-items: stretch; flex-direction: column; }
+  .mc-nema-home .mc-nema-hero-actions a { justify-content: center; }
+}
+
+
+/* Kingdom editorial families: distinct visual treatments without changing factual content,
+   the existing photographic inventory or the interactive county explorer. */
+.bp-kingdom-breadcrumb { display:flex; align-items:center; flex-wrap:wrap; gap:9px; padding-block:17px; font-size:13px; color:#465b70; }
+.bp-kingdom-breadcrumb a { color:#0b2042; }
+.bp-kingdom-breadcrumb a:hover { text-decoration:underline; }
+.bp-editorial-page:is(.bp-kingdom-culture,.bp-kingdom-institutions,.bp-kingdom-development,.bp-kingdom-counties) .bp-page-hero {
+  background:#0b2042; min-height:0; padding-block:clamp(42px,5.5vw,76px);
+}
+.bp-editorial-page:is(.bp-kingdom-culture,.bp-kingdom-institutions,.bp-kingdom-development,.bp-kingdom-counties) .bp-page-hero::after { display:none; }
+.bp-editorial-page:is(.bp-kingdom-culture,.bp-kingdom-institutions,.bp-kingdom-development,.bp-kingdom-counties) .bp-page-hero h1 {
+  font-size:clamp(38px,5vw,64px); line-height:1.1; text-wrap:balance;
+}
+.bp-editorial-page.bp-kingdom-leadership .bp-page-hero--image {
+  background-image:linear-gradient(90deg,rgba(0,0,0,.88),rgba(0,0,0,.58) 55%,rgba(0,0,0,.16)),var(--bp-page-hero-image);
+  background-size:100% 100%,cover; background-position:center,var(--bp-page-hero-position);
+}
+.bp-editorial-page.bp-kingdom-leadership .bp-page-hero--image::after { display:none; }
+.bp-kingdom-leadership .bp-editorial-intro-split-media .bp-editorial-media-card img { object-fit:contain; aspect-ratio:4/5; max-height:540px; background:#f0ece5; }
+.bp-editorial-page.bp-kingdom-leadership .bp-editorial-card-grid article,
+.bp-editorial-page.bp-kingdom-institutions .bp-editorial-card-grid article { border:0; border-bottom:1px solid #d6dfe7; border-radius:0; background:transparent; box-shadow:none; }
+.bp-editorial-page.bp-kingdom-leadership .bp-editorial-card-grid article { border-left:3px solid #b99a55; }
+.bp-kingdom-culture .bp-editorial-media { padding-top:28px; }
+.bp-kingdom-culture .bp-editorial-media>.bp-shell { margin-top:0; }
+.bp-kingdom-culture .bp-editorial-media img { aspect-ratio:16/8; }
+.bp-kingdom-culture .bp-related-photo-grid figure { border-radius:4px; box-shadow:none; }
+.bp-editorial-page.bp-kingdom-institutions .bp-editorial-section:first-child .bp-editorial-card-grid { grid-template-columns:repeat(3,minmax(0,1fr)); }
+.bp-editorial-page.bp-kingdom-institutions .bp-editorial-section:first-child .bp-editorial-card-grid article:last-child:nth-child(odd) { grid-column:auto; }
+.bp-kingdom-development .bp-editorial-media { padding-top:30px; }
+.bp-kingdom-development .bp-editorial-media img { aspect-ratio:16/8; }
+.bp-kingdom-development .bp-related-photo-grid { background:transparent; }
+.bp-editorial-page.bp-kingdom-development .bp-editorial-card-grid article { border-bottom:2px solid #d6dfe7; }
+.bp-kingdom-counties .bp-editorial-section:first-child { padding-top:44px; }
+.bp-editorial-page.bp-kingdom-counties .bp-editorial-card-grid article { border-top:3px solid #b99a55; }
+@media(max-width:760px) {
+  .bp-editorial-page.bp-kingdom-institutions .bp-editorial-section:first-child .bp-editorial-card-grid { grid-template-columns:minmax(0,1fr); }
+  .bp-kingdom-culture .bp-editorial-media img,.bp-kingdom-development .bp-editorial-media img { aspect-ratio:4/3; }
+  .bp-editorial-page.bp-kingdom-leadership .bp-page-hero--image { background-image:linear-gradient(90deg,rgba(0,0,0,.85),rgba(0,0,0,.58)),var(--bp-page-hero-image); }
+  .bp-kingdom-leadership .bp-editorial-intro-split-media .bp-editorial-media-card img { max-height:420px; }
+}

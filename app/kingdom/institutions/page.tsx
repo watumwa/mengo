@@ -2,7 +2,7 @@ import { BlueprintPage } from "../../BlueprintPage";
 import { realPhotos } from "../../realPhotos";
 
 export default function Institutions() {
-  return <BlueprintPage presentation="split"
+  return <BlueprintPage presentation="split" kingdomTheme="institutions"
     eyebrow="Kingdom Institutions"
     title="Institutions & Community Life"
     description="Education, media, culture, enterprise and community organisations contribute in different ways to life across Buganda."
@@ -16,7 +16,7 @@ export default function Institutions() {
     ]} sections={[
   {
     "eyebrow": "Institutional landscape",
-    "title": "Different organisations, different roles",
+    "title": "Education, media and development",
     "text": "The Kingdom's wider institutional landscape includes cultural bodies and organisations active in education, communication, enterprise and social development.",
     "cards": [
       {
@@ -35,7 +35,7 @@ export default function Institutions() {
   },
   {
     "eyebrow": "Explore more",
-    "title": "Connecting institutions with enterprise",
+    "title": "Institutional and business connections",
     "text": "The Chamber focuses on commercial connections and support, while the Kingdom's cultural and other institutions retain their distinct responsibilities.",
     "cards": [
       {

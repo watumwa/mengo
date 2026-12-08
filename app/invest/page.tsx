@@ -5,7 +5,7 @@ export default function Invest(){
  return <BlueprintPage presentation="feature" eyebrow="Trade & Investment" title="Explore Investment Potential in Buganda" description="Understand the sectors, partnerships and enterprise opportunities that can support long-term economic growth." image={realPhotos.coffeeProducts} imageCaption="Value-added coffee products from Mwanyi Terimba." gallery={[{ photo: realPhotos.coffeeContainer, label: "Coffee prepared for regional and international markets" }, { photo: realPhotos.enterpriseGroup, label: "Enterprise team outside Rexba Ltd" }]} sections={[
   {
     "eyebrow": "Investment landscape",
-    "title": "Where enterprise meets opportunity",
+    "title": "Investment sectors",
     "text": "The region's economic activity spans agriculture, processing, trade, logistics, tourism, industry, services and technology.",
     "cards": [
       {
@@ -28,7 +28,7 @@ export default function Invest(){
   },
   {
     "eyebrow": "Responsible engagement",
-    "title": "Explore before committing",
+    "title": "Investment due diligence",
     "text": "The Chamber seeks to support business linkages and informed investment conversations. Named projects, financial returns and offers must be confirmed with their promoters and the appropriate authorities.",
     "cards": [
       {
