@@ -687,3 +687,6 @@
   .mc-about-v2 .mc-about-v2-section-nav-inner,
   .mc-about-v2 .mc-about-v2-priority-tabs { scroll-behavior: auto; }
 }
+
+/* Board review: match the shared institutional palette. */
+.mc-about-v2 { --about-navy: #0b2042; --about-ink: #182e49; --about-muted: #465b70; --about-gold: #b99a55; --about-ivory: #f7f6f2; --about-line: #d6dfe7; }

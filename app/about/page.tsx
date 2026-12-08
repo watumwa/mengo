@@ -74,7 +74,7 @@ export default function About() {
             <div className="mc-about-v2-hero-grid">
               <div className="mc-about-v2-hero-copy">
                 <p className="mc-about-v2-kicker">Mengo Chamber of Commerce Limited</p>
-                <h1>A Chamber built around business.</h1>
+                <h1>About Mengo Chamber</h1>
                 <p className="mc-about-v2-hero-lead">
                   Bringing businesses, institutions and partners together to strengthen trade,
                   investment and livelihoods across Buganda and beyond.

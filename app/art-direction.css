@@ -1079,3 +1079,40 @@ main:not(.mc-nema-home):not(.business-directory-page) .connect-match-grid articl
   .bp-editorial-page .bp-editorial-media-meta .bp-source-link { white-space: normal; min-height: 44px; }
   .bp-editorial-page .bp-editorial-cta a { white-space: normal; }
 }
+
+
+/* Board review — page families outside the shared BlueprintPage component. */
+.bp-header :is(.bp-nav-link,.bp-nav-trigger)[aria-current]::after { opacity: 1; transform: scaleX(1); }
+.bp-mega-links a[aria-current],.bp-mobile-nav a[aria-current] { background: #edf2f7; color: #0b2042; }
+.bp-utility-contact { color: inherit; font-size: 12px; text-decoration: underline; text-underline-offset: 3px; }
+.bp-footer-bottom { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; }
+.bp-footer-bottom a { color: inherit; }
+.mc-nema-home .mc-nema-hero::before { background-image: linear-gradient(90deg,rgba(0,0,0,.83),rgba(0,0,0,.55) 48%,rgba(0,0,0,.10)),url("https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Buganda_Court_Building1.jpg/1920px-Buganda_Court_Building1.jpg"); }
+.mc-nema-home .mc-nema-hero-copy .mc-nema-twezimbe { margin-block: 19px 9px; }
+.mc-nema-home .mc-nema-hero-summary { max-width: 560px; font-size: clamp(16px,1.3vw,18px); line-height: 1.65; }
+.mc-nema-home .mc-nema-hero-actions a { min-height: 48px; }
+.mc-nema-home .mc-nema-quick-grid a span { font-size: 14px; line-height: 1.65; }
+.mc-nema-home .mc-nema-role-grid a span { font-size: 14px; line-height: 1.65; }
+.mc-content-hub,.mc-dir { color: #182e49; background: #f7f6f2; }
+.mc-content-hub .mc-content-hero,.mc-dir .mc-dir-hero { background: #0b2042; }
+.mc-content-hub .mc-content-hero h1,.mc-dir .mc-dir-hero h1,.mc-board-strategy .connect-hero h1,.mcc-governance .connect-hero h1 { font-family: Georgia,"Times New Roman",serif; text-transform: none; text-wrap: balance; font-size: clamp(36px,4.5vw,62px); line-height: 1.12; }
+.mc-board-strategy .connect-hero,.mcc-governance .connect-hero { background: #0b2042; }
+.mc-content-hub .mc-content-card,.mc-content-hub .mc-content-feature,.mc-dir .mc-dir-empty,.mc-content-hub .mc-content-message { border-color: #d6dfe7; border-radius: 6px; box-shadow: none; }
+.mc-content-hub .mc-content-card h3,.mc-content-hub .mc-content-section-heading h2 { color: #0b2042; }
+.mc-content-hub .mc-content-card p:not(.mc-content-label) { color: #465b70; font-size: 15px; }
+.mc-content-hub .mc-content-label { color: #795b29; }
+.mc-content-hub .mc-content-search :is(input,button),.mc-dir .mc-dir-filters :is(input,select,button) { min-height: 44px; }
+.detail-editorial .detail-feature { min-width: 0; border-radius: 6px; }
+.detail-editorial .detail-feature p { font-size: 15px; line-height: 1.7; }
+.detail-editorial .detail-related-grid a { overflow-wrap: anywhere; }
+@media(max-width:760px) {
+  .mc-nema-home .mc-nema-hero::before { background-image: linear-gradient(90deg,rgba(0,0,0,.83),rgba(0,0,0,.52)),url("https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Buganda_Court_Building1.jpg/1920px-Buganda_Court_Building1.jpg"); }
+  .mc-content-hub .mc-content-section-heading { align-items: flex-start; flex-direction: column; }
+  .mc-content-hub .mc-content-search input { min-width: 0; max-width: 100%; }
+  .mc-content-hub .mc-content-card h3,.mc-dir h1 { overflow-wrap: anywhere; }
+}
+@media(max-width:420px) {
+  .bp-utility-contact { display: none; }
+  .mc-nema-home .mc-nema-hero-actions { align-items: stretch; flex-direction: column; }
+  .mc-nema-home .mc-nema-hero-actions a { justify-content: center; }
+}
