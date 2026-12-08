@@ -1,188 +1,84 @@
+import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowRight, ArrowUpRight } from "lucide-react";
-import { Shell } from "../../components";
 import Image from "next/image";
+import { ArrowRight, ArrowUpRight, UserRound } from "lucide-react";
+import { Shell } from "../../components";
+import { ResponsivePhoto } from "../../ResponsivePhoto";
 import { realPhotos, type ChamberPhoto } from "../../realPhotos";
 import "./leadership.css";
 
-type Leader = {
-  name: string;
-  role: string;
-  photo?: ChamberPhoto;
-  affiliation?: string;
-};
+type Leader = { name: string; role: string; photo?: ChamberPhoto; affiliation?: string };
 
-const chair: Leader = {
-  name: "Omuk. John Fred Freeman Kiyimba",
-  role: "Chairman",
-  photo: realPhotos.chamberChairKiyimba,
-};
-
-const vice: Leader = {
-  name: "Owek. Steven Kayiwa",
-  role: "Vice Chairman",
-  photo: realPhotos.chamberViceChairKayiwa,
-};
-
+const chair: Leader = { name: "Omuk. John Fred Freeman Kiyimba", role: "Chairman", photo: realPhotos.chamberChairKiyimba };
+const vice: Leader = { name: "Owek. Steven Kayiwa", role: "Vice Chairman", photo: realPhotos.chamberViceChairKayiwa };
 const members: Leader[] = [
-  { name: "Omuk. Sarah Kironde Ssemanda", role: "Member", photo: realPhotos.chamberMemberSarahSsemanda },
-  { name: "Owek. Ritah Namyalo Waggwa", role: "Member" },
-  { name: "Omuk. Robert Nsereko", role: "Member" },
-  { name: "Muk. Mugere Musa", role: "Member", photo: realPhotos.chamberMemberMusaMugere },
-  { name: "Francis Asisi Kimbowa", role: "Secretary", affiliation: "Buganda Royal Law Chambers" },
+  { name: "Omuk. Sarah Kironde Ssemanda", role: "Board Member", photo: realPhotos.chamberMemberSarahSsemanda },
+  { name: "Owek. Ritah Namyalo Waggwa", role: "Board Member" },
+  { name: "Omuk. Robert Nsereko", role: "Board Member" },
+  { name: "Muk. Mugere Musa", role: "Board Member", photo: realPhotos.chamberMemberMusaMugere },
 ];
+const secretary: Leader = { name: "Francis Asisi Kimbowa", role: "Secretary", affiliation: "Buganda Royal Law Chambers" };
 
-function Portrait({
-  leader,
-  sizes,
-  featured = false,
-}: {
-  leader: Leader;
-  sizes: string;
-  featured?: boolean;
-}) {
-  if (!leader.photo) return null;
-
-  return (
-    <figure className={"mcl-portrait" + (featured ? " mcl-portrait--leader" : " mcl-portrait--member")}>
-      <Image
-        src={leader.photo.src}
-        alt={leader.photo.alt}
-        fill
-        sizes={sizes}
-        quality={90}
-        priority={featured && leader.role === "Chairman"}
-        style={{ objectFit: "cover", objectPosition: "center 6%" }}
-      />
-    </figure>
-  );
+function Portrait({ leader, featured = false }: { leader: Leader; featured?: boolean }) {
+  if (!leader.photo) return <div className="mcl-portrait mcl-portrait--missing"><UserRound size={38} strokeWidth={1.15} aria-hidden="true"/><span>Portrait unavailable</span></div>;
+  return <figure className="mcl-portrait">
+    <Image src={leader.photo.src} alt={leader.photo.alt} fill
+      sizes={featured ? "(max-width: 680px) 42vw, (max-width: 1050px) 25vw, 245px" : "(max-width: 520px) 40vw, (max-width: 900px) 45vw, 280px"}
+      quality={90} priority={featured && leader.role === "Chairman"}
+      style={{ objectFit: "contain", objectPosition: "center" }} />
+  </figure>;
 }
 
-function LeadershipProfile({ leader, rank }: { leader: Leader; rank: "chair" | "vice" }) {
-  return (
-    <article className={"mcl-leader mcl-leader--" + rank}>
-      <Portrait leader={leader} featured sizes="(max-width: 520px) 38vw, (max-width: 700px) 36vw, 205px" />
-      <div className="mcl-leader-copy">
-        <p className="mcl-position">{leader.role}</p>
-        <h3>{leader.name}</h3>
-        <p className="mcl-affiliation">Mengo Chamber of Commerce Limited</p>
-      </div>
-    </article>
-  );
+function Profile({ leader, featured = false }: { leader: Leader; featured?: boolean }) {
+  return <article className={"mcl-profile" + (featured ? " mcl-profile--featured" : "")}>
+    <Portrait leader={leader} featured={featured}/>
+    <div className="mcl-profile-copy">
+      <p className="mcl-position">{leader.role}</p>
+      <h3>{leader.name}</h3>
+      {featured && <p className="mcl-affiliation">Mengo Chamber of Commerce Limited</p>}
+    </div>
+  </article>;
 }
 
-function BoardProfile({ leader }: { leader: Leader }) {
-  return (
-    <article className={"mcl-member" + (leader.photo ? " mcl-member--photo" : " mcl-member--text")}>
-      {leader.photo ? (
-        <Portrait leader={leader} sizes="(max-width: 520px) 38vw, (max-width: 980px) 46vw, 380px" />
-      ) : (
-        <div className="mcl-member-type" aria-hidden="true">Mengo Chamber of Commerce</div>
-      )}
-      <div className="mcl-member-info">
-        <p className="mcl-position">{leader.role}</p>
-        <h3>{leader.name}</h3>
-        {leader.affiliation && <p className="mcl-affiliation">{leader.affiliation}</p>}
-      </div>
-    </article>
-  );
-}
-
-export const metadata = {
-  title: "Our Leadership | Mengo Chamber of Commerce Limited",
-  description: "Meet the Chairman, Vice Chairman and Board members of Mengo Chamber of Commerce Limited.",
+export const metadata: Metadata = {
+  title: "Leadership & Governance | Mengo Chamber of Commerce Limited",
+  description: "Meet the Chairman, Vice Chairman, Board members and Secretary of Mengo Chamber of Commerce Limited.",
 };
 
 export default function Leadership() {
-  return (
-    <Shell>
-      <main className="mcl-page">
-        <header className="mcl-intro">
-          <div className="bp-shell">
-            <nav className="mcl-breadcrumb" aria-label="Breadcrumb">
-              <Link href="/">Home</Link>
-              <span aria-hidden="true">/</span>
-              <Link href="/about">About the Chamber</Link>
-              <span aria-hidden="true">/</span>
-              <span aria-current="page">Leadership</span>
-            </nav>
-            <div className="mcl-intro-grid">
-              <div>
-                <p className="mcl-eyebrow">Mengo Chamber of Commerce Limited</p>
-                <h1>Our leadership</h1>
-              </div>
-              <p>
-                Meet the Chairman, Vice Chairman and members of the Chamber's Board.
-              </p>
-            </div>
-          </div>
-        </header>
+  return <Shell>
+    <main className="mcl-page">
+      <header className="mcl-intro"><div className="bp-shell">
+        <nav className="mcl-breadcrumb" aria-label="Breadcrumb"><Link href="/">Home</Link><span aria-hidden="true">/</span><Link href="/about">Chamber</Link><span aria-hidden="true">/</span><span aria-current="page">Leadership</span></nav>
+        <div className="mcl-intro-grid">
+          <div><p className="mcl-eyebrow">Mengo Chamber of Commerce Limited</p><h1>Leadership &amp; Governance</h1><div className="mcl-accent" aria-hidden="true"/></div>
+          <p>Meet the leaders of the Chamber, bringing together strategic oversight, accountability and a commitment to enterprise development.</p>
+        </div>
+      </div></header>
 
-        <section className="mcl-structure" aria-labelledby="mcl-structure-title">
-          <div className="bp-shell">
-            <div className="mcl-structure-heading">
-              <p className="mcl-eyebrow">Chamber leadership</p>
-              <h2 id="mcl-structure-title">Chairman and Vice Chairman</h2>
-              <p className="mcl-structure-note">
-                Profiles are grouped by published position, not formal reporting relationships.
-              </p>
-            </div>
+      <section className="mcl-structure" aria-labelledby="mcl-executive-title"><div className="bp-shell">
+        <div className="mcl-section-heading"><p className="mcl-eyebrow">Board leadership</p><h2 id="mcl-executive-title">Chairman &amp; Vice Chairman</h2></div>
+        <div className="mcl-executive-grid"><Profile leader={chair} featured/><Profile leader={vice} featured/></div>
+      </div></section>
 
-            <div className="mcl-org-chart">
-              <div className="mcl-level mcl-level--chair">
-                <LeadershipProfile leader={chair} rank="chair" />
-              </div>
-
-              
-
-              <div className="mcl-level mcl-level--vice">
-                <LeadershipProfile leader={vice} rank="vice" />
-              </div>
-
-              <div className="mcl-board-heading">
-                <span className="mcl-board-rule" aria-hidden="true" />
-                <div>
-                  <p className="mcl-eyebrow">Board of Directors</p>
-                  <h2 id="mcl-board-title">Board members</h2>
-                </div>
-                <span className="mcl-board-rule" aria-hidden="true" />
-              </div>
-
-              
-
-              <div className="mcl-member-grid" aria-labelledby="mcl-board-title">
-                {members.map((leader) => (
-                  <BoardProfile key={leader.name} leader={leader} />
-                ))}
-              </div>
-            </div>
-          </div>
+      <section className="mcl-board" aria-labelledby="mcl-board-title"><div className="bp-shell">
+        <div className="mcl-section-heading"><p className="mcl-eyebrow">Governance &amp; stewardship</p><h2 id="mcl-board-title">Board members</h2></div>
+        <div className="mcl-member-grid">{members.map(leader => <Profile key={leader.name} leader={leader}/>)}</div>
+        <section className="mcl-secretary" aria-labelledby="mcl-secretary-title">
+          <div><p className="mcl-eyebrow">Board administration</p><h2 id="mcl-secretary-title">Board Secretary</h2></div>
+          <article className="mcl-secretary-profile"><div className="mcl-secretary-symbol" aria-hidden="true"><UserRound size={30} strokeWidth={1.25}/></div><div><p className="mcl-position">{secretary.role}</p><h3>{secretary.name}</h3><p className="mcl-affiliation">{secretary.affiliation}</p></div></article>
         </section>
+      </div></section>
 
-        <section className="mcl-governance" aria-labelledby="mcl-governance-title">
-          <div className="bp-shell mcl-governance-grid">
-            <div>
-              <p className="mcl-eyebrow">Governance and enquiries</p>
-              <h2 id="mcl-governance-title">More about the Chamber</h2>
-            </div>
-            <div>
-              <p>
-                Explore the Chamber's governance information or contact its
-                office for verified leadership and institutional enquiries.
-                Additional official portraits and profiles can be added as they become available.
-              </p>
-              <div className="mcl-governance-links">
-                <Link href="/governance">
-                  Governance &amp; accountability <ArrowUpRight size={16} aria-hidden="true" />
-                </Link>
-                <Link href="/contact">
-                  Contact the Chamber <ArrowRight size={16} aria-hidden="true" />
-                </Link>
-              </div>
-            </div>
-          </div>
-        </section>
-      </main>
-    </Shell>
-  );
+      <section className="mcl-inauguration" aria-labelledby="mcl-inauguration-title"><div className="bp-shell mcl-story-grid">
+        <figure className="mcl-group-photo"><ResponsivePhoto photo={realPhotos.chamberInauguration} width={1000} height={650} sizes="(max-width:760px) 100vw, 58vw"/><figcaption>Group photograph from the inauguration of Mengo Chamber of Commerce Limited.</figcaption></figure>
+        <div><p className="mcl-eyebrow">Mengo Chamber of Commerce</p><h2 id="mcl-inauguration-title">Building the Chamber together</h2><p>Explore the Chamber’s mandate, values and approach to connecting enterprises and supporting business growth.</p><Link className="mcl-text-link" href="/about">Our story &amp; mandate <ArrowRight size={16} aria-hidden="true"/></Link></div>
+      </div></section>
+
+      <section className="mcl-governance" aria-labelledby="mcl-governance-title"><div className="bp-shell mcl-governance-grid">
+        <div><p className="mcl-eyebrow">Institutional accountability</p><h2 id="mcl-governance-title">Corporate governance</h2><p>Learn more about the Chamber’s governance framework and contact its office for institutional enquiries.</p></div>
+        <div className="mcl-governance-links"><Link href="/governance">Governance &amp; accountability <ArrowUpRight size={18} aria-hidden="true"/></Link><Link href="/contact">Contact the Chamber <ArrowRight size={18} aria-hidden="true"/></Link></div>
+      </div></section>
+    </main>
+  </Shell>;
 }
