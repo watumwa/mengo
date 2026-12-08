@@ -22,7 +22,7 @@ const secretary: Leader = { name: "Francis Asisi Kimbowa", role: "Secretary", af
 function Portrait({ leader, featured = false }: { leader: Leader; featured?: boolean }) {
   if (!leader.photo) return <div className="mcl-portrait mcl-portrait--missing"><UserRound size={38} strokeWidth={1.15} aria-hidden="true"/><span>Portrait unavailable</span></div>;
   return <figure className="mcl-portrait">
-    <Image src={leader.photo.src} alt={leader.photo.alt} fill
+    <Image src={leader.photo.src.replace(/\.(jpg|webp)$/, "-white.svg")} alt={leader.photo.alt} fill unoptimized
       sizes={featured ? "(max-width: 680px) 42vw, (max-width: 1050px) 25vw, 245px" : "(max-width: 520px) 40vw, (max-width: 900px) 45vw, 280px"}
       quality={90} priority={featured && leader.role === "Chairman"}
       style={{ objectFit: "contain", objectPosition: "center", backgroundColor: "#ffffff" }} />
