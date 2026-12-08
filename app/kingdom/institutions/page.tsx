@@ -31,7 +31,7 @@ export default function Institutions() {
       },
       {
         "title": "Media and communication",
-        "text": "CBS 88.8 FM Ey’Obujjajja, CBS 89.2 FM Emmanduso, BBS Terefayina, BBS Media Lab, K2 Telecom and the Buganda Media Centre.",
+        "text": "CBS 88.8 FM Ey’Obujjajja, CBS 89.2 FM Emmanduso, BBS Terefayina, BBS Media Lab, K2 Telecom, Gambuuze Online and the Buganda Media Centre.",
         "href": "/kingdom/institutions#media-institutions"
       },
       {

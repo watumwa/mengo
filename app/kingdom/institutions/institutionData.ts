@@ -163,6 +163,15 @@ export const institutions = [
     "source": "https://buganda.or.ug/ministry/ministule-yamawulire-okukunga-abantu-era-omwogezi-wobwakabaka/"
   },
   {
+    "name": "Gambuuze Online",
+    "category": "Media & technology",
+    "relationship": "Kingdom agency",
+    "location": "Mengo, Kampala",
+    "description": "Luganda-language digital news and publishing outlet covering Kingdom affairs, culture, business, sport and public interest stories.",
+    "website": "https://gambuuze.ug/",
+    "source": "https://buganda.or.ug/ministry/ministule-yamawulire-okukunga-abantu-era-omwogezi-wobwakabaka/"
+  },
+  {
     "name": "Kabaka Foundation",
     "category": "Culture & development",
     "relationship": "Kingdom agency",

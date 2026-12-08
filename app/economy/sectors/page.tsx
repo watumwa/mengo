@@ -30,7 +30,7 @@ export default function EconomySectors() {
       },
       {
         "title": "Media & ICT",
-        "text": "Radio (CBS 88.8 and 89.2 FM), television (BBS Terefayina), media production, telecommunications (K2 Telecom), digital publishing and official Kingdom communications.",
+        "text": "Radio (CBS 88.8 and 89.2 FM), television (BBS Terefayina), media production, telecommunications (K2 Telecom), digital publishing (Gambuuze Online) and official Kingdom communications.",
         "href": "/kingdom/institutions#media-institutions"
       },
       {

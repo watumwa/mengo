@@ -18,9 +18,9 @@ const icons = { Schools: BookOpen, "Higher education": GraduationCap, "Education
 function InstitutionImage({ photo }: { photo: InstitutionPhoto }) {
   const [failed, setFailed] = useState(false);
   if (failed) return null;
-  return <figure className={styles.photo}>
+  return <figure className={`${styles.photo}${photo.fit === "contain" ? " "+styles.photoContain : ""}`}>
     <img src={photo.src} alt={photo.alt} width={960} height={640} loading="lazy" decoding="async" referrerPolicy="no-referrer" onError={()=>setFailed(true)} />
-    <figcaption>{photo.source ? <a href={photo.source} target="_blank" rel="noopener noreferrer">{photo.credit}</a> : photo.credit}{photo.license && <> · <a href={photo.license} target="_blank" rel="noopener noreferrer">Licence</a> · fitted to frame</>}</figcaption>
+    <figcaption>{photo.alt}. {photo.source ? <a href={photo.source} target="_blank" rel="noopener noreferrer">{photo.credit}</a> : photo.credit}{photo.license && <> · <a href={photo.license} target="_blank" rel="noopener noreferrer">Licence</a> · fitted to frame</>}</figcaption>
   </figure>;
 }
 

@@ -18,8 +18,8 @@ export const mediaDetails: Record<string, {title:string; text:string; href:strin
     {
       "title": "Television & digital broadcasting",
       "text": "News, entertainment, culture and education across television and digital platforms.",
-      "href": "https://bbstv.ug/",
-      "linkLabel": "Watch and explore BBS"
+      "href": "https://bbstv.ug/live/",
+      "linkLabel": "Watch BBS live"
     },
     {
       "title": "BBS Media Lab",
