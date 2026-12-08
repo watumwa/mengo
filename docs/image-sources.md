@@ -27,3 +27,6 @@ The directory uses the Buganda Heritage and Tourism Board, Kabaka Foundation's s
 - Ssezibwa Falls: [Ssezibwa Falls, Mukono District, Uganda.jpg](https://commons.wikimedia.org/wiki/File:Ssezibwa_Falls%2C_Mukono_District%2C_Uganda.jpg), Ssemmanda will, CC BY-SA 4.0.
 - Katereke Prison Ditch: [Kalema's Komera katereke prison ditch in Nsangi, Uganda.jpg](https://commons.wikimedia.org/wiki/File:Kalema's_Komera_katereke_prison_ditch_in_Nsangi%2C_Uganda.jpg), Jim Joel, CC BY-SA 4.0.
 Sites without verified photo permissions use text and official source links, pending suitable images. Confirm access and photo permissions with custodians.
+
+## Schools and Kingdom institutions
+The institution directory uses neutral sector icons and retains the existing contextual photographs on the page. Individual campus photography and institutional logos were not imported from third-party websites without permission. Directory information is based on the Kingdom agency list, BICUL subsidiaries and official Kingdom secondary school and KEF reports. KEF participation is not presented as legal ownership or a current funding guarantee.
