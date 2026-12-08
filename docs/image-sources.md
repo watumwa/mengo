@@ -16,3 +16,14 @@ The site uses **authentic documentary photographs** with accurate, subject-speci
 3. The About page prioritises an actual Chamber image. Trading, agriculture, heritage, education and community pages use photographs matching their own topic.
 4. Reuse is acceptable where the same story is shown in a preview and full article, or when a photograph genuinely illustrates two separate pieces of content. Do not repeatedly use a small selection when better originals are available.
 5. Add new photographs in `public/images/client/` and register their source, factual alt text and preferred crop in `app/realPhotos.ts`. Avoid generic stock or AI-generated substitutes when the client has supplied an appropriate original.
+
+## Heritage destination directory
+The directory uses the Buganda Heritage and Tourism Board, Kabaka Foundation's seven Kabaka’s Trail sites, the official Kingdom royal tombs page, KCCA tourism portal and UNESCO. It is a curated directory, not an exhaustive inventory of every sacred site. New external Commons images are credited on each card, linked to their original file and licence. Images are fitted to frames; no unlicensed stock is used.
+- Kabaka’s Lake (Ennyanja ya Kabaka): [Kabaka's Lake 2.jpg](https://commons.wikimedia.org/wiki/File:Kabaka's_Lake_2.jpg), Kateregga1, CC BY-SA 4.0.
+- Kasubi Royal Tombs: [Royal Kasubi tombs in Kampala.jpg](https://commons.wikimedia.org/wiki/File:Royal_Kasubi_tombs_in_Kampala.jpg), Samson Ssemakadde, CC0 1.0.
+- Lubiri & Twekobe Palace: [Twekobe.jpg](https://commons.wikimedia.org/wiki/File:Twekobe.jpg), Kateregga1, CC BY-SA 4.0.
+- Bulange: [Bulange Mengo.jpg](https://commons.wikimedia.org/wiki/File:Bulange_Mengo.jpg), Alvinategyeka, CC BY-SA 4.0.
+- Wamala Royal Tombs: [Wamala's tombs.jpg](https://commons.wikimedia.org/wiki/File:Wamala's_tombs.jpg), Kateregga1, CC BY-SA 4.0.
+- Ssezibwa Falls: [Ssezibwa Falls, Mukono District, Uganda.jpg](https://commons.wikimedia.org/wiki/File:Ssezibwa_Falls%2C_Mukono_District%2C_Uganda.jpg), Ssemmanda will, CC BY-SA 4.0.
+- Katereke Prison Ditch: [Kalema's Komera katereke prison ditch in Nsangi, Uganda.jpg](https://commons.wikimedia.org/wiki/File:Kalema's_Komera_katereke_prison_ditch_in_Nsangi%2C_Uganda.jpg), Jim Joel, CC BY-SA 4.0.
+Sites without verified photo permissions use text and official source links, pending suitable images. Confirm access and photo permissions with custodians.

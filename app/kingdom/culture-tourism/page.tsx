@@ -1,11 +1,13 @@
 import { BlueprintPage } from "../../BlueprintPage";
 import { realPhotos } from "../../realPhotos";
+import { HeritageDestinations } from "./HeritageDestinations";
 
 export default function CultureTourism() {
   return <BlueprintPage presentation="feature" kingdomTheme="culture"
     eyebrow="Culture & Tourism"
-    title="Culture & Tourism in Buganda"
-    description="Historic places, traditional dress, crafts, language and ceremony are part of Buganda's living cultural landscape."
+    title="Discover Buganda’s Heritage & Tourism"
+    description="Discover royal palaces, Kabaka’s Lake, sacred tombs, coronation grounds, waterfalls and the living traditions of the Kingdom."
+    feature={<HeritageDestinations />}
     image={realPhotos.culturalPerformance}
     imageCaption="Performers in traditional dress at a cultural gathering."
     source={{"label":"Visit the official Kingdom website","href":"https://buganda.or.ug/"}}

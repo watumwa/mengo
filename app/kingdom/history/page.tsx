@@ -79,7 +79,7 @@ export default function KingdomHistory() {
                 <figure><ResponsivePhoto photo={realPhotos.heritage} width={800} height={550} sizes="(max-width:760px) 100vw, 50vw" /><figcaption>Clan heads at Bulange, Mengo · Samson Ssemakadde, CC0.</figcaption></figure>
                 <h3>Clans and cultural identity</h3>
                 <p>Clan affiliations, Luganda and shared traditions remain important parts of community identity.</p>
-                <Link className={styles.textLink} href="/kingdom/culture-tourism">Culture &amp; tourism <ArrowRight size={16} aria-hidden="true" /></Link>
+                <Link className={styles.textLink} href="/kingdom/culture-tourism#heritage-destinations">Explore heritage destinations <ArrowRight size={16} aria-hidden="true" /></Link>
               </article>
               <article>
                 <figure><ResponsivePhoto photo={realPhotos.lukiikoSession} width={800} height={550} sizes="(max-width:760px) 100vw, 50vw" /><figcaption>A formal session of the Buganda Lukiiko.</figcaption></figure>
