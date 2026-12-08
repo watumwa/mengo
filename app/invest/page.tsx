@@ -10,7 +10,8 @@ export default function Invest(){
     "cards": [
       {
         "title": "Agriculture & value addition",
-        "text": "Processing, storage, quality improvement and routes to market."
+        "text": "Opportunities in crop production, storage, agricultural processing, livestock and fisheries value chains.",
+        "href": "/economy/sectors#agriculture"
       },
       {
         "title": "Manufacturing & industry",

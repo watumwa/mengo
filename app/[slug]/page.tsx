@@ -311,7 +311,7 @@ const legacyRoutes: Record<string,string> = {
  "media-gallery":"/insights",
  "news":"/insights",
  "entrepreneurship":"/services",
- "agriculture":"/economy/sectors",
+ "agriculture":"/economy/sectors#agriculture",
  "arbitration":"/services",
  "research":"/intelligence",
  "market-intelligence":"/intelligence",

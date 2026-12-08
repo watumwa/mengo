@@ -11,7 +11,8 @@ export default function Economy() {
     "cards": [
       {
         "title": "Agriculture & agribusiness",
-        "text": "Farming, processing, storage and the movement of produce to markets."
+        "text": "Coffee, food crops, livestock, fisheries and agricultural value chains from production to market.",
+        "href": "/economy/sectors#agriculture"
       },
       {
         "title": "Trade & services",

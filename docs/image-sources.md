@@ -44,3 +44,10 @@ Images now appear within existing directory cards. The MRU Kirumba photograph ha
 - Central Broadcasting Service (CBS FM): Community gathering at CBS Enkuuka. Chamber-supplied photograph.
 - Nnabagereka Development Foundation: Panel at the Nnaabagereka Ekisaakaate programme. Chamber-supplied photograph.
 - CBS PEWOSA Programme: Agribusiness demonstration at a CBS PEWOSA programme. Chamber-supplied photograph.
+
+## Agricultural sector photographs
+Four photographs sourced from Wikimedia Commons are displayed in the existing Economic Sectors page, with specific descriptions, source and licence links, and indication of cropping. Kireka and Lake Victoria photographs are geographically identified; maize is labelled Uganda rather than a specific Ssaza. The existing Mwanyi Terimba export image is retained as supplied contextual imagery. Agriculture information is based on the Kingdom ministry mandate and national MAAIF enterprise guidance; listed opportunities are illustrative rather than approved projects.
+- Coffee & matooke (Emmwanyi n'Emmere): Coffee and Banana Plantations in Kireka ,Kampala Uganda.jpg, Catherine Awidi, CC BY 4.0.
+- Food crops & horticulture: Maize garden 1.jpg, Denis kasozi, CC BY 4.0.
+- Livestock, dairy & poultry: Urban Livestock Farming 01.jpg, Ssemmanda will, CC BY-SA 4.0.
+- Fisheries & aquaculture (Obuvubi): Fishermen pulling in the nets to get the catch 01.jpg, Ssemmanda will, CC BY-SA 4.0.

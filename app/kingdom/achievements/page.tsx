@@ -20,7 +20,7 @@ export default function Achievements() {
       {
         "title": "Agriculture and enterprise",
         "text": "Mwanyi Terimba and other Kingdom-linked enterprises contribute to value addition, trade and community enterprise.",
-        "href": "/kingdom/institutions#enterprise-institutions"
+        "href": "/economy/sectors#agriculture"
       },
       {
         "title": "Education and skills",
