@@ -106,7 +106,7 @@ export default function HomePage() {
                 <span>Connect, Develop, Advocate, Promote and Transform guide the Chamber’s work with businesses and communities.</span>
                 <Link href="/services">Explore business support <ArrowRight size={15} /></Link>
               </div>
-              <Link href="/strategy" className="mc-nema-plan-summary"><div><small>Our shared direction</small><strong>“Twezimbe”</strong><span>Building opportunity</span></div><p>A connected, competitive and sustainable business ecosystem.</p><em>Read the plan <ArrowRight size={14} /></em></Link>
+              <Link href="/strategy" className="mc-nema-plan-summary"><div><small>Our shared direction</small><strong>“Twezimbe”</strong><span>Uplifting Livelihoods</span></div><p>A connected, competitive and sustainable business ecosystem.</p><em>Read the plan <ArrowRight size={14} /></em></Link>
             </div>
             <div className="mc-nema-role-grid">
               {strategicRoles.map(({ title, text, href, icon: Icon }) => <Link href={href} key={title}><Icon size={25} /><strong>{title}</strong><span>{text}</span><small>Learn more <ArrowRight size={12} /></small></Link>)}
