@@ -28,7 +28,7 @@ export default function Membership() {
   {
     "eyebrow": "Membership information",
     "title": "Before applying",
-    "text": "Membership categories, eligibility, application arrangements and any applicable fees require confirmation by the Chamber. You can submit an expression of interest online; formal categories, eligibility and fees remain subject to confirmation. No online membership payments are being collected.",
+    "text": "Submit an expression of interest online. The Chamber will confirm eligibility, membership categories and applicable fees. Online membership payments are not currently accepted.",
     "cards": [
       {
         "title": "Who can participate",

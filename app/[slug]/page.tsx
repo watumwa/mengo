@@ -11,7 +11,7 @@ const pages: Record<string, Detail> = {
   "policy-advocacy":{
     title:"Policy Advocacy & Research",
     description:"Evidence-led representation of the business community.",
-    intro:"The strategic plan calls for influencing business-friendly policy through research, stakeholder engagement and effective representation of members' interests. These are intended priorities, not claims of completed policy reforms.",
+    intro:"The strategic plan calls for influencing business-friendly policy through research, stakeholder engagement and effective representation of members' interests.",
     items:[
       {title:"Public–Private Dialogue",text:"Participate in structured engagement between enterprise and public institutions."},
       {title:"Sector Policy Briefs",text:"Develop evidence-based briefs on business environment priorities."},
@@ -20,10 +20,10 @@ const pages: Record<string, Detail> = {
       {title:"Research and Policy Analysis",text:"Analyse regulatory and economic issues affecting enterprise."}
     ],cta:"Discuss Advocacy"
   },
-  "policy-briefs":{title:"Policy Briefs & Position Papers",description:"Approved policy briefs, consultations and position papers.",intro:"Approved policy briefs, consultations and position papers.",items:[{title:"Overview",text:"Approved policy briefs, consultations and position papers."},{title:"Further information",text:"Verified details will be added after formal institutional review."}],cta:"Contact the Chamber"},
-  "resources":{title:"Business Resources",description:"Compliance, export readiness, standards and digitalisation guidance.",intro:"Compliance, export readiness, standards and digitalisation guidance.",items:[{title:"Overview",text:"Compliance, export readiness, standards and digitalisation guidance."},{title:"Further information",text:"Verified details will be added after formal institutional review."}],cta:"Contact the Chamber"},
-  "news-announcements":{title:"News & Announcements",description:"Verified news releases, updates and enterprise stories.",intro:"Verified news releases, updates and enterprise stories.",items:[{title:"Overview",text:"Verified news releases, updates and enterprise stories."},{title:"Further information",text:"Verified details will be added after formal institutional review."}],cta:"Contact the Chamber"},
-  "media-gallery":{title:"Media Gallery",description:"Approved photographs, videos, speeches and event coverage.",intro:"Approved photographs, videos, speeches and event coverage.",items:[{title:"Overview",text:"Approved photographs, videos, speeches and event coverage."},{title:"Further information",text:"Verified details will be added after formal institutional review."}],cta:"Contact the Chamber"},
+  "policy-briefs":{title:"Policy Briefs & Position Papers",description:"Approved policy briefs, consultations and position papers.",intro:"Approved policy briefs, consultations and position papers.",items:[{title:"Overview",text:"Approved policy briefs, consultations and position papers."},{title:"Further information",text:"Contact the Chamber for further information."}],cta:"Contact the Chamber"},
+  "resources":{title:"Business Resources",description:"Compliance, export readiness, standards and digitalisation guidance.",intro:"Compliance, export readiness, standards and digitalisation guidance.",items:[{title:"Overview",text:"Compliance, export readiness, standards and digitalisation guidance."},{title:"Further information",text:"Contact the Chamber for further information."}],cta:"Contact the Chamber"},
+  "news-announcements":{title:"News & Announcements",description:"Verified news releases, updates and enterprise stories.",intro:"Verified news releases, updates and enterprise stories.",items:[{title:"Overview",text:"Verified news releases, updates and enterprise stories."},{title:"Further information",text:"Contact the Chamber for further information."}],cta:"Contact the Chamber"},
+  "media-gallery":{title:"Media Gallery",description:"Approved photographs, videos, speeches and event coverage.",intro:"Approved photographs, videos, speeches and event coverage.",items:[{title:"Overview",text:"Approved photographs, videos, speeches and event coverage."},{title:"Further information",text:"Contact the Chamber for further information."}],cta:"Contact the Chamber"},
   "regional-networks":{
     title:"Regional & Ssaza Networks",
     description:"Local leadership, business mobilisation and regional participation.",
@@ -38,18 +38,18 @@ const pages: Record<string, Detail> = {
   "faq":{
     title:"Help Centre & FAQs",
     description:"Guidance on Chamber membership, programmes and digital services.",
-    intro:"Answers to common questions about the Chamber's proposed services and current website development status.",
+    intro:"Answers to common questions about membership, programmes and online services.",
     items:[
       {title:"Who can join?",text:"The plan sets out seven categories for businesses, institutions and individuals."},
       {title:"Are fees approved?",text:"The strategic plan contains recommended figures. Final charges require institutional approval."},
-      {title:"Are directory listings verified?",text:"Demonstration records are not verified business endorsements."},
+      {title:"Are directory listings verified?",text:"Directory listings are not business endorsements. Confirm business details independently."},
       {title:"Can I register for events?",text:"Schedules and registration procedures will be published after confirmation."},
       {title:"Where is the Chamber based?",text:"Bulange – Mengo, P.O. Box 4951, Kampala, Uganda."},
-      {title:"Are portal services live?",text:"The portal designs are previews. Live workflows require backend integration and verification."}
+      {title:"Are portal services live?",text:"Some online member services are not yet available. Contact the Chamber for assistance."}
     ],cta:"Contact the Chamber"
   },
-  "privacy":{title:"Privacy Policy",description:"Final privacy terms require legal approval before personal data is collected.",intro:"Final privacy terms require legal approval before personal data is collected.",items:[{title:"Overview",text:"Final privacy terms require legal approval before personal data is collected."},{title:"Further information",text:"Verified details will be added after formal institutional review."}],cta:"Contact the Chamber"},
-  "terms":{title:"Terms & Conditions",description:"Platform terms require legal and institutional approval before publication.",intro:"Platform terms require legal and institutional approval before publication.",items:[{title:"Overview",text:"Platform terms require legal and institutional approval before publication."},{title:"Further information",text:"Verified details will be added after formal institutional review."}],cta:"Contact the Chamber"},
+  "privacy":{title:"Privacy Policy",description:"Final privacy terms require legal approval before personal data is collected.",intro:"Final privacy terms require legal approval before personal data is collected.",items:[{title:"Overview",text:"Final privacy terms require legal approval before personal data is collected."},{title:"Further information",text:"Contact the Chamber for further information."}],cta:"Contact the Chamber"},
+  "terms":{title:"Terms & Conditions",description:"Platform terms require legal and institutional approval before publication.",intro:"Platform terms require legal and institutional approval before publication.",items:[{title:"Overview",text:"Platform terms require legal and institutional approval before publication."},{title:"Further information",text:"Contact the Chamber for further information."}],cta:"Contact the Chamber"},
   "business-advisory":{
     title:"Business Advisory & Consultancy",
     description:"Practical enterprise guidance and institutional support.",
@@ -64,7 +64,7 @@ const pages: Record<string, Detail> = {
   "training":{
     title:"Training & Capacity Building",
     description:"Practical skills for enterprise resilience and growth.",
-    intro:"Paid training and capacity-building programmes form part of the Chamber's proposed revenue and member-service model. The annual workplan contains training targets, but no workshop should be advertised as scheduled until officially confirmed.",
+    intro:"Paid training and capacity-building programmes form part of the Chamber's proposed revenue and member-service model. Contact the Chamber for confirmed training dates.",
     items:[
       {title:"Entrepreneurship Skills",text:"Practical business planning, market readiness and business operations."},
       {title:"Leadership and Governance",text:"Responsible enterprise leadership, organisational systems and governance."},
@@ -72,9 +72,9 @@ const pages: Record<string, Detail> = {
       {title:"Productivity and Standards",text:"Quality improvement, competitiveness and value addition."}
     ],cta:"Enquire About Training"
   },
-  "entrepreneurship":{title:"Entrepreneurship & Innovation",description:"Mentorship, startup support and digital commerce readiness.",intro:"Mentorship, startup support and digital commerce readiness.",items:[{title:"Overview",text:"Mentorship, startup support and digital commerce readiness."},{title:"Programmes and resources",text:"Published information is subject to institutional review and confirmation."}],cta:"Enquire About Services"},
-  "agriculture":{title:"Agricultural Transformation",description:"Agro-processing, value addition, standards and market access.",intro:"Agro-processing, value addition, standards and market access.",items:[{title:"Overview",text:"Agro-processing, value addition, standards and market access."},{title:"Programmes and resources",text:"Published information is subject to institutional review and confirmation."}],cta:"Enquire About Services"},
-  "arbitration":{title:"Arbitration & Business Governance",description:"Proposed dispute-resolution and governance services; not yet operational.",intro:"Proposed dispute-resolution and governance services; not yet operational.",items:[{title:"Overview",text:"Proposed dispute-resolution and governance services; not yet operational."},{title:"Programmes and resources",text:"Published information is subject to institutional review and confirmation."}],cta:"Enquire About Services"},
+  "entrepreneurship":{title:"Entrepreneurship & Innovation",description:"Mentorship, startup support and digital commerce readiness.",intro:"Mentorship, startup support and digital commerce readiness.",items:[{title:"Overview",text:"Mentorship, startup support and digital commerce readiness."},{title:"Programmes and resources",text:"Contact the Chamber for programme availability."}],cta:"Enquire About Services"},
+  "agriculture":{title:"Agricultural Transformation",description:"Agro-processing, value addition, standards and market access.",intro:"Agro-processing, value addition, standards and market access.",items:[{title:"Overview",text:"Agro-processing, value addition, standards and market access."},{title:"Programmes and resources",text:"Contact the Chamber for programme availability."}],cta:"Enquire About Services"},
+  "arbitration":{title:"Arbitration & Business Governance",description:"Proposed dispute-resolution and governance services; not yet operational.",intro:"Proposed dispute-resolution and governance services; not yet operational.",items:[{title:"Overview",text:"Proposed dispute-resolution and governance services; not yet operational."},{title:"Programmes and resources",text:"Contact the Chamber for programme availability."}],cta:"Enquire About Services"},
   "trade-investment":{
     title:"Trade & Investment Hub",
     description:"Connections to markets, investors and strategic commercial partnerships.",
@@ -87,9 +87,9 @@ const pages: Record<string, Detail> = {
       {title:"Digital Networking",text:"Develop accessible digital tools for commercial discovery and engagement."}
     ],cta:"Explore Partnerships"
   },
-  "international-trade":{title:"International Trade & Diaspora",description:"International markets, export readiness and diaspora connections.",intro:"International markets, export readiness and diaspora connections.",items:[{title:"Overview",text:"International markets, export readiness and diaspora connections."},{title:"Programmes and resources",text:"Published information is subject to institutional review and confirmation."}],cta:"Enquire About Services"},
-  "trade-missions":{title:"Trade Missions & B2B Networking",description:"Trade fairs, delegations, networking sessions and commercial introductions.",intro:"Trade fairs, delegations, networking sessions and commercial introductions.",items:[{title:"Overview",text:"Trade fairs, delegations, networking sessions and commercial introductions."},{title:"Programmes and resources",text:"Published information is subject to institutional review and confirmation."}],cta:"Enquire About Services"},
-  "research":{title:"Research & Publications",description:"Approved reports, sector research and publication downloads.",intro:"Approved reports, sector research and publication downloads.",items:[{title:"Overview",text:"Approved reports, sector research and publication downloads."},{title:"Programmes and resources",text:"Published information is subject to institutional review and confirmation."}],cta:"Enquire About Services"},
+  "international-trade":{title:"International Trade & Diaspora",description:"International markets, export readiness and diaspora connections.",intro:"International markets, export readiness and diaspora connections.",items:[{title:"Overview",text:"International markets, export readiness and diaspora connections."},{title:"Programmes and resources",text:"Contact the Chamber for programme availability."}],cta:"Enquire About Services"},
+  "trade-missions":{title:"Trade Missions & B2B Networking",description:"Trade fairs, delegations, networking sessions and commercial introductions.",intro:"Trade fairs, delegations, networking sessions and commercial introductions.",items:[{title:"Overview",text:"Trade fairs, delegations, networking sessions and commercial introductions."},{title:"Programmes and resources",text:"Contact the Chamber for programme availability."}],cta:"Enquire About Services"},
+  "research":{title:"Research & Publications",description:"Approved reports, sector research and publication downloads.",intro:"Approved reports, sector research and publication downloads.",items:[{title:"Overview",text:"Approved reports, sector research and publication downloads."},{title:"Programmes and resources",text:"Contact the Chamber for programme availability."}],cta:"Enquire About Services"},
   "market-intelligence":{
     title:"Market Intelligence & Data Systems",
     description:"Reliable information for better business decisions.",
@@ -118,7 +118,7 @@ const pages: Record<string, Detail> = {
   },
   "leadership":{
     title:"Leadership & Board",description:"Strategic oversight, institutional accountability and stewardship.",
-    intro:"The strategic plan describes governance through a Governing Council, Secretariat and decentralised cluster structures. Names and portraits of individual office bearers will be published only after official confirmation.",
+    intro:"The strategic plan describes governance through a Governing Council, Secretariat and decentralised cluster structures. Meet the Board on the Chamber leadership page.",
     items:[
       {title:"Governing Council",text:"Provides overall policy direction and strategic oversight for the Chamber."},
       {title:"Secretariat",text:"Provides professional, technical and administrative coordination and support."},
@@ -140,7 +140,7 @@ const pages: Record<string, Detail> = {
   "strategic-plan": {
     title:"Our Strategic Direction",
     description:"Twezimbe — Building a Competitive, Connected, and Sustainable Business Ecosystem in Buganda.",
-    intro:"The three-year strategy provides the Chamber's direction for institutional sustainability, stronger membership, trade and investment connections, business advocacy and data-driven services. Planned programmes and performance targets are not presented as completed achievements.",
+    intro:"The three-year strategy provides the Chamber's direction for institutional sustainability, stronger membership, trade and investment connections, business advocacy and data-driven services.",
     items:[
       {title:"Revenue Sustainability",text:"Strengthen diversified, predictable and sustainable revenue streams."},
       {title:"Membership Growth and Engagement",text:"Expand membership, improve member value, retention and participation."},
@@ -151,7 +151,7 @@ const pages: Record<string, Detail> = {
     ],
     cta:"Discuss the Strategy",
   },
-  "partners":{title:"Partners & Affiliations",description:"Strategic partnerships",intro:"Approved partner profiles and opportunities for collaboration.",items:[{title:"Overview",text:"Approved partner profiles and opportunities for collaboration."},{title:"Explore further",text:"Detailed information and verified records will be added following institutional approval."}],cta:"Contact the Chamber"},
+  "partners":{title:"Partners & Affiliations",description:"Strategic partnerships",intro:"Approved partner profiles and opportunities for collaboration.",items:[{title:"Overview",text:"Approved partner profiles and opportunities for collaboration."},{title:"Explore further",text:"Contact the Chamber for details."}],cta:"Contact the Chamber"},
   "membership-categories": {
     title:"Membership Categories",
     description:"Seven pathways for businesses, institutions and individuals to participate.",
@@ -199,7 +199,7 @@ const pages: Record<string, Detail> = {
     ],
     cta:"Enquire About Networks",
   },
-  "success-stories":{title:"Member Success Stories",description:"Enterprise achievements",intro:"Verified member stories and case studies will be published after approval.",items:[{title:"Overview",text:"Verified member stories and case studies will be published after approval."},{title:"Explore further",text:"Detailed information and verified records will be added following institutional approval."}],cta:"Contact the Chamber"},
+  "success-stories":{title:"Member Success Stories",description:"Enterprise achievements",intro:"Verified member stories and case studies will be published after approval.",items:[{title:"Overview",text:"Verified member stories and case studies will be published after approval."},{title:"Explore further",text:"Contact the Chamber for details."}],cta:"Contact the Chamber"},
   about: {
     title: "About Mengo Chamber of Commerce Limited",
     description: "Building a competitive, connected and sustainable business ecosystem in Buganda.",
@@ -215,7 +215,7 @@ const pages: Record<string, Detail> = {
   "strategic-goals": {
     title: "Six Strategic Goals",
     description: "The Chamber's priorities for business and institutional growth.",
-    intro: "The six strategic goals are Revenue Generation, Membership Growth and Expansion, Institutional Capacity Development, Trade Promotion and Investment Linkages, Policy Advocacy and Research, and Market Intelligence and Data Systems. The goals set out intended action, not verified delivery.",
+    intro: "The six strategic goals are Revenue Generation, Membership Growth and Expansion, Institutional Capacity Development, Trade Promotion and Investment Linkages, Policy Advocacy and Research, and Market Intelligence and Data Systems.",
     items: [
       {title:"Revenue Generation",text:"Diversify income through membership subscriptions, training, advisory services, partnerships and sponsorship."},
       {title:"Membership Growth and Expansion",text:"Expand membership across sectors and regions through engagement, onboarding and digital recruitment."},
@@ -249,14 +249,14 @@ const pages: Record<string, Detail> = {
   "commercial-centres": {
     title: "Commercial Centres",
     description: "Connecting business communities across trading centres and markets.",
-    intro: "A future searchable directory will help visitors discover commercial centres, sectors, associations and business contacts. Verified listings, mapping and centre profiles will be added with Chamber-approved data.",
+    intro: "Explore commercial centres, sectors and business networks. Contact the Chamber for confirmed listings and centre profiles.",
     items: [{ title: "Centre Profiles", text: "Present each centre's location, trade sectors and business community." }, { title: "Trader Networks", text: "Help businesses connect within and across centres." }, { title: "Business Directory", text: "Find enterprises by sector, location and service." }, { title: "Local Opportunities", text: "Highlight collaboration and market access opportunities." }],
     cta: "Register Interest",
   },
   "market-linkages": {
     title: "Market Linkages",
     description: "Building bridges between traders, buyers, suppliers and opportunities.",
-    intro: "The proposed market-linkage platform will help businesses discover commercial partnerships and express interest in verified opportunities. Listings and transaction workflows will be implemented after validation.",
+    intro: "The Chamber plans to help businesses find commercial partners. Contact the Chamber to express interest in trade and market linkages.",
     items: [{ title: "Buyer & Supplier Connections", text: "Make it easier to identify potential trade partners." }, { title: "Trade Opportunities", text: "Share calls for suppliers, partnerships and procurement interests." }, { title: "Product Discovery", text: "Showcase locally available products and services." }, { title: "Business Enquiries", text: "Enable structured introductions and follow-up." }],
     cta: "Explore a Partnership",
   },
@@ -270,7 +270,7 @@ const pages: Record<string, Detail> = {
   investment: {
     title: "Investment & Partnerships",
     description: "Discover ways to support enterprise and economic development.",
-    intro: "The Chamber's proposed investment desk will connect stakeholders with potential partnerships and verified opportunities. No investment opportunities are being offered through this concept website.",
+    intro: "The Chamber's proposed investment desk will connect stakeholders with potential partnerships and verified opportunities. Investment enquiries may be directed to the Chamber; this page does not offer investments.",
     items: [{ title: "Partnership Enquiries", text: "Introduce prospective partners to Chamber initiatives." }, { title: "Enterprise Support", text: "Identify businesses seeking strategic collaboration." }, { title: "Sector Insights", text: "Share research and emerging commercial priorities." }, { title: "Development Collaboration", text: "Support projects that contribute to community prosperity." }],
     cta: "Discuss a Partnership",
   },
@@ -284,7 +284,7 @@ const pages: Record<string, Detail> = {
   news: {
     title: "News & Insights",
     description: "Stories, ideas and updates from the world of commerce.",
-    intro: "A future editorial hub for Chamber announcements, business insights, interviews and verified success stories. Published content will be managed through an editorial workflow.",
+    intro: "Read Chamber announcements, business insights and enterprise stories as they are published.",
     items: [{ title: "Chamber Announcements", text: "Official news and organisational updates." }, { title: "Business Insights", text: "Market information and practical enterprise perspectives." }, { title: "Success Stories", text: "Profiles of businesses and communities creating impact." }, { title: "Publications", text: "Research, reports and downloadable resources." }],
     cta: "Submit an Enquiry",
   },
@@ -298,7 +298,7 @@ const pages: Record<string, Detail> = {
   contact: {
     title: "Contact & Enquiries",
     description: "Start a conversation about membership, partnerships and commercial opportunities.",
-    intro: "We welcome enquiries from businesses, traders, associations, partners and institutions. Official Chamber contact details and an operational enquiry form will be published once verified.",
+    intro: "We welcome enquiries from businesses, traders, associations, partners and institutions. Contact the Chamber for assistance.",
     items: [{ title: "Membership Enquiries", text: "Ask about becoming part of the Chamber." }, { title: "Business Partnerships", text: "Share a collaboration proposal or trade-related enquiry." }, { title: "Commercial Centres", text: "Express interest in registering a centre or business network." }, { title: "Programmes & Events", text: "Request information about future initiatives." }],
     cta: "Contact the Chamber",
   },

@@ -6,7 +6,7 @@ import {Shell} from "../components";
 import { InteractiveOrganogram } from "../InteractiveOrganogram";
 const themes=[
  {title:"Institutional mandate",text:"Mengo Chamber of Commerce Limited is established by the Kingdom of Buganda as a company limited by guarantee. Its mission focuses on enterprise growth, trade, investment, agricultural transformation, industrial development and advocacy.",icon:ShieldCheck},
- {title:"Member representation",text:"The Chamber's strategic priorities include membership expansion and structured business engagement. Proposed membership pathways should not be confused with approved fee schedules.",icon:UsersRound},
+ {title:"Member representation",text:"The Chamber's strategic priorities include membership expansion and structured business engagement. Membership categories and fees are subject to the Chamber’s approval.",icon:UsersRound},
  {title:"Accountability and integrity",text:"Integrity, service excellence, innovation, cooperation and loyalty are the Chamber's stated values. Governance arrangements and officeholder details require confirmation before publication.",icon:Scale},
  {title:"Institutional development",text:"Institutional capacity development is one of six strategic goals. Digital member services, reporting and review processes are planned; they are not yet operational governance systems.",icon:ClipboardCheck}
 ];

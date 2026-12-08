@@ -204,7 +204,7 @@ export default function About() {
                 <p className="mc-about-v2-kicker">Our strategic role</p>
                 <h2 id="mc-about-v2-priorities">Five commitments to enterprise.</h2>
               </div>
-              <p>MCCL's five strategic propositions describe how the Chamber intends to connect, develop, advocate for, promote and transform enterprise opportunities. They express strategic direction, not a claim that every programme is already operational.</p>
+              <p>Our strategy centres on five commitments: connecting enterprises, developing businesses, advocating for their interests, promoting trade and transforming opportunities.</p>
             </div>
             <AboutCommitments priorities={priorities} />
           </div>
@@ -244,9 +244,7 @@ export default function About() {
             <div className="mc-about-v2-outlook-copy">
               <p>
                 The Chamber seeks to connect businesses, institutions, investors and partners with
-                opportunities in trade, investment and enterprise development beyond geographical
-                boundaries. Its focus is on useful commercial relationships rather than a limited
-                county-based footprint.
+                opportunities in trade, investment and enterprise development across Uganda and internationally.
               </p>
               <div className="mc-about-v2-outlook-topics">
                 <div>
@@ -277,16 +275,16 @@ export default function About() {
                 <p className="mc-about-v2-kicker">In photographs</p>
                 <h2 id="mc-about-v2-photos-title">People, enterprise and community.</h2>
               </div>
-              <p>These genuine photographs show the wider business community. They are contextual examples, not MCCL-hosted events; verified Chamber activity photographs can be included when supplied.</p>
+              <p>Business dialogue and enterprise activity across the wider Buganda business community.</p>
             </div>
             <div className="mc-about-v2-photo-stories-grid">
               <figure>
                 <Image src={realPhotos.ceoRetreatSession.src} alt={realPhotos.ceoRetreatSession.alt} width={960} height={640} sizes="(max-width: 680px) 100vw, 46vw" quality={82} />
-                <figcaption><strong>Business dialogue</strong><span>Speaker addressing participants at the Buganda CEOs Retreat (contextual business photograph).</span></figcaption>
+                <figcaption><strong>Business dialogue</strong><span>Speaker addressing participants at the Buganda CEOs Retreat.</span></figcaption>
               </figure>
               <figure>
                 <Image src={realPhotos.enterpriseGroup.src} alt={realPhotos.enterpriseGroup.alt} width={960} height={640} sizes="(max-width: 680px) 100vw, 46vw" quality={82} />
-                <figcaption><strong>Enterprise community</strong><span>Business team outside Rexba Ltd (contextual enterprise photograph).</span></figcaption>
+                <figcaption><strong>Enterprise community</strong><span>Business team outside Rexba Ltd.</span></figcaption>
               </figure>
             </div>
           </div>

@@ -145,8 +145,8 @@ const destinations: Destination[] = [
   }
 ];
 
-const commons = (file: string) => "https://commons.wikimedia.org/wiki/File:" + encodeURIComponent(file.replaceAll(" ", "_"));
-const thumbnail = (file: string) => "https://commons.wikimedia.org/wiki/Special:Redirect/file/" + encodeURIComponent(file.replaceAll(" ", "_")) + "?width=960";
+const commons = (file: string) => "https://commons.wikimedia.org/wiki/File:" + encodeURIComponent(file.replaceAll("", "_"));
+const thumbnail = (file: string) => "https://commons.wikimedia.org/wiki/Special:Redirect/file/" + encodeURIComponent(file.replaceAll("", "_")) + "?width=960";
 const licence = (value: string) => value === "CC0 1.0" ? "https://creativecommons.org/publicdomain/zero/1.0/" : "https://creativecommons.org/licenses/by-sa/4.0/";
 
 export function HeritageDestinations() {
@@ -160,7 +160,7 @@ export function HeritageDestinations() {
       </div>
       <div className={styles.grid}>
         {featured.map(site => <article className={styles.card} key={site.title}>
-          {site.photo && <figure><img src={thumbnail(site.photo.file)} alt={site.title} width={960} height={640} loading="lazy" decoding="async" /><figcaption><a href={commons(site.photo.file)} target="_blank" rel="noopener noreferrer">{site.photo.author}</a> · <a href={licence(site.photo.license)} target="_blank" rel="noopener noreferrer">{site.photo.license}</a> · image fitted to frame</figcaption></figure>}
+          {site.photo && <figure><img src={thumbnail(site.photo.file)} alt={site.title} width={960} height={640} loading="lazy" decoding="async" /><figcaption><a href={commons(site.photo.file)} target="_blank" rel="noopener noreferrer">{site.photo.author}</a> · <a href={licence(site.photo.license)} target="_blank" rel="noopener noreferrer">{site.photo.license}</a></figcaption></figure>}
           <div className={styles.copy}><p className={styles.kicker}>{site.category}</p><h3>{site.title}</h3><p className={styles.location}><MapPin size={15} aria-hidden="true" />{site.area}</p><p>{site.description}</p><a className={styles.source} href={site.source} target="_blank" rel="noopener noreferrer">Visitor information <ArrowUpRight size={15} aria-hidden="true" /></a></div>
         </article>)}
       </div>

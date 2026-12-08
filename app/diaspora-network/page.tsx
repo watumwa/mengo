@@ -24,7 +24,7 @@ export default function Diaspora(){ return <BlueprintPage presentation="feature"
   {
     "eyebrow": "Chamber connections",
     "title": "Explore the possibilities",
-    "text": "A dedicated verified diaspora member directory or live introduction service has not been launched on this website.",
+    "text": "For diaspora business connections, please contact the Chamber. The online directory and introduction service are not yet available.",
     "cards": [
       {
         "title": "Trade & investment",
