@@ -40,7 +40,7 @@ export default function HomePage() {
               <p className="mc-nema-twezimbe">Twezimbe</p>
               
               <div className="mc-nema-hero-rule" />
-              <p className="mc-nema-hero-summary">Connecting businesses to markets, investment and opportunity across Buganda and beyond.</p>
+              <p className="mc-nema-hero-summary">Uplifting Livelihoods.</p>
               <div className="mc-nema-hero-actions">
                 <Link href="/membership" className="mc-nema-primary-action">Explore membership <ArrowRight size={17} /></Link>
                 <Link href="/opportunities" className="mc-nema-secondary-action">Explore opportunities <ArrowUpRight size={16} /></Link>
