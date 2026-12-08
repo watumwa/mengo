@@ -145,8 +145,8 @@ const destinations: Destination[] = [
   }
 ];
 
-const commons = (file: string) => "https://commons.wikimedia.org/wiki/File:" + encodeURIComponent(file.replaceAll("", "_"));
-const thumbnail = (file: string) => "https://commons.wikimedia.org/wiki/Special:Redirect/file/" + encodeURIComponent(file.replaceAll("", "_")) + "?width=960";
+const commons = (file: string) => "https://commons.wikimedia.org/wiki/File:" + encodeURIComponent(file.replaceAll(" ", "_"));
+const thumbnail = (file: string) => "https://commons.wikimedia.org/wiki/Special:Redirect/file/" + encodeURIComponent(file.replaceAll(" ", "_")) + "?width=960";
 const licence = (value: string) => value === "CC0 1.0" ? "https://creativecommons.org/publicdomain/zero/1.0/" : "https://creativecommons.org/licenses/by-sa/4.0/";
 
 export function HeritageDestinations() {

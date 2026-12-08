@@ -53,7 +53,7 @@ const agencies = [
   {name:"Ssuubiryo Zambogo SACCO",text:"Cooperative finance and member savings.",href:"/kingdom/institutions#enterprise-institutions"},
   {name:"Buladde SACCO",text:"Cooperative institution listed by the Kingdom ministry."}
 ];
-const commonsName = (file:string) => encodeURIComponent(file.replaceAll("","_"));
+const commonsName = (file:string) => encodeURIComponent(file.replaceAll(" ", "_"));
 export function AgricultureSection(){
  return <section id="agriculture" className={styles.section} aria-labelledby="agriculture-title"><div className="bp-shell">
   <div className={styles.intro}><div><p className={styles.kicker}>Obulimi, obulunzi n'obuvubi</p><h2 id="agriculture-title">Agriculture &amp; agribusiness in Buganda</h2></div><p>From farm production and food security to processing, trade and exports, agriculture connects households, cooperatives and enterprises throughout the Kingdom.</p></div>
