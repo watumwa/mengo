@@ -39,8 +39,8 @@ export default function KingdomHistory() {
                 <a className={styles.primary} href="#historical-timeline">Discover the history <ArrowRight size={18} aria-hidden="true" /></a>
               </div>
               <figure className={styles.heroFigure}>
-                <ResponsivePhoto photo={realPhotos.palaceLocal} width={1000} height={720} loading="eager" fetchPriority="high" sizes="(max-width: 760px) 100vw, 50vw" className={styles.heroPhoto} />
-                <figcaption>The royal palace at Mengo, a landmark of Buganda's heritage.</figcaption>
+                <ResponsivePhoto photo={realPhotos.palaceLocal} width={1280} height={720} loading="eager" fetchPriority="high" sizes="(max-width: 760px) 100vw, 50vw" className={styles.heroPhoto} />
+                <figcaption>Twekobe Palace, Mengo · <a href="https://commons.wikimedia.org/wiki/File:Twekobe.jpg" target="_blank" rel="noopener noreferrer">Kateregga1</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>.</figcaption>
               </figure>
             </div>
           </div>

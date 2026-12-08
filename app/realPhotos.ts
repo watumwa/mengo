@@ -228,8 +228,8 @@ export const realPhotos = {
     position: "center",
   },
   palaceLocal: {
-    src: "/images/buganda-royal-palace.jpg",
-    alt: "Photograph of the royal palace building in Mengo",
+    src: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Twekobe.jpg/1280px-Twekobe.jpg",
+    alt: "Frontal photograph of Twekobe Palace in Mengo, with its central dome and gardens, by Kateregga1 (CC BY-SA 4.0)",
     position: "center",
   },
 } satisfies Record<string, ChamberPhoto>;

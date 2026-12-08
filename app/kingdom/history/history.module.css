@@ -23,7 +23,8 @@
 .primary { display: inline-flex; align-items: center; gap: 12px; min-height: 48px; margin-top: 28px; padding: 13px 20px; border-radius: 5px; color: white; background: var(--ink); font-size: 14px; font-weight: 750; }
 .primary:hover { background: #163d73; }
 .heroFigure { min-width: 0; }
-.heroPhoto { width: 100%; height: auto; aspect-ratio: 5/4; object-fit: cover; display: block; border-radius: 4px; }
+.heroPhoto { width: 100%; height: auto; aspect-ratio: 16/9; object-fit: contain; display: block; border-radius: 4px; background: var(--paper); }
+.heroFigure figcaption a { color: #163d73; text-decoration: underline; text-underline-offset: 2px; }
 .page figcaption { font-size: 12px; line-height: 1.6; color: var(--muted); margin-top: 9px; }
 .chronicle,.heritage,.references { padding-block: clamp(54px,7vw,96px); }
 .chronicle { scroll-margin-top: 100px; }
@@ -57,7 +58,7 @@
   .shell { width: calc(100% - 36px); }
   .heroGrid,.chronicleGrid,.heritageHeading,.stories { grid-template-columns: minmax(0,1fr); }
   .hero h1 { font-size: clamp(43px,10vw,63px); }
-  .heroPhoto { aspect-ratio: 5/4; }
+  .heroPhoto { aspect-ratio: 16/9; }
   .heroGrid { gap: 32px; }
   .chronicleGrid { gap: 35px; }
   .heritageHeading { gap: 12px; }
