@@ -25,8 +25,8 @@ function Portrait({ leader, featured = false }: { leader: Leader; featured?: boo
   if (!leader.photo) return <div className="mcl-portrait mcl-portrait--missing"><UserRound size={38} strokeWidth={1.15} aria-hidden="true"/><span>Portrait unavailable</span></div>;
   return <figure className="mcl-portrait">
     <Image src={leader.photo.src.replace(/\.(jpg|webp)$/, "-white.svg")} alt={leader.photo.alt} fill unoptimized
-      sizes={featured ? "(max-width: 680px) 42vw, (max-width: 1050px) 25vw, 245px" : "(max-width: 520px) 40vw, (max-width: 900px) 45vw, 280px"}
-      quality={90} priority={featured && leader.role === "Chairman"}
+      sizes={featured ? "(max-width: 600px) 90vw, 380px" : "(max-width: 520px) 40vw, (max-width: 1050px) 45vw, 280px"}
+      priority={featured && leader.role === "Chairman"}
       style={{ objectFit: "contain", objectPosition: "center", backgroundColor: "#ffffff" }} />
   </figure>;
 }
@@ -61,8 +61,12 @@ export default function Leadership() {
       </div></header>
 
       <section className="mcl-structure" aria-labelledby="mcl-executive-title"><div className="bp-shell">
-        <div className="mcl-section-heading"><h2 id="mcl-executive-title">Chairman &amp; Vice Chairman</h2></div>
-        <div className="mcl-executive-grid"><Profile leader={chair} featured/><Profile leader={vice} featured/></div>
+        <div className="mcl-section-heading"><h2 id="mcl-executive-title">Chairman</h2></div>
+        <div className="mcl-chair-feature"><Profile leader={chair} featured/></div>
+        <section className="mcl-vice-section" aria-labelledby="mcl-vice-title">
+          <div className="mcl-section-heading"><h2 id="mcl-vice-title">Vice Chairman</h2></div>
+          <div className="mcl-vice-feature"><Profile leader={vice} featured/></div>
+        </section>
       </div></section>
 
       <section className="mcl-board" aria-labelledby="mcl-board-title"><div className="bp-shell">

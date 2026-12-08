@@ -23,7 +23,7 @@
 .mcl-section-heading{display:flex;align-items:center;gap:20px;margin-bottom:24px}
 .mcl-section-heading::after{content:"";height:1px;flex:1;background:var(--mcl-line)}
 .mcl-section-heading h2{flex:0 1 auto}
-.mcl-executive-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+
 .mcl-profile{min-width:0;display:flex;flex-direction:column;border:1px solid var(--mcl-line);background:#fff;overflow:hidden;border-radius:3px}
 .mcl-profile--featured{display:grid;grid-template-columns:minmax(0,44%) minmax(0,56%);align-items:stretch;border-top:2px solid #c9cdd2;background:#fff}
 .mcl-profile--chair{border-top-color:var(--mcl-gold)}
@@ -62,3 +62,20 @@
 @media(prefers-reduced-motion:reduce){.mcl-page *{scroll-behavior:auto;animation:none!important;transition:none!important}}
 
 .mcl-secretary-portrait{position:relative;flex:0 0 145px;aspect-ratio:2/3;background:#fff;overflow:hidden;border-right:1px solid #edf0f2;margin:0!important}.mcl-secretary-profile:has(.mcl-secretary-portrait){padding:0 20px 0 0;gap:22px}.mcl-secretary-profile>div:last-child{min-width:0;padding-block:16px}.mcl-secretary-portrait img{display:block;background:#fff}@media(max-width:520px){.mcl-secretary-portrait{flex-basis:36%;}.mcl-secretary-profile:has(.mcl-secretary-portrait){padding-right:12px;gap:12px}}
+
+/* Featured hierarchy: the Chairman occupies the first row alone, with no implied reporting lines. */
+.mcl-chair-feature{max-width:1040px;margin-inline:auto}
+.mcl-chair-feature .mcl-profile{grid-template-columns:minmax(0,40%) minmax(0,60%);border:1px solid var(--mcl-line);border-top:3px solid var(--mcl-gold);border-radius:5px;align-items:center}
+.mcl-chair-feature .mcl-portrait{aspect-ratio:366/447;max-height:405px;border:0;align-self:center}
+.mcl-chair-feature .mcl-profile-copy{padding:clamp(24px,4.5vw,62px);gap:12px;border-left:1px solid #edf0f2}
+.mcl-chair-feature .mcl-position{font-size:14px;letter-spacing:.09em}
+.mcl-chair-feature h3{font-size:clamp(30px,4vw,49px);line-height:1.13;text-wrap:balance;overflow-wrap:normal}
+.mcl-chair-feature .mcl-affiliation{font-size:15px;max-width:100%}
+.mcl-vice-section{margin-top:clamp(30px,4vw,54px)}
+.mcl-vice-feature{max-width:760px;margin-inline:auto}
+.mcl-vice-feature .mcl-profile{grid-template-columns:minmax(0,33%) minmax(0,67%);border-top:2px solid var(--mcl-line)}
+.mcl-vice-feature .mcl-portrait{aspect-ratio:4/5;max-height:270px}
+.mcl-vice-feature .mcl-profile-copy{padding:clamp(18px,3vw,36px)}
+.mcl-member-grid .mcl-profile-copy{min-height:110px}
+@media(max-width:760px){.mcl-chair-feature .mcl-profile{grid-template-columns:minmax(0,42%) minmax(0,58%)}.mcl-chair-feature .mcl-profile-copy{padding:20px}.mcl-chair-feature h3{font-size:clamp(25px,4.6vw,38px)}.mcl-chair-feature .mcl-affiliation{font-size:13px}}
+@media(max-width:520px){.mcl-chair-feature .mcl-profile{grid-template-columns:minmax(0,1fr)}.mcl-chair-feature .mcl-portrait{width:100%;max-width:275px;margin-inline:auto;max-height:335px}.mcl-chair-feature .mcl-profile-copy{border-left:0;border-top:1px solid #edf0f2;padding:24px;text-align:center;align-items:center}.mcl-chair-feature h3{font-size:29px}.mcl-vice-feature .mcl-profile{grid-template-columns:40% minmax(0,1fr)}.mcl-vice-feature .mcl-profile-copy{padding:16px}.mcl-member-grid .mcl-profile-copy{min-height:0}}
