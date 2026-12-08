@@ -24,3 +24,6 @@ Source review against main commit 657d3e14e8b5e78edaa739b02b0210cad4b61577. This
 - Directory, news and events: reader-facing service-unavailable states without implementation jargon; no invented listings or dates.
 - Navigation: current-section logic includes child routes, keyboard focus no longer toggles the disclosure before activation, and unlinked social icons are withheld until official URLs are available.
 - Remaining approval blockers: client-supplied details, backend data and live submission verification, browser/device checks. The website must not be labelled fully operational until these are confirmed.
+
+## History page — dedicated heritage layout
+Replaced the generic feature page with a split palace photograph and introductory text, semantic historical timeline, two contextual heritage stories, official sources and responsive layout. Kept the existing three photographs and updated the photo audit to recognise the dedicated hero while retaining its distinctness checks. Timeline references: https://buganda.or.ug/history-of-buganda/ and https://www.loc.gov/item/2021666785/. Browser verification and institutional approval remain required.
