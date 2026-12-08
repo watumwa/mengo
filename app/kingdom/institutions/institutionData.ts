@@ -130,17 +130,17 @@ export const institutions = [
     "name": "Central Broadcasting Service (CBS FM)",
     "category": "Media & technology",
     "relationship": "Kingdom agency",
-    "location": null,
-    "description": "Radio broadcasting, information and cultural programming.",
-    "website": "https://www.cbsfm.ug/",
-    "source": "https://bicul.co.ug/subsidiaries/"
+    "location": "Mengo, Kampala",
+    "description": "Radio Buganda operates 88.8 FM Ey’Obujjajja and 89.2 FM Emmanduso, connecting listeners through news, culture, entertainment and community programmes. Both stations are available through the official website.",
+    "website": "https://cbsfm.ug/",
+    "source": "https://cbsfm.ug/about"
   },
   {
     "name": "Buganda Broadcasting Service (BBS Terefayina)",
     "category": "Media & technology",
     "relationship": "Kingdom agency",
     "location": null,
-    "description": "Television broadcasting, education, entertainment and cultural content.",
+    "description": "The Kingdom’s official television broadcaster provides news, current affairs, education, drama, children’s programmes and cultural content through television and online platforms.",
     "website": "https://bbstv.ug/",
     "source": "https://bbstv.ug/about/"
   },
@@ -148,10 +148,19 @@ export const institutions = [
     "name": "K2 Telecom",
     "category": "Media & technology",
     "relationship": "Kingdom agency",
-    "location": null,
-    "description": "Telecommunications enterprise listed by the Kingdom.",
+    "location": "Muganzirwazza, Katwe Road, Kampala",
+    "description": "A Kingdom-linked telecommunications brand providing access to Airtel Uganda network services under a brand partnership.",
     "website": "https://k2telecom.ug/",
-    "source": "https://buganda.or.ug/agencies/"
+    "source": "https://k2telecom.ug/faq/"
+  },
+  {
+    "name": "Buganda Media Centre",
+    "category": "Media & technology",
+    "relationship": "Kingdom communication institution",
+    "location": null,
+    "description": "Coordinates and distributes news and official communications about the Kingdom, under its information and mobilisation mandate.",
+    "website": null,
+    "source": "https://buganda.or.ug/ministry/ministule-yamawulire-okukunga-abantu-era-omwogezi-wobwakabaka/"
   },
   {
     "name": "Kabaka Foundation",

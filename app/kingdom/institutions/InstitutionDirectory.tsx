@@ -2,6 +2,7 @@
 import { useEffect, useState } from "react";
 import { ArrowUpRight, Building2, GraduationCap, Landmark, Search, BookOpen, Radio, HeartHandshake, MapPin, BriefcaseBusiness } from "lucide-react";
 import { institutions } from "./institutionData";
+import { mediaDetails } from "./mediaDetails";
 import { institutionPhotos, type InstitutionPhoto } from "./institutionPhotos";
 import styles from "./institutions.module.css";
 
@@ -34,13 +35,14 @@ export function InstitutionDirectory() {
     window.addEventListener("hashchange", resetForSection);
     return () => window.removeEventListener("hashchange", resetForSection);
   }, []);
-  const filtered = institutions.filter(item => (category === "All" || item.category === category) && (relationship === "All" || (relationship === "KEF participants" ? item.relationship === "KEF participation" : item.relationship !== "KEF participation")) && [item.name,item.category,item.location,item.description,item.relationship].join(" ").toLowerCase().includes(query.trim().toLowerCase()));
+  const filtered = institutions.filter(item => (category === "All" || item.category === category) && (relationship === "All" || (relationship === "KEF participants" ? item.relationship === "KEF participation" : item.relationship !== "KEF participation")) && [item.name,item.category,item.location,item.description,item.relationship,...(mediaDetails[item.name] ?? []).map(service=>service.title+" "+service.text)].join(" ").toLowerCase().includes(query.trim().toLowerCase()));
   const renderCard = (item: (typeof institutions)[number]) => { const Icon=icons[item.category as keyof typeof icons] || Building2; return <article className={styles.card} key={item.name}>
     {institutionPhotos[item.name] && <InstitutionImage photo={institutionPhotos[item.name]} />}
     <div className={styles.meta}><span className={styles.icon}><Icon size={24} strokeWidth={1.7} aria-hidden="true"/></span><span className={styles.category}>{item.category}</span></div>
     <h3>{item.name}</h3><p className={styles.relation}>{item.relationship === "KEF participation" ? "Named in KEF reporting" : item.relationship}</p>
     {item.location && <p className={styles.location}><MapPin size={15} aria-hidden="true"/>{item.location}</p>}
     <p className={styles.description}>{item.description}</p>
+    {mediaDetails[item.name] && <div className={styles.mediaServices}>{mediaDetails[item.name].map(service=><div className={styles.mediaService} key={service.title}><h4>{service.title}</h4><p>{service.text}</p><a href={service.href} target="_blank" rel="noopener noreferrer">{service.linkLabel} <ArrowUpRight size={14} aria-hidden="true"/></a></div>)}</div>}
     <div className={styles.links}>{item.website && <a href={item.website} target="_blank" rel="noopener noreferrer">Institution website <ArrowUpRight size={15} aria-hidden="true"/></a>}<a href={item.source} target="_blank" rel="noopener noreferrer">Source information <ArrowUpRight size={15} aria-hidden="true"/></a></div>
   </article>; };
   return <section className={styles.directory} id="institution-directory" aria-labelledby="directory-title">

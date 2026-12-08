@@ -59,6 +59,11 @@ export const institutionPhotos: Record<string, InstitutionPhoto> = {
     "alt": "Panel at the Nnaabagereka Ekisaakaate programme",
     "credit": "Chamber-supplied photograph"
   },
+  "K2 Telecom": {
+    src: "/images/client/k2-telecom-launch.jpg",
+    alt: "Participants at a K2 Telecom-related enterprise gathering",
+    credit: "Chamber-supplied event photograph"
+  },
   "CBS PEWOSA Programme": {
     "src": "/images/client/cbs-pewosa-agriculture.jpg",
     "alt": "Agribusiness demonstration at a CBS PEWOSA programme",

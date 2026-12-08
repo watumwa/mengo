@@ -22,3 +22,5 @@
 
 /* Photograph-led existing cards; no duplicate directory or invented fallback images. */
 .photo{margin:-24px -24px 3px;width:calc(100% + 48px);background:#edf2f7;border-radius:3px 3px 0 0;overflow:hidden;border-bottom:1px solid #d6dfe7}.photo img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:center}.photo figcaption{background:#fff;color:#465b70;font-size:11px;line-height:1.5;padding:8px 14px;overflow-wrap:anywhere}.photo figcaption a{color:#163d73;text-decoration:underline;text-underline-offset:2px}.card:has(.photo) .icon{width:32px;height:32px}.card:has(.photo) .icon svg{width:18px;height:18px}@media(max-width:680px){.photo{margin:-20px -20px 3px;width:calc(100% + 40px)}}
+
+.mediaServices{width:100%;display:grid;gap:10px}.mediaService{padding:12px;background:#f1f4f8;border-left:2px solid #b99a55;border-radius:3px}.mediaService h4{color:#0b2042;font-size:14px;line-height:1.4;margin:0 0 5px}.mediaService p{font-size:13px;line-height:1.6}.mediaService a{display:inline-flex;align-items:center;gap:6px;min-height:44px;color:#163d73;font-weight:700;font-size:12px}.mediaService a svg{flex-shrink:0}

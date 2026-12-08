@@ -51,3 +51,6 @@ Four photographs sourced from Wikimedia Commons are displayed in the existing Ec
 - Food crops & horticulture: Maize garden 1.jpg, Denis kasozi, CC BY 4.0.
 - Livestock, dairy & poultry: Urban Livestock Farming 01.jpg, Ssemmanda will, CC BY-SA 4.0.
 - Fisheries & aquaculture (Obuvubi): Fishermen pulling in the nets to get the catch 01.jpg, Ssemmanda will, CC BY-SA 4.0.
+
+## Media and communications profiles
+CBS and BBS retain their supplied contextual event photographs; K2 uses the supplied K2 event photograph already catalogued in realPhotos. Official CBS, BBS, K2 and Kingdom ministry pages support the service descriptions and outbound links. The CBS frequencies and BBS Media Lab are nested services, not separate corporate entities. The Buganda Media Centre is listed under Kingdom communications, not as an independent broadcaster. No additional studio or Media Centre image was imported because suitable verified reuse rights were not established.

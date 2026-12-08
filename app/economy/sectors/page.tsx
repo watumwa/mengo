@@ -30,7 +30,7 @@ export default function EconomySectors() {
       },
       {
         "title": "Media & ICT",
-        "text": "CBS FM, BBS Terefayina and K2 Telecom illustrate broadcasting and communications in the Kingdom’s institutional landscape.",
+        "text": "Radio (CBS 88.8 and 89.2 FM), television (BBS Terefayina), media production, telecommunications (K2 Telecom), digital publishing and official Kingdom communications.",
         "href": "/kingdom/institutions#media-institutions"
       },
       {

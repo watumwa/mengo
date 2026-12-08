@@ -21,6 +21,11 @@ export default function Economy() {
       {
         "title": "Industry & innovation",
         "text": "Manufacturing, technology, training and growing enterprise capability."
+      },
+      {
+        "title": "Media & communications",
+        "text": "Radio, television, advertising, digital content production and mobile connectivity.",
+        "href": "/kingdom/institutions#media-institutions"
       }
     ]
   },
