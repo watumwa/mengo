@@ -7,9 +7,10 @@ export const metadata = { title: "Schools, Universities & Kingdom Institutions |
 export default function Institutions() {
   return <BlueprintPage presentation="split" kingdomTheme="institutions"
     eyebrow="Kingdom Institutions"
-    title="Schools, Universities & Kingdom Institutions"
+    title="Kingdom Institutions"
     description="Explore the Kingdom’s education institutions, agencies, enterprises and community organisations, from nursery and primary education to universities and economic development."
     feature={<InstitutionDirectory />}
+    featurePlacement="after-intro"
     image={realPhotos.budgetAssembly}
     imageCaption="Members assembled in the Buganda Lukiiko during a budget reading."
     gallery={[
@@ -24,16 +25,24 @@ export default function Institutions() {
     "text": "The Kingdom's wider institutional landscape includes cultural bodies and organisations active in education, communication, enterprise and social development.",
     "cards": [
       {
-        "title": "Education",
-        "text": "Schools and learning institutions support skills and opportunity."
+        "title": "Schools & universities",
+        "text": "Muteesa I Royal University, Buganda Royal Institute (BRIBTE), Lubiri High School Mengo and Buloba, Lubiri Nnaabagereka Nursery and Primary School, and Bbowa Vocational Secondary School.",
+        "href": "/kingdom/institutions#education-institutions"
       },
       {
         "title": "Media and communication",
-        "text": "Local media and communication networks connect communities and share information."
+        "text": "Central Broadcasting Service (CBS FM), BBS Terefayina and K2 Telecom.",
+        "href": "/kingdom/institutions#media-institutions"
       },
       {
         "title": "Enterprise and development",
-        "text": "Businesses and community organisations contribute to livelihoods and participation."
+        "text": "BICUL, Buganda Land Board, Mwanyi Terimba, Majestic Brands, Kingdom-linked cooperatives and other commercial institutions.",
+        "href": "/kingdom/institutions#enterprise-institutions"
+      },
+      {
+        "title": "Culture and community organisations",
+        "text": "Kabaka Foundation, Nnaabagereka Development Foundation, BUCADEF, Nkuluze and other heritage and development organisations.",
+        "href": "/kingdom/institutions#development-institutions"
       }
     ]
   },

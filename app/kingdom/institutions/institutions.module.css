@@ -17,3 +17,5 @@
 .empty{padding:30px;background:white;border:1px solid #d6dfe7}.empty button{margin-top:16px}
 @media(max-width:1024px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:680px){.heading,.controls,.grid{grid-template-columns:minmax(0,1fr)}.card{padding:20px}.controls{padding:16px}.heading{gap:14px}}
+
+.group{scroll-margin-top:120px;margin-top:clamp(26px,4vw,46px)}.groupHeading{padding:0 0 13px;border-bottom:1px solid #d6dfe7;margin:0 0 18px!important;font-size:clamp(24px,2.7vw,34px)!important}.groupEmpty{padding:12px 0}.directory{scroll-margin-top:120px}

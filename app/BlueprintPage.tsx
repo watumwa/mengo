@@ -15,6 +15,7 @@ export type BlueprintPageProps = {
   heroImage?: ChamberPhoto;
   image?: ChamberPhoto;
   feature?: ReactNode;
+  featurePlacement?: "before-content" | "after-intro";
   presentation?: EditorialPresentation;
   kingdomTheme?: "culture" | "leadership" | "institutions" | "development" | "counties";
   imageCaption?: string;
@@ -24,13 +25,13 @@ export type BlueprintPageProps = {
   action?: { label: string; href: string };
 };
 
-export function BlueprintPage({ eyebrow, title, description, heroImage, image, feature, presentation = "classic", kingdomTheme, imageCaption, gallery, source, sections, action }: BlueprintPageProps) {
+export function BlueprintPage({ eyebrow, title, description, heroImage, image, feature, featurePlacement = "before-content", presentation = "classic", kingdomTheme, imageCaption, gallery, source, sections, action }: BlueprintPageProps) {
   const splitIntro = presentation === "split" && Boolean(image) && sections.length > 0;
   return <Shell>
     <main className={`bp-editorial-page bp-editorial--${presentation}${kingdomTheme ? ` bp-kingdom-${kingdomTheme}` : ""}`}>
       {kingdomTheme && <nav className="bp-kingdom-breadcrumb bp-shell" aria-label="Breadcrumb"><Link href="/">Home</Link><span aria-hidden="true">/</span><Link href="/kingdom">Kingdom</Link><span aria-hidden="true">/</span><span aria-current="page">{eyebrow}</span></nav>}
       <PageHero eyebrow={eyebrow} title={title} description={description} backgroundImage={heroImage?.src} backgroundPosition={heroImage?.position} />
-      {feature}
+      {featurePlacement === "before-content" && feature}
       {!splitIntro && (image || source) && <section className="bp-editorial-media"><div className="bp-shell">
         {image && <figure className="bp-editorial-media-card">
           <ResponsivePhoto photo={image} width={1200} height={630} sizes="(max-width:800px) 100vw, 1100px" />
@@ -75,6 +76,7 @@ export function BlueprintPage({ eyebrow, title, description, heroImage, image, f
             )}</div>}
           </div>
         </section>
+        {index === 0 && featurePlacement === "after-intro" && feature}
         {index === 0 && gallery && gallery.length > 0 && <section className="bp-related-photo-section" aria-label={`Photographs related to ${title}`}>
           <div className={`bp-shell bp-related-photo-grid bp-related-photo-grid--${Math.min(gallery.length, 4)}`}>
             {gallery.map(({ photo, label }) => <figure key={photo.src}>

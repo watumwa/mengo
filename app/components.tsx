@@ -19,7 +19,7 @@ const navigation: NavigationItem[] = [
     { label: "History & Heritage", href: "/kingdom/history", description: "Context, eras and cultural continuity" },
     { label: "Kingdom Leadership", href: "/kingdom/leadership", description: "Roles and official reference links" },
     { label: "Masaza & Gombolola", href: "/kingdom/masaza", description: "Traditional county explorer" },
-    { label: "Schools & Kingdom Institutions", href: "/kingdom/institutions", description: "Schools, universities, agencies and organisations" },
+    { label: "Kingdom Institutions", href: "/kingdom/institutions", description: "Schools, universities, agencies and organisations" },
     { label: "Culture & Tourism", href: "/kingdom/culture-tourism", description: "Places, heritage and visitor context" },
   ] },
   { label: "Chamber", href: "/about", items: [

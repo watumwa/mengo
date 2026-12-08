@@ -40,8 +40,8 @@ const stories = [
   },
   {
     eyebrow: "Education & Institutions",
-    title: "Learning and opportunity",
-    description: "Find out more about education and the organisations contributing to everyday life in the Kingdom.",
+    title: "Schools, universities & institutions",
+    description: "Explore Muteesa I Royal University, Buganda Royal Institute, Kingdom schools and the organisations serving Buganda.",
     caption: "Graduates celebrating at a ceremony in the supplied photo collection.",
     image: realPhotos.educationCelebration,
     href: "/kingdom/institutions",
@@ -147,7 +147,7 @@ export default function Kingdom() {
           <div className={styles.shell}>
             <div className={styles.linkGrid}>
               <Link href="/kingdom/masaza"><MapPin size={24} aria-hidden="true" /><span><strong>Masaza & Gombolola</strong><small>Explore Buganda's traditional counties and regional identity.</small></span><ArrowUpRight size={18} aria-hidden="true" /></Link>
-              <Link href="/kingdom/institutions"><Landmark size={24} aria-hidden="true" /><span><strong>Kingdom Institutions</strong><small>Learn about the organisations and institutions serving communities.</small></span><ArrowUpRight size={18} aria-hidden="true" /></Link>
+              <Link href="/kingdom/institutions"><Landmark size={24} aria-hidden="true" /><span><strong>Kingdom Institutions</strong><small>Schools, universities, media, commercial agencies and community organisations.</small></span><ArrowUpRight size={18} aria-hidden="true" /></Link>
               <Link href="/about"><UsersRound size={24} aria-hidden="true" /><span><strong>Mengo Chamber of Commerce</strong><small>Discover the Chamber's role in enterprise and opportunity.</small></span><ArrowUpRight size={18} aria-hidden="true" /></Link>
             </div>
             <p className={styles.officialLink}>For official Kingdom announcements and current institutional information, visit <a href="https://buganda.or.ug/" target="_blank" rel="noopener noreferrer">the Buganda Kingdom website <ArrowUpRight size={14} aria-hidden="true" /></a>.</p>

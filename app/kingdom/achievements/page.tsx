@@ -19,15 +19,18 @@ export default function Achievements() {
     "cards": [
       {
         "title": "Agriculture and enterprise",
-        "text": "Production, value addition, trade and community enterprise create links across the economy."
+        "text": "Mwanyi Terimba and other Kingdom-linked enterprises contribute to value addition, trade and community enterprise.",
+        "href": "/kingdom/institutions#enterprise-institutions"
       },
       {
         "title": "Education and skills",
-        "text": "Learning and skills development help prepare people for employment and entrepreneurship."
+        "text": "Muteesa I Royal University, Buganda Royal Institute and Kingdom schools support education and skills development.",
+        "href": "/kingdom/institutions#education-institutions"
       },
       {
         "title": "Culture and tourism",
-        "text": "Heritage conservation and visitor activity contribute to Buganda's social and economic landscape."
+        "text": "Heritage conservation and visitor activity contribute to Buganda's social and economic landscape.",
+        "href": "/kingdom/culture-tourism#heritage-destinations"
       }
     ]
   },

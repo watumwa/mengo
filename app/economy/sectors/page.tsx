@@ -15,7 +15,8 @@ export default function EconomySectors() {
       },
       {
         "title": "Education & skills",
-        "text": "Learning institutions, professional training and enterprise skills."
+        "text": "Muteesa I Royal University, Buganda Royal Institute and Kingdom schools contribute to education and skills development.",
+        "href": "/kingdom/institutions#education-institutions"
       },
       {
         "title": "Healthcare & community services",
@@ -27,11 +28,13 @@ export default function EconomySectors() {
       },
       {
         "title": "Media & ICT",
-        "text": "Broadcasting, communications, software and digitally enabled commerce."
+        "text": "CBS FM, BBS Terefayina and K2 Telecom illustrate broadcasting and communications in the Kingdom’s institutional landscape.",
+        "href": "/kingdom/institutions#media-institutions"
       },
       {
         "title": "Tourism & hospitality",
-        "text": "Heritage, destinations, hospitality and visitor services."
+        "text": "Heritage, destinations, hospitality and visitor services, including Kabaka’s Lake, royal palaces and sacred sites.",
+        "href": "/kingdom/culture-tourism#heritage-destinations"
       }
     ]
   },
