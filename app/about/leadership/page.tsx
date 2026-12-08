@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { existsSync } from "node:fs";
+import { join } from "node:path";
 import Link from "next/link";
 import Image from "next/image";
 import { ArrowRight, ArrowUpRight, UserRound } from "lucide-react";
@@ -17,7 +19,7 @@ const members: Leader[] = [
   { name: "Omuk. Robert Nsereko", role: "Board Member" },
   { name: "Muk. Mugere Musa", role: "Board Member", photo: realPhotos.chamberMemberMusaMugere },
 ];
-const secretary: Leader = { name: "Francis Asisi Kimbowa", role: "Secretary", affiliation: "Buganda Royal Law Chambers" };
+const secretary: Leader = { name: "Francis Asisi Kimbowa", role: "Company Secretary", affiliation: "Buganda Royal Law Chambers" };
 
 function Portrait({ leader, featured = false }: { leader: Leader; featured?: boolean }) {
   if (!leader.photo) return <div className="mcl-portrait mcl-portrait--missing"><UserRound size={38} strokeWidth={1.15} aria-hidden="true"/><span>Portrait unavailable</span></div>;
@@ -46,6 +48,8 @@ export const metadata: Metadata = {
 };
 
 export default function Leadership() {
+  const secretaryPhoto = "/images/leadership/chamber/francis-asisi-kimbowa.webp";
+  const hasSecretaryPhoto = existsSync(join(process.cwd(), "public", secretaryPhoto.slice(1)));
   return <Shell>
     <main className="mcl-page">
       <header className="mcl-intro"><div className="bp-shell">
@@ -65,8 +69,11 @@ export default function Leadership() {
         <div className="mcl-section-heading"><h2 id="mcl-board-title">Board members</h2></div>
         <div className="mcl-member-grid">{members.map(leader => <Profile key={leader.name} leader={leader}/>)}</div>
         <section className="mcl-secretary" aria-labelledby="mcl-secretary-title">
-          <div><h2 id="mcl-secretary-title">Board Secretary</h2></div>
-          <article className="mcl-secretary-profile"><div className="mcl-secretary-symbol" aria-hidden="true"><UserRound size={30} strokeWidth={1.25}/></div><div><p className="mcl-position">{secretary.role}</p><h3>{secretary.name}</h3><p className="mcl-affiliation">{secretary.affiliation}</p></div></article>
+          <div><h2 id="mcl-secretary-title">Company Secretary</h2></div>
+          <article className="mcl-secretary-profile">
+            {hasSecretaryPhoto ? <figure className="mcl-secretary-portrait"><Image src={secretaryPhoto} alt="Portrait of Francis Asisi Kimbowa, Company Secretary" fill sizes="(max-width:520px) 35vw, 150px" style={{ objectFit: "contain", objectPosition: "center", backgroundColor: "#fff" }} /></figure> : <div className="mcl-secretary-symbol" aria-hidden="true"><UserRound size={30} strokeWidth={1.25}/></div>}
+            <div><p className="mcl-position">{secretary.role}</p><h3>{secretary.name}</h3><p className="mcl-affiliation">{secretary.affiliation}</p></div>
+          </article>
         </section>
       </div></section>
 
