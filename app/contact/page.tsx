@@ -3,15 +3,16 @@ import { realPhotos } from "../realPhotos";
 
 export default function Contact() {
   return <BlueprintPage presentation="split" eyebrow="Contact the Chamber" title="Connect with Mengo Chamber" description="For membership, partnership, trade and investment enquiries, please use the Chamber's official communication channels."
-     image={realPhotos.chamberInauguration} imageCaption="Mengo Chamber inauguration photograph. This is contextual imagery, not a photograph of the contact office" sections={[
+     image={realPhotos.chamberInauguration} imageCaption="Mengo Chamber inauguration" sections={[
   {
     "eyebrow": "General enquiries",
-    "title": "Start with the right information",
-    "text": "Contact details have not yet been confirmed for publication on this website. Please refer to the Chamber's recognised communication channels for current contact information.",
+    "title": "Contact information",
+    "text": "Official telephone, email and office details are awaiting confirmation. For membership, use the online expression of interest when available.",
     "cards": [
       {
         "title": "Membership",
-        "text": "Enquire about membership categories, eligibility and participation."
+        "text": "Find membership information and submit an expression of interest.",
+        "href": "/membership"
       },
       {
         "title": "Partnerships",
@@ -19,7 +20,8 @@ export default function Contact() {
       },
       {
         "title": "Trade & investment",
-        "text": "Ask about the Chamber's approach to business and market connections."
+        "text": "Read about investment sectors and trade priorities.",
+        "href": "/invest"
       }
     ]
   },

@@ -16,3 +16,11 @@ Source review against main commit 657d3e14e8b5e78edaa739b02b0210cad4b61577. This
 - Confirm official contact channels before adding them; verify real directory, news, events and investment data against the backend; keep truthful availability messages until verified.
 - Review source-level placeholder detail routes and remove them from public navigation only after stakeholder approval or replace them with approved copy.
 - Run repository CI, review preview and obtain approval before merging. This change does not alter APIs, authentication, database or photo sources.
+
+## Second pass — board-facing page families
+- Homepage: clearer headings, removed previously unwanted redundant tagline, neutral photo overlay, preserved news carousel and attribution.
+- Kingdom, About, strategy and governance: consistent institutional typography and factual headings; no new claims about governance.
+- Contact, economy, investment, services, opportunities and publications: direct wording, useful links and accurate availability notes.
+- Directory, news and events: reader-facing service-unavailable states without implementation jargon; no invented listings or dates.
+- Navigation: current-section logic includes child routes, keyboard focus no longer toggles the disclosure before activation, and unlinked social icons are withheld until official URLs are available.
+- Remaining approval blockers: client-supplied details, backend data and live submission verification, browser/device checks. The website must not be labelled fully operational until these are confirmed.

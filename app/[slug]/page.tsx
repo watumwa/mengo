@@ -357,7 +357,7 @@ export default async function DetailPage({ params }: { params: Promise<{ slug: s
   const membershipPage = slug.startsWith("membership") || slug === "special-interest-groups";
   const strategyPage = slug.startsWith("strategic") || slug === "vision-mission-values";
   const governancePage = ["about","leadership","secretariat","partners"].includes(slug);
-  const editorialLabel = strategyPage ? "Strategic direction" : membershipPage ? "Membership pathways" : governancePage ? "Our institution" : "Explore the Chamber";
+  const editorialLabel = strategyPage ? "Strategic direction" : membershipPage ? "Membership" : governancePage ? "Our institution" : "Chamber information";
   const primaryHref = membershipPage ? "/membership" : "/contact";
   const related = strategyPage ? [
     {title:"Six Strategic Goals",href:"/strategic-goals"},
@@ -383,16 +383,15 @@ export default async function DetailPage({ params }: { params: Promise<{ slug: s
       {visual && <div className="detail-image"><ResponsivePhoto photo={visual} width={900} height={580} sizes="(max-width: 800px) 100vw, 45vw" /><span>{visual.alt}</span></div>}
     </div></section>
     <section className="detail-priorities section cream"><div className="container">
-      <div className="sectionhead"><div><div className="eyebrow">Explore in detail</div><h2>{strategyPage ? "Our strategic priorities" : membershipPage ? "Membership information" : "Key areas and opportunities"}</h2></div>
-        <p>{strategyPage ? "These priorities reflect the Chamber's strategic direction." : "Explore the main themes and information related to this subject."}</p></div>
+      <div className="sectionhead"><div><h2>{strategyPage ? "Our strategic priorities" : membershipPage ? "Membership information" : `Key areas: ${data.title}`}</h2></div></div>
       <div className="detail-feature-grid">{data.items.map((item,index)=><article className="detail-feature" key={item.title}>
         <span className="detail-feature-number">{String(index+1).padStart(2,"0")}</span>
         <h3>{item.title}</h3><p>{item.text}</p>
       </article>)}</div>
     </div></section>
-    <section className="detail-related"><div className="container"><div className="eyebrow">Continue exploring</div><h2>Discover more from the Chamber</h2>
+    <section className="detail-related"><div className="container"><h2>Related information</h2>
       <div className="detail-related-grid">{related.map(link=><Link href={link.href} key={link.href}>{link.title}<ArrowUpRight size={18}/></Link>)}</div>
     </div></section>
-    <section className="cta"><div className="container"><div><div className="kicker">Connect with us</div><h2>Build connections. Create opportunity.</h2><p>Explore membership, enterprise services and partnerships in Buganda and beyond.</p></div><Link className="btn gold" href="/contact">Contact us <ArrowRight size={16}/></Link></div></section>
+    <section className="cta"><div className="container"><div><div className="kicker">Connect with us</div><h2>Contact the Chamber</h2></div><Link className="btn gold" href="/contact">Contact us <ArrowRight size={16}/></Link></div></section>
   </main></Shell>;
 }

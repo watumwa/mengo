@@ -37,7 +37,7 @@ export default function Services() {
   },
   {
     "eyebrow": "Find your starting point",
-    "title": "Choose the area that matters to you",
+    "title": "Membership and trade resources",
     "text": "Different businesses need different kinds of support. Start by exploring the Chamber's membership pathways or strategic priorities.",
     "cards": [
       {

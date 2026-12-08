@@ -6,7 +6,7 @@ export default function Economy() {
     image={realPhotos.coffeeContainer} imageCaption="Coffee sacks stacked in a shipping container at Mwanyi Terimba." gallery={[{ photo: realPhotos.pewosaAgriculture, label: "Agricultural seedlings at a CBS PEWOSA demonstration" }, { photo: realPhotos.k2Launch, label: "Enterprise gathering at a K2 Telecom event" }]} sections={[
   {
     "eyebrow": "Economic activity",
-    "title": "The sectors behind livelihoods",
+    "title": "Key economic sectors",
     "text": "Buganda's economy brings together a wide range of enterprises, from small traders and farming communities to manufacturers and service providers.",
     "cards": [
       {
@@ -25,7 +25,7 @@ export default function Economy() {
   },
   {
     "eyebrow": "Explore opportunities",
-    "title": "Connect with the commercial ecosystem",
+    "title": "Business networks and markets",
     "text": "The Chamber's priorities include stronger market linkages, enterprise development and useful business information.",
     "cards": [
       {
