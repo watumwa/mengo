@@ -25,12 +25,12 @@ function Portrait({ leader, featured = false }: { leader: Leader; featured?: boo
     <Image src={leader.photo.src} alt={leader.photo.alt} fill
       sizes={featured ? "(max-width: 680px) 42vw, (max-width: 1050px) 25vw, 245px" : "(max-width: 520px) 40vw, (max-width: 900px) 45vw, 280px"}
       quality={90} priority={featured && leader.role === "Chairman"}
-      style={{ objectFit: "contain", objectPosition: "center" }} />
+      style={{ objectFit: "contain", objectPosition: "center", backgroundColor: "#ffffff" }} />
   </figure>;
 }
 
 function Profile({ leader, featured = false }: { leader: Leader; featured?: boolean }) {
-  return <article className={"mcl-profile" + (featured ? " mcl-profile--featured" : "")}>
+  return <article className={"mcl-profile" + (featured ? " mcl-profile--featured" : "") + (leader.role === "Chairman" ? " mcl-profile--chair" : "")}>
     <Portrait leader={leader} featured={featured}/>
     <div className="mcl-profile-copy">
       <p className="mcl-position">{leader.role}</p>
@@ -52,27 +52,27 @@ export default function Leadership() {
         <nav className="mcl-breadcrumb" aria-label="Breadcrumb"><Link href="/">Home</Link><span aria-hidden="true">/</span><Link href="/about">Chamber</Link><span aria-hidden="true">/</span><span aria-current="page">Leadership</span></nav>
         <div className="mcl-intro-grid">
           <div><p className="mcl-eyebrow">Mengo Chamber of Commerce Limited</p><h1>Leadership &amp; Governance</h1><div className="mcl-accent" aria-hidden="true"/></div>
-          <p>Meet the leaders of the Chamber, bringing together strategic oversight, accountability and a commitment to enterprise development.</p>
+          <p>Meet the Chairman, Vice Chairman, Board members and Secretary of Mengo Chamber of Commerce Limited.</p>
         </div>
       </div></header>
 
       <section className="mcl-structure" aria-labelledby="mcl-executive-title"><div className="bp-shell">
-        <div className="mcl-section-heading"><p className="mcl-eyebrow">Board leadership</p><h2 id="mcl-executive-title">Chairman &amp; Vice Chairman</h2></div>
+        <div className="mcl-section-heading"><h2 id="mcl-executive-title">Chairman &amp; Vice Chairman</h2></div>
         <div className="mcl-executive-grid"><Profile leader={chair} featured/><Profile leader={vice} featured/></div>
       </div></section>
 
       <section className="mcl-board" aria-labelledby="mcl-board-title"><div className="bp-shell">
-        <div className="mcl-section-heading"><p className="mcl-eyebrow">Governance &amp; stewardship</p><h2 id="mcl-board-title">Board members</h2></div>
+        <div className="mcl-section-heading"><h2 id="mcl-board-title">Board members</h2></div>
         <div className="mcl-member-grid">{members.map(leader => <Profile key={leader.name} leader={leader}/>)}</div>
         <section className="mcl-secretary" aria-labelledby="mcl-secretary-title">
-          <div><p className="mcl-eyebrow">Board administration</p><h2 id="mcl-secretary-title">Board Secretary</h2></div>
+          <div><h2 id="mcl-secretary-title">Board Secretary</h2></div>
           <article className="mcl-secretary-profile"><div className="mcl-secretary-symbol" aria-hidden="true"><UserRound size={30} strokeWidth={1.25}/></div><div><p className="mcl-position">{secretary.role}</p><h3>{secretary.name}</h3><p className="mcl-affiliation">{secretary.affiliation}</p></div></article>
         </section>
       </div></section>
 
       <section className="mcl-inauguration" aria-labelledby="mcl-inauguration-title"><div className="bp-shell mcl-story-grid">
         <figure className="mcl-group-photo"><ResponsivePhoto photo={realPhotos.chamberInauguration} width={1000} height={650} sizes="(max-width:760px) 100vw, 58vw"/><figcaption>Group photograph from the inauguration of Mengo Chamber of Commerce Limited.</figcaption></figure>
-        <div><p className="mcl-eyebrow">Mengo Chamber of Commerce</p><h2 id="mcl-inauguration-title">Building the Chamber together</h2><p>Explore the Chamber’s mandate, values and approach to connecting enterprises and supporting business growth.</p><Link className="mcl-text-link" href="/about">Our story &amp; mandate <ArrowRight size={16} aria-hidden="true"/></Link></div>
+        <div><h2 id="mcl-inauguration-title">The Chamber’s inauguration</h2><p>Explore the Chamber’s mandate, values and approach to connecting enterprises and supporting business growth.</p><Link className="mcl-text-link" href="/about">Our story &amp; mandate <ArrowRight size={16} aria-hidden="true"/></Link></div>
       </div></section>
 
       <section className="mcl-governance" aria-labelledby="mcl-governance-title"><div className="bp-shell mcl-governance-grid">
