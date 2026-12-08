@@ -19,3 +19,6 @@
 @media(max-width:680px){.heading,.controls,.grid{grid-template-columns:minmax(0,1fr)}.card{padding:20px}.controls{padding:16px}.heading{gap:14px}}
 
 .group{scroll-margin-top:120px;margin-top:clamp(26px,4vw,46px)}.groupHeading{padding:0 0 13px;border-bottom:1px solid #d6dfe7;margin:0 0 18px!important;font-size:clamp(24px,2.7vw,34px)!important}.groupEmpty{padding:12px 0}.directory{scroll-margin-top:120px}
+
+/* Photograph-led existing cards; no duplicate directory or invented fallback images. */
+.photo{margin:-24px -24px 3px;width:calc(100% + 48px);background:#edf2f7;border-radius:3px 3px 0 0;overflow:hidden;border-bottom:1px solid #d6dfe7}.photo img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:center}.photo figcaption{background:#fff;color:#465b70;font-size:11px;line-height:1.5;padding:8px 14px;overflow-wrap:anywhere}.photo figcaption a{color:#163d73;text-decoration:underline;text-underline-offset:2px}.card:has(.photo) .icon{width:32px;height:32px}.card:has(.photo) .icon svg{width:18px;height:18px}@media(max-width:680px){.photo{margin:-20px -20px 3px;width:calc(100% + 40px)}}

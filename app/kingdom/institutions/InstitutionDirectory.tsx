@@ -2,6 +2,7 @@
 import { useEffect, useState } from "react";
 import { ArrowUpRight, Building2, GraduationCap, Landmark, Search, BookOpen, Radio, HeartHandshake, MapPin, BriefcaseBusiness } from "lucide-react";
 import { institutions } from "./institutionData";
+import { institutionPhotos, type InstitutionPhoto } from "./institutionPhotos";
 import styles from "./institutions.module.css";
 
 const categories = ["All", "Schools", "Higher education", "Education support", "Enterprise & finance", "Land & property", "Media & technology", "Culture & development"];
@@ -12,6 +13,15 @@ const groups = [
   { id: "development-institutions", title: "Culture & community development", categories: ["Culture & development"] },
 ];
 const icons = { Schools: BookOpen, "Higher education": GraduationCap, "Education support": GraduationCap, "Enterprise & finance": BriefcaseBusiness, "Land & property": Landmark, "Media & technology": Radio, "Culture & development": HeartHandshake };
+
+function InstitutionImage({ photo }: { photo: InstitutionPhoto }) {
+  const [failed, setFailed] = useState(false);
+  if (failed) return null;
+  return <figure className={styles.photo}>
+    <img src={photo.src} alt={photo.alt} width={960} height={640} loading="lazy" decoding="async" referrerPolicy="no-referrer" onError={()=>setFailed(true)} />
+    <figcaption>{photo.source ? <a href={photo.source} target="_blank" rel="noopener noreferrer">{photo.credit}</a> : photo.credit}{photo.license && <> · <a href={photo.license} target="_blank" rel="noopener noreferrer">Licence</a> · fitted to frame</>}</figcaption>
+  </figure>;
+}
 
 export function InstitutionDirectory() {
   const [category, setCategory] = useState("All");
@@ -26,6 +36,7 @@ export function InstitutionDirectory() {
   }, []);
   const filtered = institutions.filter(item => (category === "All" || item.category === category) && (relationship === "All" || (relationship === "KEF participants" ? item.relationship === "KEF participation" : item.relationship !== "KEF participation")) && [item.name,item.category,item.location,item.description,item.relationship].join(" ").toLowerCase().includes(query.trim().toLowerCase()));
   const renderCard = (item: (typeof institutions)[number]) => { const Icon=icons[item.category as keyof typeof icons] || Building2; return <article className={styles.card} key={item.name}>
+    {institutionPhotos[item.name] && <InstitutionImage photo={institutionPhotos[item.name]} />}
     <div className={styles.meta}><span className={styles.icon}><Icon size={24} strokeWidth={1.7} aria-hidden="true"/></span><span className={styles.category}>{item.category}</span></div>
     <h3>{item.name}</h3><p className={styles.relation}>{item.relationship === "KEF participation" ? "Named in KEF reporting" : item.relationship}</p>
     {item.location && <p className={styles.location}><MapPin size={15} aria-hidden="true"/>{item.location}</p>}

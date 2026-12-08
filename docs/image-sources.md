@@ -30,3 +30,17 @@ Sites without verified photo permissions use text and official source links, pen
 
 ## Schools and Kingdom institutions
 The institution directory uses neutral sector icons and retains the existing contextual photographs on the page. Individual campus photography and institutional logos were not imported from third-party websites without permission. Directory information is based on the Kingdom agency list, BICUL subsidiaries and official Kingdom secondary school and KEF reports. KEF participation is not presented as legal ownership or a current funding guarantee.
+
+## Individual institution photographs
+Images now appear within existing directory cards. The MRU Kirumba photograph has a verified CC BY-SA 4.0 licence; the original file and licence are linked. Five additional online photographs are externally linked to the respective institution's published source; these are credited but reuse permission is not established. Obtain approval before final public launch or remove/replace them. Five matching photographs from the client collection retain contextual captions; confirm client publication permission. Failed external images are hidden gracefully, and unmatched entries remain text/icon-based. No stock or AI-generated substitutes.
+- Muteesa I Royal University: School of Engineering main block at Kirumba campus, Masaka. [Source](https://commons.wikimedia.org/wiki/File:Muteesa_I_Royal_University's_School_of_Engineering_main_block_at_Kirumba_Campus._The_School_of_Engineering_is_located_at_the_main_campus_in_Kirumba-Masaka_due_to_its_history_of_having_been_a_Technical_School_with_the_required_facilities.jpg).
+- Buganda Royal Institute of Business and Technical Education (BRIBTE): Campus courtyard and academic block during a Buganda Royal Institute event. [Source](https://x.com/BRoyalInstitute).
+- Lubiri Nnaabagereka Nursery and Primary School: Landscaped compound at Lubiri Nabagereka Primary School. [Source](https://lubirinabagerekaps.com/?nav=activities&story=11).
+- Lubiri High School — Mengo Campus: Signposted entrance to Lubiri High School, Mengo. [Source](https://lubirihighschoolmengo.ac.ug/about-us/).
+- Lubiri High School — Buloba Campus: Nnamasole Sarah building at Lubiri High School Buloba during school assembly. [Source](https://x.com/LubiriHighSch/status/1619873498318647298).
+- Metropolitan International University: Entrance to Metropolitan International University. [Source](https://miu.ac.ug/).
+- Mwanyi Terimba: Mwanyi Terimba coffee products displayed at the business premises. Chamber-supplied photograph.
+- Buganda Broadcasting Service (BBS Terefayina): Panel at the BBS Business Forum. Chamber-supplied photograph.
+- Central Broadcasting Service (CBS FM): Community gathering at CBS Enkuuka. Chamber-supplied photograph.
+- Nnabagereka Development Foundation: Panel at the Nnaabagereka Ekisaakaate programme. Chamber-supplied photograph.
+- CBS PEWOSA Programme: Agribusiness demonstration at a CBS PEWOSA programme. Chamber-supplied photograph.
