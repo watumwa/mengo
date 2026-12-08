@@ -77,7 +77,7 @@ function BoardProfile({ leader }: { leader: Leader }) {
       {leader.photo ? (
         <Portrait leader={leader} sizes="(max-width: 520px) 38vw, (max-width: 980px) 46vw, 380px" />
       ) : (
-        <div className="mcl-member-type" aria-hidden="true">MCCL</div>
+        <div className="mcl-member-type" aria-hidden="true">Mengo Chamber of Commerce</div>
       )}
       <div className="mcl-member-info">
         <p className="mcl-position">{leader.role}</p>
@@ -112,8 +112,7 @@ export default function Leadership() {
                 <h1>Our leadership</h1>
               </div>
               <p>
-                Meet the people serving in the Chamber's published leadership
-                and Board positions.
+                Meet the Chairman, Vice Chairman and members of the Chamber's Board.
               </p>
             </div>
           </div>
@@ -123,10 +122,9 @@ export default function Leadership() {
           <div className="bp-shell">
             <div className="mcl-structure-heading">
               <p className="mcl-eyebrow">Chamber leadership</p>
-              <h2 id="mcl-structure-title">Leadership at a glance</h2>
+              <h2 id="mcl-structure-title">Chairman and Vice Chairman</h2>
               <p className="mcl-structure-note">
-                This diagram groups published positions for easy reference;
-                it does not define formal reporting relationships.
+                Profiles are grouped by published position, not formal reporting relationships.
               </p>
             </div>
 
@@ -135,7 +133,7 @@ export default function Leadership() {
                 <LeadershipProfile leader={chair} rank="chair" />
               </div>
 
-              <div className="mcl-chart-connector" aria-hidden="true" />
+              
 
               <div className="mcl-level mcl-level--vice">
                 <LeadershipProfile leader={vice} rank="vice" />
@@ -150,7 +148,7 @@ export default function Leadership() {
                 <span className="mcl-board-rule" aria-hidden="true" />
               </div>
 
-              <div className="mcl-board-branches" aria-hidden="true" />
+              
 
               <div className="mcl-member-grid" aria-labelledby="mcl-board-title">
                 {members.map((leader) => (

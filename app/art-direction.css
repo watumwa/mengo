@@ -1034,3 +1034,48 @@ main:not(.mc-nema-home):not(.business-directory-page) .connect-match-grid articl
     align-self: flex-start;
   }
 }
+
+
+/* Board review: shared public editorial finish. Keep page-specific layouts and authentic photographs. */
+:root {
+  --mc-board-navy: #0b2042;
+  --mc-board-ink: #182e49;
+  --mc-board-muted: #465b70;
+  --mc-board-paper: #f7f6f2;
+  --mc-board-rule: #d6dfe7;
+  --mc-board-gold: #b99a55;
+}
+.bp-header .bp-nav-wrap { background: var(--mc-board-navy); }
+.bp-header :is(.bp-nav-link,.bp-nav-trigger)[aria-current="page"]::after { opacity: 1; transform: scaleX(1); background: #f1d17b; }
+.bp-header .bp-search-button { min-width: 44px; min-height: 44px; }
+.bp-footer { background: var(--mc-board-navy); }
+.bp-editorial-page .bp-editorial-section { padding-block: clamp(48px,5.8vw,80px); }
+.bp-editorial-page .bp-editorial-section-soft { background: var(--mc-board-paper); }
+.bp-editorial-page .bp-editorial-section h2 { color: var(--mc-board-navy); font-size: clamp(30px,3.4vw,49px); line-height: 1.14; }
+.bp-editorial-page .bp-editorial-lead { color: var(--mc-board-muted); font-size: clamp(16px,1.3vw,18px); line-height: 1.75; }
+.bp-editorial-page .bp-editorial-card-grid article h3 { color: var(--mc-board-navy); overflow-wrap: anywhere; }
+.bp-editorial-page .bp-editorial-card-grid article p { color: var(--mc-board-muted); font-size: 15px; line-height: 1.7; }
+.bp-editorial-page:not(.bp-editorial--journal) .bp-editorial-card-grid article { border: 1px solid var(--mc-board-rule); border-radius: 6px; box-shadow: none; }
+.bp-editorial-page .bp-editorial-card-grid article a { gap: 8px; }
+.bp-editorial-page .bp-editorial-card-grid article a svg { margin-top: 0; flex-shrink: 0; }
+.bp-editorial-page .bp-editorial-media-card { border-radius: 6px; box-shadow: 0 8px 24px rgba(11,32,66,.08); }
+.bp-editorial-page .bp-editorial-media-meta { flex-wrap: wrap; }
+.bp-editorial-page .bp-editorial-media-meta figcaption { color: var(--mc-board-muted); font-size: 13px; }
+.bp-editorial-page .bp-editorial-cta { background: var(--mc-board-navy); padding-block: clamp(32px,5vw,60px); }
+.bp-editorial-page .bp-editorial-cta h2 { font-size: clamp(27px,3vw,42px); }
+.bp-editorial-page .bp-editorial-cta a { min-height: 44px; }
+.bp-membership-invitation { background: var(--mc-board-paper); padding-block: 28px; border-bottom: 1px solid var(--mc-board-rule); }
+.bp-membership-invitation > .bp-shell { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px; }
+.bp-membership-invitation h2 { margin: 0; color: var(--mc-board-navy); font: 700 clamp(22px,2.5vw,30px)/1.2 Georgia,serif; }
+.bp-membership-invitation p { margin: 8px 0 0; color: var(--mc-board-muted); font-size: 15px; line-height: 1.6; }
+.bp-membership-invitation a { display: inline-flex; align-items: center; justify-content: center; gap: 12px; min-height: 48px; padding: 12px 20px; color: white; background: var(--mc-board-navy); border-radius: 5px; font-weight: 700; }
+.bp-membership-invitation a:hover { background: #163d73; }
+.bp-editorial--feature .bp-membership-invitation + .bp-editorial-media { padding-top: 24px; }
+.bp-editorial--feature .bp-membership-invitation + .bp-editorial-media > .bp-shell { margin-top: 0; }
+@media(max-width:760px) {
+  .bp-editorial-page .bp-editorial-card-grid { grid-template-columns: minmax(0,1fr); }
+  .bp-editorial-page .bp-editorial-card-grid article:last-child:nth-child(odd) { grid-column: auto; }
+  .bp-editorial-page .bp-editorial-media-meta { align-items: flex-start; }
+  .bp-editorial-page .bp-editorial-media-meta .bp-source-link { white-space: normal; min-height: 44px; }
+  .bp-editorial-page .bp-editorial-cta a { white-space: normal; }
+}

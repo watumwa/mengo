@@ -68,7 +68,7 @@ export function BlueprintPage({ eyebrow, title, description, heroImage, image, f
                 {card.label && <span>{card.label}</span>}
                 <h3>{card.title}</h3>
                 <p>{card.text}</p>
-                {card.href && <Link href={card.href}>Read more <ArrowRight size={15} aria-hidden="true" /></Link>}
+                {card.href && <Link href={card.href} aria-label={`Read more about ${card.title}`}>Read more <ArrowRight size={15} aria-hidden="true" /></Link>}
               </article>
             )}</div>}
           </div>
@@ -86,8 +86,7 @@ export function BlueprintPage({ eyebrow, title, description, heroImage, image, f
       {action && <section className="bp-editorial-cta"><div className="bp-shell"><div>
         <p className="bp-eyebrow">RELATED INFORMATION</p>
         <h2>{action.label}</h2>
-        <p>Explore related information about {eyebrow.toLowerCase()} and the Chamber's work.</p>
-      </div><Link href={action.href}>Read more <ArrowUpRight size={18} aria-hidden="true" /></Link></div></section>}
+        </div><Link href={action.href} aria-label={`Continue: ${action.label}`}>Continue <ArrowUpRight size={18} aria-hidden="true" /></Link></div></section>}
     </main>
   </Shell>;
 }
