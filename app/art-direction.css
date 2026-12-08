@@ -1116,3 +1116,44 @@ main:not(.mc-nema-home):not(.business-directory-page) .connect-match-grid articl
   .mc-nema-home .mc-nema-hero-actions { align-items: stretch; flex-direction: column; }
   .mc-nema-home .mc-nema-hero-actions a { justify-content: center; }
 }
+
+
+/* Kingdom editorial families: distinct visual treatments without changing factual content,
+   the existing photographic inventory or the interactive county explorer. */
+.bp-kingdom-breadcrumb { display:flex; align-items:center; flex-wrap:wrap; gap:9px; padding-block:17px; font-size:13px; color:#465b70; }
+.bp-kingdom-breadcrumb a { color:#0b2042; }
+.bp-kingdom-breadcrumb a:hover { text-decoration:underline; }
+.bp-editorial-page:is(.bp-kingdom-culture,.bp-kingdom-institutions,.bp-kingdom-development,.bp-kingdom-counties) .bp-page-hero {
+  background:#0b2042; min-height:0; padding-block:clamp(42px,5.5vw,76px);
+}
+.bp-editorial-page:is(.bp-kingdom-culture,.bp-kingdom-institutions,.bp-kingdom-development,.bp-kingdom-counties) .bp-page-hero::after { display:none; }
+.bp-editorial-page:is(.bp-kingdom-culture,.bp-kingdom-institutions,.bp-kingdom-development,.bp-kingdom-counties) .bp-page-hero h1 {
+  font-size:clamp(38px,5vw,64px); line-height:1.1; text-wrap:balance;
+}
+.bp-editorial-page.bp-kingdom-leadership .bp-page-hero--image {
+  background-image:linear-gradient(90deg,rgba(0,0,0,.88),rgba(0,0,0,.58) 55%,rgba(0,0,0,.16)),var(--bp-page-hero-image);
+  background-size:100% 100%,cover; background-position:center,var(--bp-page-hero-position);
+}
+.bp-editorial-page.bp-kingdom-leadership .bp-page-hero--image::after { display:none; }
+.bp-kingdom-leadership .bp-editorial-intro-split-media .bp-editorial-media-card img { object-fit:contain; aspect-ratio:4/5; max-height:540px; background:#f0ece5; }
+.bp-editorial-page.bp-kingdom-leadership .bp-editorial-card-grid article,
+.bp-editorial-page.bp-kingdom-institutions .bp-editorial-card-grid article { border:0; border-bottom:1px solid #d6dfe7; border-radius:0; background:transparent; box-shadow:none; }
+.bp-editorial-page.bp-kingdom-leadership .bp-editorial-card-grid article { border-left:3px solid #b99a55; }
+.bp-kingdom-culture .bp-editorial-media { padding-top:28px; }
+.bp-kingdom-culture .bp-editorial-media>.bp-shell { margin-top:0; }
+.bp-kingdom-culture .bp-editorial-media img { aspect-ratio:16/8; }
+.bp-kingdom-culture .bp-related-photo-grid figure { border-radius:4px; box-shadow:none; }
+.bp-editorial-page.bp-kingdom-institutions .bp-editorial-section:first-child .bp-editorial-card-grid { grid-template-columns:repeat(3,minmax(0,1fr)); }
+.bp-editorial-page.bp-kingdom-institutions .bp-editorial-section:first-child .bp-editorial-card-grid article:last-child:nth-child(odd) { grid-column:auto; }
+.bp-kingdom-development .bp-editorial-media { padding-top:30px; }
+.bp-kingdom-development .bp-editorial-media img { aspect-ratio:16/8; }
+.bp-kingdom-development .bp-related-photo-grid { background:transparent; }
+.bp-editorial-page.bp-kingdom-development .bp-editorial-card-grid article { border-bottom:2px solid #d6dfe7; }
+.bp-kingdom-counties .bp-editorial-section:first-child { padding-top:44px; }
+.bp-editorial-page.bp-kingdom-counties .bp-editorial-card-grid article { border-top:3px solid #b99a55; }
+@media(max-width:760px) {
+  .bp-editorial-page.bp-kingdom-institutions .bp-editorial-section:first-child .bp-editorial-card-grid { grid-template-columns:minmax(0,1fr); }
+  .bp-kingdom-culture .bp-editorial-media img,.bp-kingdom-development .bp-editorial-media img { aspect-ratio:4/3; }
+  .bp-editorial-page.bp-kingdom-leadership .bp-page-hero--image { background-image:linear-gradient(90deg,rgba(0,0,0,.85),rgba(0,0,0,.58)),var(--bp-page-hero-image); }
+  .bp-kingdom-leadership .bp-editorial-intro-split-media .bp-editorial-media-card img { max-height:420px; }
+}

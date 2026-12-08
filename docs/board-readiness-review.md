@@ -27,3 +27,6 @@ Source review against main commit 657d3e14e8b5e78edaa739b02b0210cad4b61577. This
 
 ## History page — dedicated heritage layout
 Replaced the generic feature page with a split palace photograph and introductory text, semantic historical timeline, two contextual heritage stories, official sources and responsive layout. Kept the existing three photographs and updated the photo audit to recognise the dedicated hero while retaining its distinctness checks. Timeline references: https://buganda.or.ug/history-of-buganda/ and https://www.loc.gov/item/2021666785/. Browser verification and institutional approval remain required.
+
+## Remaining Kingdom pages
+Added optional scoped Kingdom editorial themes and breadcrumbs, a restrained royal portrait layout, culture-led photo feature, institutional editorial list, development journal and county-map-led presentation. The source-level photo audit and map component are retained. No new images or claims of institutional achievements were added.

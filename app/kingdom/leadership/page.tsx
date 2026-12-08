@@ -2,9 +2,9 @@ import { BlueprintPage } from "../../BlueprintPage";
 import { realPhotos } from "../../realPhotos";
 
 export default function KingdomLeadership() {
-  return <BlueprintPage presentation="split"
+  return <BlueprintPage presentation="split" kingdomTheme="leadership"
     eyebrow="Kingdom Leadership"
-    title="Traditional Leadership & Institutions"
+    title="Leadership of the Kingdom"
     description="An introduction to the institutions and traditional leadership structures of the Kingdom of Buganda."
     heroImage={realPhotos.kabakaPalaceHero}
     image={realPhotos.kabakaPortrait}
@@ -18,7 +18,7 @@ export default function KingdomLeadership() {
     ]} sections={[
   {
     "eyebrow": "Traditional leadership",
-    "title": "The institutions of the Kingdom",
+    "title": "The Kabaka and royal institutions",
     "text": "The Kabaka is central to Buganda's traditional monarchy. The Katikkiro and the Lukiiko are among the institutions associated with the Kingdom's administration and public life.",
     "cards": [
       {
@@ -36,7 +36,7 @@ export default function KingdomLeadership() {
     ]
   },
   {
-    "eyebrow": "Local organisation",
+    "eyebrow": "Traditional administration",
     "title": "Masaza and Gombolola",
     "text": "Traditional county and subcounty structures help explain Buganda's historical and cultural geography. They should not be confused with Uganda's current district administration.",
     "cards": [

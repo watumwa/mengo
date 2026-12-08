@@ -3,7 +3,7 @@ import { realPhotos } from "../../realPhotos";
 import { MasazaGoogleExplorer } from "../../MasazaGoogleExplorer";
 
 export default function Masaza() {
-  return <BlueprintPage
+  return <BlueprintPage kingdomTheme="counties"
     eyebrow="Masaza & Gombolola"
     title="The Traditional Counties of Buganda"
     description="Explore the traditional Masaza and the regional identity they represent within the Kingdom of Buganda."
@@ -30,7 +30,7 @@ export default function Masaza() {
   },
   {
     "eyebrow": "Communities and commerce",
-    "title": "Local identity, local enterprise",
+    "title": "Regional communities and commerce",
     "text": "The Masaza provide valuable cultural context for understanding place-based traditions, community links and commercial activity.",
     "cards": [
       {

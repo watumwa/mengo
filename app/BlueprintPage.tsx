@@ -16,6 +16,7 @@ export type BlueprintPageProps = {
   image?: ChamberPhoto;
   feature?: ReactNode;
   presentation?: EditorialPresentation;
+  kingdomTheme?: "culture" | "leadership" | "institutions" | "development" | "counties";
   imageCaption?: string;
   gallery?: Array<{ photo: ChamberPhoto; label: string }>;
   source?: { label: string; href: string };
@@ -23,10 +24,11 @@ export type BlueprintPageProps = {
   action?: { label: string; href: string };
 };
 
-export function BlueprintPage({ eyebrow, title, description, heroImage, image, feature, presentation = "classic", imageCaption, gallery, source, sections, action }: BlueprintPageProps) {
+export function BlueprintPage({ eyebrow, title, description, heroImage, image, feature, presentation = "classic", kingdomTheme, imageCaption, gallery, source, sections, action }: BlueprintPageProps) {
   const splitIntro = presentation === "split" && Boolean(image) && sections.length > 0;
   return <Shell>
-    <main className={`bp-editorial-page bp-editorial--${presentation}`}>
+    <main className={`bp-editorial-page bp-editorial--${presentation}${kingdomTheme ? ` bp-kingdom-${kingdomTheme}` : ""}`}>
+      {kingdomTheme && <nav className="bp-kingdom-breadcrumb bp-shell" aria-label="Breadcrumb"><Link href="/">Home</Link><span aria-hidden="true">/</span><Link href="/kingdom">Kingdom</Link><span aria-hidden="true">/</span><span aria-current="page">{eyebrow}</span></nav>}
       <PageHero eyebrow={eyebrow} title={title} description={description} backgroundImage={heroImage?.src} backgroundPosition={heroImage?.position} />
       {feature}
       {!splitIntro && (image || source) && <section className="bp-editorial-media"><div className="bp-shell">

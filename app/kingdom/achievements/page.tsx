@@ -2,7 +2,7 @@ import { BlueprintPage } from "../../BlueprintPage";
 import { realPhotos } from "../../realPhotos";
 
 export default function Achievements() {
-  return <BlueprintPage presentation="journal"
+  return <BlueprintPage presentation="journal" kingdomTheme="development"
     eyebrow="Kingdom Development"
     title="Community & Economic Development"
     description="Explore the themes connecting enterprise, institutions and community development across Buganda."
@@ -14,7 +14,7 @@ export default function Achievements() {
     ]} sections={[
   {
     "eyebrow": "Areas of contribution",
-    "title": "Development that matters to communities",
+    "title": "Community development priorities",
     "text": "Agriculture, education, health, heritage, enterprise and infrastructure are important areas for community livelihoods and institutional engagement.",
     "cards": [
       {
@@ -33,7 +33,7 @@ export default function Achievements() {
   },
   {
     "eyebrow": "Chamber connections",
-    "title": "Where enterprise fits in",
+    "title": "The Chamber’s role in development",
     "text": "The Chamber's role is to help promote commerce and business participation. Programme achievements should be attributed to the organisations responsible for them.",
     "cards": [
       {
