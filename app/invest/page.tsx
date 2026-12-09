@@ -2,7 +2,7 @@ import { BlueprintPage } from "../BlueprintPage";
 import { realPhotos } from "../realPhotos";
 
 export default function Invest(){
- return <BlueprintPage presentation="feature" eyebrow="Trade & Investment" title="Explore Investment Potential in Buganda" description="Understand the sectors, partnerships and enterprise opportunities that can support long-term economic growth." image={realPhotos.coffeeProducts} imageCaption="Value-added coffee products from Mwanyi Terimba." gallery={[{ photo: realPhotos.coffeeContainer, label: "Coffee prepared for regional and international markets" }, { photo: realPhotos.enterpriseGroup, label: "Enterprise team outside Rexba Ltd" }]} sections={[
+ return <BlueprintPage leadPhoto={realPhotos.heroKampalaSkyline} presentation="feature" eyebrow="Trade & Investment" title="Explore Investment Potential in Buganda" description="Understand the sectors, partnerships and enterprise opportunities that can support long-term economic growth." image={realPhotos.coffeeProducts} imageCaption="Value-added coffee products from Mwanyi Terimba." gallery={[{ photo: realPhotos.coffeeContainer, label: "Coffee prepared for regional and international markets" }, { photo: realPhotos.enterpriseGroup, label: "Enterprise team outside Rexba Ltd" }]} sections={[
   {
     "eyebrow": "Investment landscape",
     "title": "Investment sectors",

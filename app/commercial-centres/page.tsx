@@ -2,7 +2,7 @@ import { BlueprintPage } from "../BlueprintPage";
 import { realPhotos } from "../realPhotos";
 
 export default function CommercialCentres() {
-  return <BlueprintPage presentation="split" eyebrow="Markets & Trading Centres" title="Where Business Happens" description="Markets and commercial centres bring together traders, customers, suppliers and services throughout Buganda."
+  return <BlueprintPage leadPhoto={realPhotos.heroOwinoMarket} presentation="split" eyebrow="Markets & Trading Centres" title="Where Business Happens" description="Markets and commercial centres bring together traders, customers, suppliers and services throughout Buganda."
     image={realPhotos.marketStalls} imageCaption="Market stalls and local trading activity, from the REXBA collection." gallery={[{ photo: realPhotos.enterpriseGroup, label: "Entrepreneurs outside the Rexba Ltd offices" }, { photo: realPhotos.coffeeContainer, label: "Coffee prepared for regional and international markets" }]} sections={[
   {
     "eyebrow": "Commercial life",

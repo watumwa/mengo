@@ -3,6 +3,7 @@ export type ChamberPhoto = {
   alt: string;
   position?: string;
   fit?: "cover" | "contain";
+  credit?: { author: string; source: string; license: string; licenseUrl: string };
 };
 
 /*
@@ -231,5 +232,47 @@ export const realPhotos = {
     src: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Twekobe.jpg/1280px-Twekobe.jpg",
     alt: "Frontal photograph of Twekobe Palace in Mengo, with its central dome and gardens, by Kateregga1 (CC BY-SA 4.0)",
     position: "center",
+  },
+  heroKigandaDance: {
+    src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Kiganda_traditional_dance_during_a_buganda_function7.jpg/1280px-Kiganda_traditional_dance_during_a_buganda_function7.jpg",
+    alt: "Kiganda traditional dance at a cultural gathering in Mawokota",
+    position: "center 58%",
+    credit: { author: "Samson Ssemakadde", source: "https://commons.wikimedia.org/wiki/File:Kiganda_traditional_dance_during_a_buganda_function7.jpg", license: "CC0 1.0", licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/" },
+  },
+  heroLukaya: {
+    src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Rice_Plantation_in_Lukaya%2C_Masaka_District.jpg/1280px-Rice_Plantation_in_Lukaya%2C_Masaka_District.jpg",
+    alt: "Rice fields along the Kampala–Masaka highway at Lukaya",
+    position: "center 70%",
+    credit: { author: "Emma Oruk", source: "https://commons.wikimedia.org/wiki/File:Rice_Plantation_in_Lukaya%2C_Masaka_District.jpg", license: "CC BY-SA 4.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/" },
+  },
+  heroKasubiMarket: {
+    src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Fruits_stall_in_Kasubi_market.jpg/1280px-Fruits_stall_in_Kasubi_market.jpg",
+    alt: "Fresh produce at Kasubi Market, Kampala",
+    position: "center 60%",
+    credit: { author: "Bruno ashimwe winks", source: "https://commons.wikimedia.org/wiki/File:Fruits_stall_in_Kasubi_market.jpg", license: "CC BY-SA 4.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/" },
+  },
+  heroCoffeeRoastery: {
+    src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/A_worker_at_the_roastery_checks_on_the_progress_of_coffee_beans_in_the_roasting_machine.jpg/1280px-A_worker_at_the_roastery_checks_on_the_progress_of_coffee_beans_in_the_roasting_machine.jpg",
+    alt: "A worker operating a coffee roasting machine in Uganda",
+    position: "center",
+    credit: { author: "Jameswasswa", source: "https://commons.wikimedia.org/wiki/File:A_worker_at_the_roastery_checks_on_the_progress_of_coffee_beans_in_the_roasting_machine.jpg", license: "CC BY-SA 4.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/" },
+  },
+  heroKampalaSkyline: {
+    src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/View_of_Kampala_city_1.jpg/1280px-View_of_Kampala_city_1.jpg",
+    alt: "A panoramic view of Kampala city",
+    position: "center 60%",
+    credit: { author: "Dr. S-mon", source: "https://commons.wikimedia.org/wiki/File:View_of_Kampala_city_1.jpg", license: "CC BY 4.0", licenseUrl: "https://creativecommons.org/licenses/by/4.0/" },
+  },
+  heroMasakaStreet: {
+    src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/A_street_view_in_Masaka_town_01.jpg/1280px-A_street_view_in_Masaka_town_01.jpg",
+    alt: "A commercial street in Masaka",
+    position: "center 57%",
+    credit: { author: "BalukuBrian", source: "https://commons.wikimedia.org/wiki/File:A_street_view_in_Masaka_town_01.jpg", license: "CC BY-SA 4.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/" },
+  },
+  heroOwinoMarket: {
+    src: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/ST._BALIKUDEMBE_OWINO_MARKET.jpg/1280px-ST._BALIKUDEMBE_OWINO_MARKET.jpg",
+    alt: "View across St. Balikuddembe (Owino) Market in Kampala",
+    position: "center 60%",
+    credit: { author: "Alvinategyeka", source: "https://commons.wikimedia.org/wiki/File:ST._BALIKUDEMBE_OWINO_MARKET.jpg", license: "CC BY-SA 4.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/" },
   },
 } satisfies Record<string, ChamberPhoto>;

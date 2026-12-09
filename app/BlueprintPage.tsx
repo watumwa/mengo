@@ -3,6 +3,7 @@ import Link from "next/link";
 import { ArrowRight, ArrowUpRight, ExternalLink } from "lucide-react";
 import { PageHero, Shell } from "./components";
 import { ResponsivePhoto } from "./ResponsivePhoto";
+import { PhotoPageHero } from "./PhotoPageHero";
 import type { ChamberPhoto } from "./realPhotos";
 
 type ContentCard = { title: string; text: string; href?: string; label?: string };
@@ -13,6 +14,7 @@ export type BlueprintPageProps = {
   title: string;
   description: string;
   heroImage?: ChamberPhoto;
+  leadPhoto?: ChamberPhoto;
   image?: ChamberPhoto;
   feature?: ReactNode;
   featurePlacement?: "before-content" | "after-intro";
@@ -25,12 +27,12 @@ export type BlueprintPageProps = {
   action?: { label: string; href: string };
 };
 
-export function BlueprintPage({ eyebrow, title, description, heroImage, image, feature, featurePlacement = "before-content", presentation = "classic", kingdomTheme, imageCaption, gallery, source, sections, action }: BlueprintPageProps) {
+export function BlueprintPage({ eyebrow, title, description, heroImage, leadPhoto, image, feature, featurePlacement = "before-content", presentation = "classic", kingdomTheme, imageCaption, gallery, source, sections, action }: BlueprintPageProps) {
   const splitIntro = presentation === "split" && Boolean(image) && sections.length > 0;
   return <Shell>
     <main className={`bp-editorial-page bp-editorial--${presentation}${kingdomTheme ? ` bp-kingdom-${kingdomTheme}` : ""}`}>
       {kingdomTheme && <nav className="bp-kingdom-breadcrumb bp-shell" aria-label="Breadcrumb"><Link href="/">Home</Link><span aria-hidden="true">/</span><Link href="/kingdom">Kingdom</Link><span aria-hidden="true">/</span><span aria-current="page">{eyebrow}</span></nav>}
-      <PageHero eyebrow={eyebrow} title={title} description={description} backgroundImage={heroImage?.src} backgroundPosition={heroImage?.position} />
+      {leadPhoto ? <PhotoPageHero eyebrow={eyebrow} title={title} description={description} photo={leadPhoto} /> : <PageHero eyebrow={eyebrow} title={title} description={description} backgroundImage={heroImage?.src} backgroundPosition={heroImage?.position} />}
       {featurePlacement === "before-content" && feature}
       {!splitIntro && (image || source) && <section className="bp-editorial-media"><div className="bp-shell">
         {image && <figure className="bp-editorial-media-card">

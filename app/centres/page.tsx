@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
-import { PageHero, Shell } from "../components";
+import { Shell } from "../components";
+import { PhotoPageHero } from "../PhotoPageHero";
 import { RegionalClusterExplorer } from "../RegionalClusterExplorer";
 import { PhotoMoments } from "../PhotoMoments";
 import { realPhotos } from "../realPhotos";
@@ -9,7 +10,8 @@ export default function RegionalCentres() {
   return (
     <Shell>
       <main>
-        <PageHero
+        <PhotoPageHero
+          photo={realPhotos.heroMasakaStreet}
           eyebrow="Regional Chamber Network"
           title="Explore the Amabendobendo"
           description="Interact with the six Regional Chamber Clusters and the Ssaza that make up the Chamber's regional representation framework."

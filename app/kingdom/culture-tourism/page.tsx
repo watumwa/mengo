@@ -3,7 +3,7 @@ import { realPhotos } from "../../realPhotos";
 import { HeritageDestinations } from "./HeritageDestinations";
 
 export default function CultureTourism() {
-  return <BlueprintPage presentation="feature" kingdomTheme="culture"
+  return <BlueprintPage leadPhoto={realPhotos.heroKigandaDance} presentation="feature" kingdomTheme="culture"
     eyebrow="Culture & Tourism"
     title="Discover Buganda’s Heritage & Tourism"
     description="Discover royal palaces, Kabaka’s Lake, sacred tombs, coronation grounds, waterfalls and the living traditions of the Kingdom."

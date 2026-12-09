@@ -3,7 +3,7 @@ import { realPhotos } from "../../realPhotos";
 import { AgricultureSection } from "./AgricultureSection";
 
 export default function EconomySectors() {
-  return <BlueprintPage presentation="feature" feature={<AgricultureSection />} featurePlacement="after-intro" eyebrow="Economic Sectors" title="Industries & Enterprise" description="An introduction to the sectors that support trade, jobs, community life and investment across Buganda."
+  return <BlueprintPage leadPhoto={realPhotos.heroCoffeeRoastery} presentation="feature" feature={<AgricultureSection />} featurePlacement="after-intro" eyebrow="Economic Sectors" title="Industries & Enterprise" description="An introduction to the sectors that support trade, jobs, community life and investment across Buganda."
      image={realPhotos.pewosaAgriculture} imageCaption="Agricultural demonstration at a CBS PEWOSA programme." gallery={[{ photo: realPhotos.coffeeProducts, label: "Coffee value-addition products at Mwanyi Terimba" }, { photo: realPhotos.marketStalls, label: "Local market stalls" }]} sections={[
   {
     "eyebrow": "Core sectors",
