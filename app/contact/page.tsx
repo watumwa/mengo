@@ -3,7 +3,7 @@ import { realPhotos } from "../realPhotos";
 
 export default function Contact() {
   return <BlueprintPage presentation="split" eyebrow="Contact the Chamber" title="Connect with Mengo Chamber" description="For membership, partnership, trade and investment enquiries, please use the Chamber's official communication channels."
-     image={realPhotos.chamberInauguration} imageCaption="Mengo Chamber inauguration" sections={[
+     leadPhoto={realPhotos.bulange} sections={[
   {
     "eyebrow": "General enquiries",
     "title": "Contact information",
