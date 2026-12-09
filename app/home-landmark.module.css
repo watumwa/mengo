@@ -17,4 +17,4 @@
 @media(max-width:560px){.info{width:calc(100% - 32px);margin:0 16px 34px;align-items:stretch}.info .panel h3{font-size:25px}}
 @media(prefers-reduced-motion:reduce){.info .panel{animation:none}}
 
-:global(.mc-nema-hero):focus-visible{outline:2px solid #e4c77e;outline-offset:-3px}
+.hero:focus-visible{outline:2px solid #e4c77e;outline-offset:-3px}

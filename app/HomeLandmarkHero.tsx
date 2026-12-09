@@ -12,7 +12,7 @@ export function HomeLandmarkHero({ children }: { children: ReactNode }) {
   function close() { setHovered(false); setPinned(false); }
 
   return (
-    <section className="mc-nema-hero" aria-labelledby="home-title" tabIndex={0}
+    <section className={`mc-nema-hero ${styles.hero}`} aria-labelledby="home-title" tabIndex={0}
       onClick={event => {
         if ((event.target as HTMLElement).closest("a, button, aside")) return;
         if (!window.matchMedia("(min-width: 1100px) and (hover: hover)").matches) setPinned(value => !value);
