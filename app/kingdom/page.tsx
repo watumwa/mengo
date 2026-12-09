@@ -1,3 +1,4 @@
+import { KingdomHeritageHero } from "./KingdomHeritageHero";
 import Link from "next/link";
 import { ArrowRight, ArrowUpRight, Landmark, MapPin, UsersRound } from "lucide-react";
 import { Shell } from "../components";
@@ -26,7 +27,7 @@ const stories = [
     eyebrow: "Culture & Tourism",
     title: "Traditions in motion",
     description: "Explore cultural performances, heritage sites, dress, language and the arts of Buganda.",
-    caption: "A cultural performance from the supplied Buganda Royal collection.",
+    caption: "A traditional cultural performance.",
     image: realPhotos.culturalPerformance,
     href: "/kingdom/culture-tourism",
   },
@@ -42,7 +43,7 @@ const stories = [
     eyebrow: "Education & Institutions",
     title: "Schools, universities & institutions",
     description: "Explore Muteesa I Royal University, Buganda Royal Institute, Kingdom schools and the organisations serving Buganda.",
-    caption: "Graduates celebrating at a ceremony in the supplied photo collection.",
+    caption: "Graduates celebrating at an education ceremony.",
     image: realPhotos.educationCelebration,
     href: "/kingdom/institutions",
   },
@@ -60,30 +61,7 @@ export default function Kingdom() {
   return (
     <Shell>
       <main className={styles.page}>
-        <section className={styles.hero} aria-labelledby="kingdom-title">
-          <ResponsivePhoto
-            photo={realPhotos.bulange}
-            width={1600}
-            height={900}
-            loading="eager"
-            fetchPriority="high"
-            sizes="100vw"
-            className={styles.heroPhoto}
-          />
-          <div className={styles.heroShade} aria-hidden="true" />
-          <div className={styles.shell}>
-            <div className={styles.heroBody}>
-              <p className={styles.kicker}>THE KINGDOM OF BUGANDA</p>
-              <h1 id="kingdom-title">The Kingdom<br /><em>of Buganda</em></h1>
-              <p className={styles.heroText}>Explore Buganda through its history, traditional leadership, culture and the people who sustain its communities.</p>
-              <div className={styles.heroActions}>
-                <Link href="/kingdom/history" className={styles.primaryAction}>Discover Our Heritage <ArrowRight size={17} aria-hidden="true" /></Link>
-                <Link href="/kingdom/leadership" className={styles.secondaryAction}>Kingdom Leadership <ArrowUpRight size={16} aria-hidden="true" /></Link>
-              </div>
-            </div>
-          </div>
-          <p className={styles.heroCredit}>Bulange, Mengo · Photograph: Alvinategyeka, <a href="https://commons.wikimedia.org/wiki/File:Bulange_Mengo.jpg" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a></p>
-        </section>
+        <KingdomHeritageHero />
 
         <section className={styles.intro} aria-labelledby="intro-title">
           <div className={styles.shell}>
