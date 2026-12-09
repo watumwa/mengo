@@ -6,20 +6,40 @@ import { ArrowRight, ArrowUpRight, ChevronLeft, ChevronRight, Pause, Play } from
 import { realPhotos } from "../realPhotos";
 import styles from "./kingdom-showcase.module.css";
 
+const shareAlike = "https://creativecommons.org/licenses/by-sa/4.0/";
 const slides = [
-  { src: "https://upload.wikimedia.org/wikipedia/commons/c/cc/Mengo_Palace.jpg", title: "Lubiri — the Kabaka’s Palace", alt: "Frontal view of Lubiri Palace framed by trees under a clear blue sky", author: "Rajah Siwale", source: "https://commons.wikimedia.org/wiki/File:Mengo_Palace.jpg", license: "CC BY 2.0", licenseUrl: "https://creativecommons.org/licenses/by/2.0/", position: "center 63%" },
-  { src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Royal_Kasubi_tombs_in_Kampala.jpg/1280px-Royal_Kasubi_tombs_in_Kampala.jpg", title: "Amasiro g’e Kasubi — Kasubi Royal Tombs", alt: "The reconstructed thatched royal tombs at Kasubi", author: "Samson Ssemakadde", source: "https://commons.wikimedia.org/wiki/File:Royal_Kasubi_tombs_in_Kampala.jpg", license: "CC0 1.0", licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/", position: "center 50%" },
-  { src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Wamala%27s_tombs.jpg/1280px-Wamala%27s_tombs.jpg", title: "Amasiro g’e Wamala — Wamala Royal Tombs", alt: "Traditional thatched royal tomb at Wamala surrounded by green grounds", author: "Kateregga1", source: "https://commons.wikimedia.org/wiki/File:Wamala%27s_tombs.jpg", license: "CC BY-SA 4.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/", position: "center 46%" },
-  { src: realPhotos.bulange.src, title: "Bulange — the Kingdom’s administrative headquarters", alt: "Bulange in Mengo", author: "Alvinategyeka", source: "https://commons.wikimedia.org/wiki/File:Bulange_Mengo.jpg", license: "CC BY-SA 4.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/", position: "center 50%" },
+  {
+    label: "Lubiri", title: "Lubiri — the Kabaka’s Palace", alt: "Aerial view of Twekobe Palace, its gardens and Kampala beyond",
+    src: "https://upload.wikimedia.org/wikipedia/commons/e/e9/Kabaka%27s_Palace.jpg",
+    fallback: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Kabaka%27s_Palace.jpg/1280px-Kabaka%27s_Palace.jpg",
+    source: "https://commons.wikimedia.org/wiki/File:Kabaka%27s_Palace.jpg", author: "Dixon099", license: "CC BY-SA 4.0", licenseUrl: shareAlike, position: "center 50%"
+  },
+  {
+    label: "Kasubi Tombs", title: "Amasiro g’e Kasubi — Kasubi Royal Tombs", alt: "The reconstructed thatched royal tombs at Kasubi, photographed in October 2024",
+    src: "https://upload.wikimedia.org/wikipedia/commons/3/34/Royal_Kasubi_tombs_in_Kampala.jpg",
+    fallback: "https://commons.wikimedia.org/wiki/Special:Redirect/file/Royal_Kasubi_tombs_in_Kampala.jpg?width=1280",
+    source: "https://commons.wikimedia.org/wiki/File:Royal_Kasubi_tombs_in_Kampala.jpg", author: "Samson Ssemakadde", license: "CC0 1.0", licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/", position: "center 50%"
+  },
+  {
+    label: "Wamala Tombs", title: "Amasiro g’e Wamala — Wamala Royal Tombs", alt: "The thatched royal tomb at Wamala with its green grounds",
+    src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Wamala%27s_tombs.jpg/3840px-Wamala%27s_tombs.jpg",
+    fallback: "https://upload.wikimedia.org/wikipedia/commons/3/31/Wamala%27s_tombs.jpg",
+    source: "https://commons.wikimedia.org/wiki/File:Wamala%27s_tombs.jpg", author: "Kateregga1", license: "CC BY-SA 4.0", licenseUrl: shareAlike, position: "center 43%"
+  },
+  {
+    label: "Bulange", title: "Bulange — the Kingdom’s administrative headquarters", alt: "Bulange in Mengo",
+    src: realPhotos.bulange.src, fallback: "https://commons.wikimedia.org/wiki/Special:Redirect/file/Bulange_Mengo.jpg",
+    source: "https://commons.wikimedia.org/wiki/File:Bulange_Mengo.jpg", author: "Alvinategyeka", license: "CC BY-SA 4.0", licenseUrl: shareAlike, position: "center 45%"
+  },
 ];
 
 export function KingdomHeritageHero() {
   const [active, setActive] = useState(0);
   const [paused, setPaused] = useState(false);
-  const [hovered, setHovered] = useState(false);
+  const [controlsHovered, setControlsHovered] = useState(false);
   const [focused, setFocused] = useState(false);
   const [reducedMotion, setReducedMotion] = useState(false);
-  const [failed, setFailed] = useState<number[]>([]);
+  const [attempts, setAttempts] = useState<number[]>(slides.map(() => 0));
   const [loaded, setLoaded] = useState<number[]>([]);
   useEffect(() => {
     const media = window.matchMedia("(prefers-reduced-motion: reduce)");
@@ -27,32 +47,33 @@ export function KingdomHeritageHero() {
     update(); media.addEventListener("change", update);
     return () => media.removeEventListener("change", update);
   }, []);
-  const available = slides.map((_, i) => i).filter(i => !failed.includes(i));
-  const visible = available.includes(active) ? active : available[0] ?? -1;
+  const ready = slides.map((_, i) => i).filter(i => attempts[i] < 2 && loaded.includes(i));
+  const visible = ready.includes(active) ? active : ready[0] ?? -1;
+  const readyKey = ready.join(",");
   useEffect(() => {
-    if (paused || hovered || focused || reducedMotion || available.length < 2 || !loaded.includes(visible)) return;
+    if (paused || controlsHovered || focused || reducedMotion || ready.length < 2) return;
     const timer = window.setTimeout(() => {
-      const next = available[(available.indexOf(visible) + 1) % available.length];
-      if (loaded.includes(next)) setActive(next);
-    }, 7000);
+      setActive(ready[(ready.indexOf(visible) + 1) % ready.length]);
+    }, 6000);
     return () => window.clearTimeout(timer);
-  }, [paused, hovered, focused, reducedMotion, visible, failed, loaded, available.length]);
+  }, [paused, controlsHovered, focused, reducedMotion, visible, readyKey]);
   const move = (direction: number) => {
-    if (!available.length) return;
+    if (ready.length < 2) return;
     setPaused(true);
-    setActive(available[(available.indexOf(visible) + direction + available.length) % available.length]);
+    setActive(ready[(ready.indexOf(visible) + direction + ready.length) % ready.length]);
   };
   const slide = visible >= 0 ? slides[visible] : null;
-  return <section className={styles.hero} aria-labelledby="kingdom-title" aria-roledescription="carousel"
-    onMouseEnter={() => setHovered(true)} onMouseLeave={() => setHovered(false)}
-    onFocusCapture={() => setFocused(true)} onBlurCapture={event => { if (!event.currentTarget.contains(event.relatedTarget)) setFocused(false); }}>
-    <img src={realPhotos.kabakaPalaceHero.src} alt="" className={styles.heroPhoto} style={{objectPosition:"center"}} aria-hidden="true" />
-    {slides.map((item, index) => <img key={item.src} src={item.src} alt={index === visible ? item.alt : ""} aria-hidden={index !== visible}
-      width={1600} height={900} loading="eager" fetchPriority={index === 0 ? "high" : "low"}
-      className={`${styles.heroPhoto} ${styles.carouselPhoto} ${index === visible && loaded.includes(index) ? styles.carouselActive : ""}`}
+  return <section className={styles.hero} aria-labelledby="kingdom-title" aria-roledescription="carousel">
+    <img src={realPhotos.kabakaPalaceHero.src} alt="" className={styles.heroPhoto} style={{objectPosition:"center 45%"}} aria-hidden="true" />
+    {slides.map((item, index) => attempts[index] < 2 && <img
+      key={item.label + attempts[index]}
+      src={attempts[index] === 0 ? item.src : item.fallback}
+      alt={index === visible ? item.alt : ""} aria-hidden={index !== visible}
+      width={1920} height={1080} loading="eager" fetchPriority={index < 2 ? "high" : "auto"}
+      className={`${styles.heroPhoto} ${styles.carouselPhoto} ${index === visible ? styles.carouselActive : ""}`}
       style={{objectPosition:item.position}}
       onLoad={() => setLoaded(old => old.includes(index) ? old : [...old,index])}
-      onError={() => setFailed(old => old.includes(index) ? old : [...old,index])} />)}
+      onError={() => {setLoaded(old => old.filter(i => i !== index));setAttempts(old => old.map((value,i) => i === index ? Math.min(2,value+1) : value));}} />)}
     <div className={styles.heroShade} aria-hidden="true" />
     <div className={styles.shell}><div className={styles.heroBody}>
       <p className={styles.kicker}>THE KINGDOM OF BUGANDA</p>
@@ -64,15 +85,17 @@ export function KingdomHeritageHero() {
       </div>
     </div></div>
     <div className={styles.carouselBottom}>
-      {available.length > 1 && <div className={styles.carouselControls} aria-label="Heritage photographs">
-        <button type="button" onClick={() => move(-1)} aria-label="Previous photograph"><ChevronLeft size={19} /></button>
-        {slides.map((item,index) => !failed.includes(index) && <button type="button" key={item.title} className={styles.slideDot} aria-label={item.title} aria-pressed={visible === index} onClick={() => {setPaused(true);setActive(index);}} />)}
-        <button type="button" onClick={() => move(1)} aria-label="Next photograph"><ChevronRight size={19} /></button>
+      <div className={styles.carouselControls} aria-label="Heritage photographs"
+        onMouseEnter={() => setControlsHovered(true)} onMouseLeave={() => setControlsHovered(false)}
+        onFocusCapture={() => setFocused(true)} onBlurCapture={event => { if (!event.currentTarget.contains(event.relatedTarget)) setFocused(false); }}>
+        <button type="button" onClick={() => move(-1)} disabled={ready.length < 2} aria-label="Previous photograph"><ChevronLeft size={18} /></button>
+        {slides.map((item,index) => <button type="button" key={item.title} className={styles.slideLabel} aria-label={item.title} aria-pressed={visible === index} disabled={attempts[index] >= 2 || !loaded.includes(index)} onClick={() => {setPaused(true);setActive(index);}}>{item.label}</button>)}
+        <button type="button" onClick={() => move(1)} disabled={ready.length < 2} aria-label="Next photograph"><ChevronRight size={18} /></button>
         {!reducedMotion && <button type="button" aria-label={paused ? "Play slideshow" : "Pause slideshow"} onClick={() => setPaused(value => !value)}>{paused ? <Play size={16} /> : <Pause size={16} />}</button>}
-      </div>}
+      </div>
       <div className={styles.carouselCaption} aria-live="off">
-        <strong>{slide && loaded.includes(visible) ? slide.title : "Lubiri — the Kabaka’s Palace"}</strong>
-        {slide && loaded.includes(visible) && <small><a href={slide.source} target="_blank" rel="noopener noreferrer">{slide.author}</a> · <a href={slide.licenseUrl} target="_blank" rel="noopener noreferrer">{slide.license}</a></small>}
+        <strong>{slide?.title ?? "Lubiri — the Kabaka’s Palace"}</strong>
+        {slide && <small><a href={slide.source} target="_blank" rel="noopener noreferrer">{slide.author}</a> · <a href={slide.licenseUrl} target="_blank" rel="noopener noreferrer">{slide.license}</a></small>}
       </div>
     </div>
   </section>;

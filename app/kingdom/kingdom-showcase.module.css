@@ -108,3 +108,16 @@
 .carouselCaption a{color:#fff;text-decoration:underline;text-underline-offset:2px}
 @media(max-width:740px){.heroShade{background:linear-gradient(90deg,#000b,#0005)}.heroBody{padding:65px 0 145px}.carouselBottom{left:15px;right:15px;bottom:12px;flex-wrap:wrap;align-items:start;gap:9px}.carouselCaption{max-width:100%;text-align:left}.carouselControls button{height:32px}}
 @media(prefers-reduced-motion:reduce){.carouselPhoto{transition:none}}
+
+/* Full-width heritage imagery, lighter natural tones and labelled landmark controls. */
+.hero{min-height:clamp(620px,43vw,810px)}
+.heroShade{background:linear-gradient(90deg,rgba(0,0,0,.76) 0%,rgba(0,0,0,.59) 25%,rgba(0,0,0,.20) 51%,rgba(0,0,0,0) 76%)}
+.heroBody{padding-block:80px 135px;max-width:650px}
+.hero h1,.heroText,.kicker{text-shadow:0 2px 12px rgba(0,0,0,.5)}
+.carouselBottom{align-items:end;flex-wrap:wrap}
+.carouselControls{flex-wrap:wrap;gap:3px;background:rgba(20,36,62,.92);max-width:100%}
+.carouselControls .slideLabel{width:auto;padding-inline:11px;white-space:nowrap;font-size:12px;font-weight:650;border-radius:2px;min-height:36px}
+.carouselControls .slideLabel[aria-pressed="true"]{background:#f0d28b;color:#14243e}
+.carouselControls .slideLabel:hover:not(:disabled):not([aria-pressed="true"]){background:#ffffff22}
+.carouselControls button:disabled{opacity:.45;cursor:default}
+@media(max-width:740px){.hero{min-height:650px}.heroShade{background:linear-gradient(90deg,rgba(0,0,0,.74),rgba(0,0,0,.28))}.heroBody{padding-block:55px 170px}.carouselControls .slideLabel{font-size:11px;padding-inline:7px}.carouselControls{gap:2px}.carouselControls button{width:29px}.carouselCaption{max-width:100%}}
