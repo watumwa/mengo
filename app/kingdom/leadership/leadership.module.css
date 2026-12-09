@@ -20,3 +20,6 @@
 @media(max-width:760px){.shell{width:calc(100% - 36px)}.heroGrid,.heading,.profileGrid,.split,.structureGrid,.gallery,.relatedGrid{grid-template-columns:minmax(0,1fr)}.heroGrid{gap:26px}.desktopBreak{display:none}.hero h1{font-size:clamp(40px,9vw,60px)}.heading{gap:12px}.royalPortrait{max-width:400px}.royalPortrait img{height:auto}.profile img{height:clamp(250px,75vw,340px)}.profileCopy{padding:20px}}
 
 .heroLink:hover{background:#f0e8d6;text-decoration:none}
+
+@media(min-width:1051px){.gallery{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(min-width:761px) and (max-width:1050px){.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}}

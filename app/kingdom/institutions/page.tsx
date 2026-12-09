@@ -5,14 +5,12 @@ import { InstitutionDirectory } from "./InstitutionDirectory";
 export const metadata = { title: "Schools, Universities & Kingdom Institutions | Mengo Chamber", description: "Discover Buganda’s education institutions, Kingdom agencies, enterprises and community organisations." };
 
 export default function Institutions() {
-  return <BlueprintPage presentation="split" kingdomTheme="institutions"
+  return <BlueprintPage presentation="classic" kingdomTheme="institutions"
     eyebrow="Kingdom Institutions"
     title="Kingdom Institutions"
     description="Explore the Kingdom’s education institutions, agencies, enterprises and community organisations, from nursery and primary education to universities and economic development."
     feature={<InstitutionDirectory />}
     featurePlacement="after-intro"
-    image={realPhotos.budgetAssembly}
-    imageCaption="Members assembled in the Buganda Lukiiko during a budget reading."
     gallery={[
       { photo: realPhotos.budgetAddress, label: "The Buganda budget address presented in the Lukiiko" },
       { photo: realPhotos.educationCelebration, label: "Celebration at an education ceremony" },
