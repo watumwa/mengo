@@ -3,7 +3,7 @@ import Link from "next/link";
 import Image from "next/image";
 import {
   ArrowRight, ArrowUpRight, BriefcaseBusiness, Landmark,
-  ShieldCheck, UsersRound
+  UsersRound
 } from "lucide-react";
 import { ResponsivePhoto } from "../ResponsivePhoto";
 import { AboutCommitments } from "./AboutCommitments";
@@ -304,11 +304,11 @@ export default function About() {
                 <p>Meet the published Chamber leadership and Board members.</p>
                 <span>View leadership <ArrowUpRight size={16} aria-hidden="true" /></span>
               </Link>
-              <Link href="/governance">
-                <ShieldCheck size={24} aria-hidden="true" />
-                <h3>Governance</h3>
-                <p>Explore the Chamber's governance principles and institutional framework.</p>
-                <span>Explore governance <ArrowUpRight size={16} aria-hidden="true" /></span>
+              <Link href="/membership">
+                <UsersRound size={24} aria-hidden="true" />
+                <h3>Membership</h3>
+                <p>Find out how businesses and institutions can participate in the Chamber.</p>
+                <span>Explore membership <ArrowUpRight size={16} aria-hidden="true" /></span>
               </Link>
               <Link href="/services">
                 <BriefcaseBusiness size={24} aria-hidden="true" />

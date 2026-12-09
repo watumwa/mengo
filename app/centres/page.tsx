@@ -26,10 +26,10 @@ export default function RegionalCentres() {
           ]}
         />
         <section className="bp-editorial-cta"><div className="bp-shell"><div>
-          <p className="bp-eyebrow">UNDERSTAND THE STRUCTURE</p>
-          <h2>From institutional governance to local enterprise.</h2>
-          <p>See how the organisational framework links the Secretariat, specialised service divisions, regional clusters and Chamber members.</p>
-        </div><Link href="/governance#interactive-organogram">View interactive organogram <ArrowRight size={18} aria-hidden="true"/></Link></div></section>
+          <p className="bp-eyebrow">CHAMBER MEMBERSHIP</p>
+          <h2>Connect with your regional business community.</h2>
+          <p>Explore Chamber membership and find ways to participate in regional enterprise networks.</p>
+        </div><Link href="/membership">Explore membership <ArrowRight size={18} aria-hidden="true"/></Link></div></section>
       </main>
     </Shell>
   );

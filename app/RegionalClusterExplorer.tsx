@@ -98,7 +98,7 @@ export function RegionalClusterExplorer() {
             <h3>Explore Buganda on a real map.</h3>
             <p>Choose any region or Ssaza above to change the map. Pan, zoom or switch to satellite view. Regional map views use familiar town reference points; county selections initiate a Google Maps place search.</p>
             {mapScope === "county" && <button type="button" className={styles.resetMap} onClick={() => setMapScope("region")}>Show the wider {active.name} area</button>}
-            <Link href="/governance#interactive-organogram">See the animated governance organogram <ArrowRight size={16} aria-hidden="true" /></Link>
+            <Link href="/kingdom/masaza">Explore the traditional Masaza <ArrowRight size={16} aria-hidden="true" /></Link>
           </div>
           <GoogleMapsPanel place={mapPlace} heading={mapHeading} context="Approximate location reference, not a verified historical boundary" zoom={mapScope === "region" ? 9 : 11} />
         </div>

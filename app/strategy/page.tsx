@@ -4,7 +4,7 @@ import {Shell} from "../components";
 const goals=[
  {title:"Revenue Generation",detail:"Strengthen sustainable institutional revenue and financial resilience.",href:"/strategic-goals",icon:TrendingUp},
  {title:"Membership Growth and Expansion",detail:"Expand participation across sectors and regions through structured onboarding and engagement.",href:"/membership",icon:Handshake},
- {title:"Institutional Capacity Development",detail:"Strengthen governance, Secretariat capability, digital infrastructure and service delivery.",href:"/governance",icon:Building2},
+ {title:"Institutional Capacity Development",detail:"Strengthen governance, Secretariat capability, digital infrastructure and service delivery.",href:"/about/leadership",icon:Building2},
  {title:"Trade Promotion and Investment Linkages",detail:"Facilitate B2B engagements, trade missions, market access and investment connections.",href:"/exchange",icon:TrendingUp},
  {title:"Policy Advocacy and Research",detail:"Support evidence-based representation, policy briefs and public–private dialogue.",href:"/policy-advocacy",icon:Scale},
  {title:"Market Intelligence and Data Systems",detail:"Develop surveys, quarterly intelligence reports and annual sector reporting.",href:"/intelligence",icon:Database}

@@ -25,7 +25,6 @@ const navigation: NavigationItem[] = [
   { label: "Chamber", href: "/about", items: [
     { label: "Our Story & Mandate", href: "/about", description: "MCCL's role and institutional purpose" },
     { label: "Leadership & Governance", href: "/about/leadership", description: "Leadership and institutional roles" },
-    { label: "Interactive Organogram", href: "/governance#interactive-organogram", description: "Explore roles, committees and animated governance connections" },
     { label: "Our Strategy", href: "/strategy", description: "Vision, priorities and business impact" },
     { label: "Membership", href: "/membership", description: "Who can join and how to participate" },
     { label: "Services", href: "/services", description: "Business support and strategic priorities" },

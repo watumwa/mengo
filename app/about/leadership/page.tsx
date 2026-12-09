@@ -87,8 +87,8 @@ export default function Leadership() {
       </div></section>
 
       <section className="mcl-governance" aria-labelledby="mcl-governance-title"><div className="bp-shell mcl-governance-grid">
-        <div><p className="mcl-eyebrow">Institutional accountability</p><h2 id="mcl-governance-title">Corporate governance</h2><p>Learn more about the Chamber’s governance framework and contact its office for institutional enquiries.</p></div>
-        <div className="mcl-governance-links"><Link href="/governance">Governance &amp; accountability <ArrowUpRight size={18} aria-hidden="true"/></Link><Link href="/contact">Contact the Chamber <ArrowRight size={18} aria-hidden="true"/></Link></div>
+        <div><p className="mcl-eyebrow">Institutional enquiries</p><h2 id="mcl-governance-title">Connect with the Chamber</h2><p>Explore the Chamber’s strategic priorities or contact its office for further information.</p></div>
+        <div className="mcl-governance-links"><Link href="/strategy">Our strategy <ArrowUpRight size={18} aria-hidden="true"/></Link><Link href="/contact">Contact the Chamber <ArrowRight size={18} aria-hidden="true"/></Link></div>
       </div></section>
     </main>
   </Shell>;
