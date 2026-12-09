@@ -292,4 +292,18 @@ export const realPhotos = {
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     }
   },
+  homeCommerceCity: {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/View_of_Kampala_city_2.jpg/1280px-View_of_Kampala_city_2.jpg",
+    "alt": "Panoramic view across Kampala's urban and commercial landscape",
+    "position": "center center",
+    "fallbackSources": [
+      "https://upload.wikimedia.org/wikipedia/commons/8/8c/View_of_Kampala_city_2.jpg"
+    ],
+    "credit": {
+      "author": "Dr. S-mon",
+      "source": "https://commons.wikimedia.org/wiki/File:View_of_Kampala_city_2.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
 } satisfies Record<string, ChamberPhoto>;
