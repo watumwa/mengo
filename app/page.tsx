@@ -1,3 +1,4 @@
+import { HomeLandmarkHero } from "./HomeLandmarkHero";
 import Link from "next/link";
 import {
   ArrowRight,
@@ -33,7 +34,7 @@ export default function HomePage() {
   return (
     <Shell>
       <main className="mc-nema-home">
-        <section className="mc-nema-hero" aria-labelledby="home-title">
+        <HomeLandmarkHero>
           <div className="bp-shell mc-nema-hero-grid">
             <div className="mc-nema-hero-copy">
               <h1 id="home-title"><span className="mc-nema-brand-name">Mengo Chamber </span><span className="mc-nema-brand-description">of Commerce Limited</span></h1>
@@ -49,7 +50,7 @@ export default function HomePage() {
             </div>
           </div>
           <p className="mc-nema-photo-credit">Bulange Mengo photo: <a href="https://commons.wikimedia.org/wiki/File:Buganda_Court_Building1.jpg" target="_blank" rel="noopener noreferrer">Dixon099</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a> · cropped and darkened</p>
-        </section>
+        </HomeLandmarkHero>
 
         <section className="mc-home-proof" aria-label="Mengo Chamber institutional profile">
           <div className="bp-shell mc-home-proof-grid">
