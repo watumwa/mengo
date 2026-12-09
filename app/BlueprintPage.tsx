@@ -1,3 +1,4 @@
+import { Breadcrumb } from "./Breadcrumb";
 import { Fragment, type ReactNode } from "react";
 import Link from "next/link";
 import { ArrowRight, ArrowUpRight, ExternalLink } from "lucide-react";
@@ -31,7 +32,7 @@ export function BlueprintPage({ eyebrow, title, description, heroImage, leadPhot
   const splitIntro = presentation === "split" && Boolean(image) && sections.length > 0;
   return <Shell>
     <main className={`bp-editorial-page bp-editorial--${presentation}${kingdomTheme ? ` bp-kingdom-${kingdomTheme}` : ""}`}>
-      {kingdomTheme && <nav className="bp-kingdom-breadcrumb bp-shell" aria-label="Breadcrumb"><Link href="/">Home</Link><span aria-hidden="true">/</span><Link href="/kingdom">Kingdom</Link><span aria-hidden="true">/</span><span aria-current="page">{eyebrow}</span></nav>}
+      {kingdomTheme && <Breadcrumb className="bp-kingdom-breadcrumb bp-shell" items={[{ label: "Kingdom", href: "/kingdom" }, { label: eyebrow }]} />}
       {leadPhoto ? <PhotoPageHero eyebrow={eyebrow} title={title} description={description} photo={leadPhoto} /> : <PageHero eyebrow={eyebrow} title={title} description={description} backgroundImage={heroImage?.src} backgroundPosition={heroImage?.position} />}
       {featurePlacement === "before-content" && feature}
       {!splitIntro && (image || source) && <section className="bp-editorial-media"><div className="bp-shell">

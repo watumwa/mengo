@@ -1,3 +1,4 @@
+import { Breadcrumb } from "../../Breadcrumb";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, ArrowUpRight } from "lucide-react";
@@ -22,7 +23,7 @@ export default function KingdomLeadership() {
     <main className={styles.page}>
       <header className={styles.hero}>
         <div className={styles.shell}>
-          <nav className={styles.breadcrumb} aria-label="Breadcrumb"><Link href="/">Home</Link><span aria-hidden="true">/</span><Link href="/kingdom">Kingdom</Link><span aria-hidden="true">/</span><span aria-current="page">Leadership</span></nav>
+          <Breadcrumb className={styles.breadcrumb} items={[{ label: "Kingdom", href: "/kingdom" }, { label: "Leadership" }]} />
           <div className={styles.heroGrid}>
             <div className={styles.heroCopy}>
               <p className={styles.kicker}>Obwakabaka bwa Buganda</p>

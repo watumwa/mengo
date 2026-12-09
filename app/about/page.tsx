@@ -1,3 +1,4 @@
+import { Breadcrumb } from "../Breadcrumb";
 import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
@@ -67,10 +68,7 @@ export default function About() {
       <main className="mc-about-v2">
         <header className="mc-about-v2-hero">
           <div className="bp-shell">
-            <nav className="mc-about-v2-breadcrumb" aria-label="Breadcrumb">
-              <Link href="/">Home</Link><span aria-hidden="true">/</span>
-              <span aria-current="page">About the Chamber</span>
-            </nav>
+            <Breadcrumb className="mc-about-v2-breadcrumb" items={[{ label: "About the Chamber" }]} />
             <div className="mc-about-v2-hero-grid">
               <div className="mc-about-v2-hero-copy">
                 <p className="mc-about-v2-kicker">Mengo Chamber of Commerce Limited</p>

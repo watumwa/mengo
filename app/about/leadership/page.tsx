@@ -1,3 +1,4 @@
+import { Breadcrumb } from "../../Breadcrumb";
 import type { Metadata } from "next";
 import { existsSync } from "node:fs";
 import { join } from "node:path";
@@ -53,7 +54,7 @@ export default function Leadership() {
   return <Shell>
     <main className="mcl-page">
       <header className="mcl-intro"><div className="bp-shell">
-        <nav className="mcl-breadcrumb" aria-label="Breadcrumb"><Link href="/">Home</Link><span aria-hidden="true">/</span><Link href="/about">Chamber</Link><span aria-hidden="true">/</span><span aria-current="page">Leadership</span></nav>
+        <Breadcrumb className="mcl-breadcrumb" items={[{ label: "Chamber", href: "/about" }, { label: "Leadership" }]} />
         <div className="mcl-intro-grid">
           <div><p className="mcl-eyebrow">Mengo Chamber of Commerce Limited</p><h1>Leadership &amp; Governance</h1><div className="mcl-accent" aria-hidden="true"/></div>
           <p>Meet the Chairman, Vice Chairman, Board members and Secretary of Mengo Chamber of Commerce Limited.</p>
