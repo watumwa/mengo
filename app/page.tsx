@@ -96,11 +96,13 @@ export default function HomePage() {
         <div className="bp-shell">
           <div className={styles.sectionHeader}><div><p className={styles.kicker}>Trade and enterprise</p><h2 id="commerce-title">Discover business opportunities</h2></div><Link href="/economy" className={styles.textLink}>Explore Buganda’s economy <ArrowRight size={17} aria-hidden="true" /></Link></div>
           <div className={styles.commerceGrid}>
-            <Link href="/invest" className={styles.commerceFeature}>
-              <ResponsivePhoto photo={realPhotos.coffeeContainer} width={1000} height={680} sizes="(max-width:850px) 100vw, 55vw" />
-              <div className={styles.commerceCaption}><div><span>Trade &amp; investment</span><h3>Connecting enterprise to markets</h3><p>Discover investment and market linkages.</p></div><ArrowUpRight size={25} aria-hidden="true" /></div>
-              <p className={styles.imageNote}>Coffee prepared for export</p>
-            </Link>
+            <article className={styles.commerceFeature}>
+              <Link href="/invest" className={styles.commerceMain}>
+                <ResponsivePhoto photo={realPhotos.homeCoffeeProcessing} width={1280} height={823} sizes="(max-width:850px) 100vw, 55vw" />
+                <div className={styles.commerceCaption}><div><span>Trade &amp; investment</span><h3>Connecting enterprise to markets</h3><p>Discover investment and market linkages.</p></div><ArrowUpRight size={25} aria-hidden="true" /></div>
+              </Link>
+              <p className={styles.imageNote}>Coffee processing and value addition in Uganda · <a href="https://commons.wikimedia.org/wiki/File:A_worker_at_the_coffee_roastery_adding_coffee_to_the_roasting_machine.jpg" target="_blank" rel="noopener noreferrer">Jameswasswa</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a> · cropped</p>
+            </article>
             <Link href="/centres" className={styles.regionalFeature}><MapPinned size={32} strokeWidth={1.5} aria-hidden="true" /><span>Regional network</span><strong>18</strong><h3>Masaza. Shared opportunity.</h3><p>Explore the Chamber’s regional business network and economic clusters.</p><div className={styles.regionalLink}>Explore regional centres <ArrowRight size={17} aria-hidden="true" /></div></Link>
           </div>
         </div>

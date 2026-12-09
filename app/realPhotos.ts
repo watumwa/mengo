@@ -277,4 +277,19 @@ export const realPhotos = {
     position: "center 60%",
     credit: { author: "Alvinategyeka", source: "https://commons.wikimedia.org/wiki/File:ST._BALIKUDEMBE_OWINO_MARKET.jpg", license: "CC BY-SA 4.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/" },
   },
+  homeCoffeeProcessing: {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/A_worker_at_the_coffee_roastery_adding_coffee_to_the_roasting_machine.jpg/1280px-A_worker_at_the_coffee_roastery_adding_coffee_to_the_roasting_machine.jpg",
+    "alt": "A worker adding coffee beans to a roasting machine in Uganda",
+    "position": "center top",
+    "fallbackSources": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/A_worker_at_the_coffee_roastery_adding_coffee_to_the_roasting_machine.jpg/960px-A_worker_at_the_coffee_roastery_adding_coffee_to_the_roasting_machine.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/1/19/A_worker_at_the_coffee_roastery_adding_coffee_to_the_roasting_machine.jpg"
+    ],
+    "credit": {
+      "author": "Jameswasswa",
+      "source": "https://commons.wikimedia.org/wiki/File:A_worker_at_the_coffee_roastery_adding_coffee_to_the_roasting_machine.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
 } satisfies Record<string, ChamberPhoto>;

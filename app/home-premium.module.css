@@ -63,3 +63,9 @@
 @media(max-width:850px){.aboutGrid,.servicesGrid,.strategyGrid,.commerceGrid,.membershipGrid{grid-template-columns:minmax(0,1fr)}.credentialsGrid{gap:0}.credentialsGrid article{padding:9px 12px;gap:9px}.credentialsGrid svg{width:21px;height:21px}.credentialsGrid strong{font-size:15px}.credentialsGrid span{font-size:11px}.aboutPhoto::before{display:none}.strategyFeature{min-height:300px}.sectionHeader{flex-direction:column;gap:12px}.regionalFeature strong{font-size:76px}.page:global(.mc-nema-home) :global(.mc-nema-hero)::before{background-image:linear-gradient(90deg,#000c,#0006),url("https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Buganda_Court_Building1.jpg/1920px-Buganda_Court_Building1.jpg")}}
 @media(max-width:560px){.credentialsGrid{grid-template-columns:1fr;padding-block:6px}.credentialsGrid article,.credentialsGrid article:first-child{padding:13px 0;border-right:0;border-bottom:1px solid var(--line)}.credentialsGrid article:last-child{border-bottom:0}.credentialsGrid article div{gap:1px}.credentialsGrid svg{width:23px;height:23px}.credentialsGrid strong{font-size:16px}.service{grid-template-columns:24px 25px minmax(0,1fr) 17px;gap:9px;padding:17px 0}.service>svg{max-width:24px}.service h3{font-size:23px}.service p{font-size:14px}.commerceCaption{padding:19px 18px 10px}.commerceFeature .imageNote{margin:0 18px 15px}.newsLinks{flex-wrap:wrap}.links{gap:12px}.membership .links>a{width:100%}.aboutCopy .lead{margin-top:17px}}
 @media(prefers-reduced-motion:reduce){.service{transition:none}}
+
+/* Preserve the wide documentary photograph without cutting off the worker's head. */
+.commerceMain{display:block;color:inherit;text-decoration:none}
+.commerceFeature .commerceMain img{aspect-ratio:16/10;object-fit:cover;object-position:center top}
+.commerceFeature .imageNote a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+.commerceFeature .imageNote a:hover{color:var(--gold-dark)}
