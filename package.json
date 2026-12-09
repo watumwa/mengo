@@ -8,7 +8,8 @@
     "check:photos": "node scripts/audit-photos.mjs",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint ."
+    "lint": "eslint .",
+    "sync:heritage-photos": "node scripts/sync-heritage-photos.mjs"
   },
   "dependencies": {
     "next": "^15.5.0",

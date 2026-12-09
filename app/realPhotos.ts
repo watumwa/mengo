@@ -3,6 +3,7 @@ export type ChamberPhoto = {
   alt: string;
   position?: string;
   fit?: "cover" | "contain";
+  fallbackSources?: string[];
   credit?: { author: string; source: string; license: string; licenseUrl: string };
 };
 
@@ -235,7 +236,7 @@ export const realPhotos = {
     position: "center",
   },
   heroKigandaDance: {
-    src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Kiganda_traditional_dance_during_a_buganda_function7.jpg/1280px-Kiganda_traditional_dance_during_a_buganda_function7.jpg",
+    src: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Kiganda_traditional_dance_during_a_buganda_function7.jpg/1280px-Kiganda_traditional_dance_during_a_buganda_function7.jpg",
     alt: "Kiganda traditional dance at a cultural gathering in Mawokota",
     position: "center 58%",
     credit: { author: "Samson Ssemakadde", source: "https://commons.wikimedia.org/wiki/File:Kiganda_traditional_dance_during_a_buganda_function7.jpg", license: "CC0 1.0", licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/" },

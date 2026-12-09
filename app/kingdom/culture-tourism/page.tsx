@@ -1,9 +1,11 @@
 import { BlueprintPage } from "../../BlueprintPage";
 import { realPhotos } from "../../realPhotos";
 import { HeritageDestinations } from "./HeritageDestinations";
+import { heritagePhotoSources } from "./heritagePhotoSources";
 
 export default function CultureTourism() {
-  return <BlueprintPage leadPhoto={realPhotos.heroKigandaDance} presentation="feature" kingdomTheme="culture"
+  const danceSources = heritagePhotoSources("Kiganda traditional dance during a buganda function7.jpg");
+  return <BlueprintPage leadPhoto={{ ...realPhotos.heroKigandaDance, src: danceSources[0] ?? realPhotos.heroKigandaDance.src, fallbackSources: danceSources.slice(1) }} presentation="feature" kingdomTheme="culture"
     eyebrow="Culture & Tourism"
     title="Discover Buganda’s Heritage & Tourism"
     description="Discover royal palaces, Kabaka’s Lake, sacred tombs, coronation grounds, waterfalls and the living traditions of the Kingdom."

@@ -35,9 +35,11 @@ const collectLocalPhotos = (directory) => {
   }
 };
 collectLocalPhotos(join(process.cwd(), "public", "images"));
+const heritageManifest = JSON.parse(read("app/kingdom/culture-tourism/heritage-photos.json"));
+const downloadedHeritage = new Set(heritageManifest.map(photo => "/images/heritage/" + photo.id + ".jpeg"));
 for (const file of localPhotoFiles) {
   const publicPath = "/" + relative(join(process.cwd(), "public"), file);
-  assert(cataloguedLocalPhotos.has(publicPath), "Uncatalogued local photo " + publicPath);
+  assert(cataloguedLocalPhotos.has(publicPath) || downloadedHeritage.has(publicPath), "Uncatalogued local photo " + publicPath);
 }
 
 // Keep the wider site from falling back to the same small set of photographs.
