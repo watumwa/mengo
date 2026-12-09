@@ -1,7 +1,5 @@
 .info{position:absolute;z-index:4;right:max(28px,calc((100% - 1320px)/2));bottom:44px;width:min(350px,28vw);display:flex;flex-direction:column;align-items:flex-end;gap:12px;color:#fff}
-.info .toggle,.info .close{display:inline-flex;align-items:center;justify-content:center;gap:9px;border:1px solid #ffffff85;background:#14243ee8;color:#fff;cursor:pointer;font-family:inherit}
-.info .toggle{padding:10px 15px;min-height:44px;border-radius:4px;font-size:13px;font-weight:700}
-.info .toggle:hover{background:#14243e;border-color:#e5c36e}
+.info .close{display:inline-flex;align-items:center;justify-content:center;gap:9px;border:1px solid #ffffff85;background:#14243ee8;color:#fff;cursor:pointer;font-family:inherit}
 .info .panel{width:100%;padding:23px 25px;background:#14243ef2;border:1px solid #ffffff3b;border-top:2px solid #d2b36a;border-radius:5px;box-shadow:0 12px 28px #0003;animation:reveal .2s ease-out}
 .info .header{display:flex;gap:10px;align-items:center;color:#e4c77e;font-size:11px;letter-spacing:.09em;font-weight:750;text-transform:uppercase}
 .info .header>svg{flex:none}
@@ -15,6 +13,8 @@
 .info a:hover{text-decoration:underline;text-underline-offset:3px}
 .info :is(a,button):focus-visible{outline:2px solid #f3d58c;outline-offset:3px}
 @keyframes reveal{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
-@media(max-width:1099px){.info{position:relative;right:auto;bottom:auto;width:min(100% - 48px,560px);margin:0 24px 36px auto;align-items:flex-end}.info .panel{padding:20px}.info .toggle{min-height:44px}}
-@media(max-width:560px){.info{width:calc(100% - 32px);margin:0 16px 34px;align-items:stretch}.info .toggle{align-self:flex-end}.info .panel h3{font-size:25px}}
+@media(max-width:1099px){.info{position:relative;right:auto;bottom:auto;width:min(100% - 48px,560px);margin:0 24px 36px auto;align-items:flex-end}.info .panel{padding:20px}}
+@media(max-width:560px){.info{width:calc(100% - 32px);margin:0 16px 34px;align-items:stretch}.info .panel h3{font-size:25px}}
 @media(prefers-reduced-motion:reduce){.info .panel{animation:none}}
+
+:global(.mc-nema-hero):focus-visible{outline:2px solid #e4c77e;outline-offset:-3px}
