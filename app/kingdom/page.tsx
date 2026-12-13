@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowRight, ArrowUpRight, GraduationCap, Landmark, MapPin, Sprout, Store, Factory, Handshake, Building2, UsersRound } from "lucide-react";
+import { ArrowRight, ArrowUpRight, GraduationCap, Landmark, MapPin, Sprout, Store, Factory, Handshake, Building2, Globe } from "lucide-react";
 import { Shell } from "../components";
 import { realPhotos } from "../realPhotos";
 import { ResponsivePhoto } from "../ResponsivePhoto";
@@ -121,24 +121,24 @@ export default function Kingdom() {
 
         <section className={styles.chamber} aria-labelledby="chamber-title">
           <div className={styles.shell}>
-            <div className={styles.chamberGrid}>
-              <div>
+            <div className={styles.chamberIntro}>
+              <div className={styles.chamberCopy}>
                 <p className={styles.sectionKicker}>Mengo Chamber of Commerce Limited</p>
                 <h2 id="chamber-title">Uplifting Livelihoods</h2>
-                <p>The Chamber seeks to strengthen business connections, enterprise capacity, trade and investment across Buganda. Learn how businesses, institutions and communities can engage with its work.</p>
-                <Link className={styles.primaryAction} href="/strategy">Our strategic direction <ArrowRight size={17} aria-hidden="true"/></Link>
+                <p>Connecting businesses, institutions and communities to economic opportunities across Buganda.</p>
               </div>
-              <div className={styles.chamberLinks}>
-                <Link href="/membership"><UsersRound size={23} aria-hidden="true"/><span><strong>Membership</strong><small>Connect with the business community.</small></span><ArrowUpRight size={17} aria-hidden="true"/></Link>
-                <Link href="/invest"><Building2 size={23} aria-hidden="true"/><span><strong>Trade & investment</strong><small>Explore business and investment potential.</small></span><ArrowUpRight size={17} aria-hidden="true"/></Link>
-                <Link href="/centres"><MapPin size={23} aria-hidden="true"/><span><strong>Regional Chamber centres</strong><small>Discover the regional network.</small></span><ArrowUpRight size={17} aria-hidden="true"/></Link>
+              <div className={styles.chamberActions}>
+                <Link className={styles.chamberPrimary} href="/about">Discover the Chamber <ArrowRight size={17} aria-hidden="true"/></Link>
+                <Link className={styles.chamberSecondary} href="/invest">Explore investment <ArrowUpRight size={17} aria-hidden="true"/></Link>
               </div>
+            </div>
+            <div className={styles.kingdomResource}>
+              <Globe size={17} aria-hidden="true"/>
+              <a href="https://buganda.or.ug/" target="_blank" rel="noopener noreferrer">Official Buganda Kingdom website <ArrowUpRight size={14} aria-hidden="true"/></a>
+              <span>Kingdom announcements and institutional information</span>
             </div>
           </div>
         </section>
-        <div className={styles.officialLink}>
-          <div className={styles.shell}>For official Kingdom announcements and institutional information, visit <a href="https://buganda.or.ug/" target="_blank" rel="noopener noreferrer">the Buganda Kingdom website <ArrowUpRight size={14} aria-hidden="true" /></a>.</div>
-        </div>
       </main>
     </Shell>
   );
