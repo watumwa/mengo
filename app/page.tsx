@@ -98,10 +98,10 @@ export default function HomePage() {
           <div className={styles.commerceGrid}>
             <article className={styles.commerceFeature}>
               <Link href="/invest" className={styles.commerceMain}>
-                <ResponsivePhoto photo={realPhotos.homeCommerceCity} width={1280} height={482} sizes="(max-width:850px) 100vw, 55vw" />
+                <ResponsivePhoto photo={realPhotos.ceoRetreatSession} width={1800} height={1200} sizes="(max-width:850px) 100vw, 55vw" />
                 <div className={styles.commerceCaption}><div><span>Trade &amp; investment</span><h3>Connecting enterprise to markets</h3><p>Discover investment and market linkages.</p></div><ArrowUpRight size={25} aria-hidden="true" /></div>
               </Link>
-              <p className={styles.imageNote}>Kampala’s urban and commercial landscape · <a href="https://commons.wikimedia.org/wiki/File:View_of_Kampala_city_2.jpg" target="_blank" rel="noopener noreferrer">Dr. S-mon</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a> · cropped</p>
+              <p className={styles.imageNote}>Business and institutional dialogue at the Buganda CEOs Retreat.</p>
             </article>
             <Link href="/centres" className={styles.regionalFeature}><MapPinned size={32} strokeWidth={1.5} aria-hidden="true" /><span>Regional network</span><strong>18</strong><h3>Masaza. Shared opportunity.</h3><p>Explore the Chamber’s regional business network and economic clusters.</p><div className={styles.regionalLink}>Explore regional centres <ArrowRight size={17} aria-hidden="true" /></div></Link>
           </div>
