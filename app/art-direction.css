@@ -29,10 +29,7 @@
 .bp-mega-menu { border-radius: 0; }
 .bp-mega-intro { border-radius: 0; }
 .bp-mega-links a { border-radius: 0; }
-.bp-footer { background: #041d40; }
 .bp-footer-grid { gap: 42px; }
-.bp-footer-note { border-left-color: rgba(240,217,138,.42); }
-.bp-footer-bottom { color: #aebfd3; }
 
 /* Homepage: editorial type, source photography and intentional restraint. */
 .mc-nema-home { background: var(--mengo-paper); color: var(--mengo-ink); }
@@ -863,27 +860,6 @@ main:not(.mc-nema-home):not(.business-directory-page) .connect-match-grid articl
 .mc-nema-home .mc-nema-mandate .mc-nema-role-grid a:nth-child(5) {
   border-right: 0;
 }
-#main-content:has(.mc-nema-home) + .bp-footer {
-  background: #292e2e;
-  color: #f2eee4;
-}
-#main-content:has(.mc-nema-home) + .bp-footer h2 {
-  color: #e9d5a2;
-  font-size: 14px;
-  font-weight: 650;
-  letter-spacing: .015em;
-  text-transform: none;
-}
-#main-content:has(.mc-nema-home) + .bp-footer :is(p,a:not(.bp-brand)) {
-  color: #dddcd5;
-}
-#main-content:has(.mc-nema-home) + .bp-footer .bp-footer-note {
-  border-left-color: rgba(232,218,184,.28);
-}
-#main-content:has(.mc-nema-home) + .bp-footer .bp-footer-bottom {
-  border-top-color: rgba(232,218,184,.2);
-  color: #c2c4be;
-}
 @media (max-width: 800px) {
   .mc-nema-home .mc-nema-mandate .mc-nema-role-grid a:nth-child(n) {
     border-right: 1px solid #d6d0c4;
@@ -1048,7 +1024,6 @@ main:not(.mc-nema-home):not(.business-directory-page) .connect-match-grid articl
 .bp-header .bp-nav-wrap { background: var(--mc-board-navy); }
 .bp-header :is(.bp-nav-link,.bp-nav-trigger)[aria-current="page"]::after { opacity: 1; transform: scaleX(1); background: #f1d17b; }
 .bp-header .bp-search-button { min-width: 44px; min-height: 44px; }
-.bp-footer { background: var(--mc-board-navy); }
 .bp-editorial-page .bp-editorial-section { padding-block: clamp(48px,5.8vw,80px); }
 .bp-editorial-page .bp-editorial-section-soft { background: var(--mc-board-paper); }
 .bp-editorial-page .bp-editorial-section h2 { color: var(--mc-board-navy); font-size: clamp(30px,3.4vw,49px); line-height: 1.14; }

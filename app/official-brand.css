@@ -1,7 +1,6 @@
-/* The light masthead uses the original blue-and-gold asset, with a
-   non-destructive presentation filter to improve edge clarity.
-   Its pale canvas matches the navigation surface. The existing
-   dark-background presentation remains isolated to the footer. */
+/* Both navigation and footer display the original blue-and-gold asset
+   on its matching off-white canvas, with a non-destructive sharpening
+   filter. Keep the client-supplied artwork and brand palette intact. */
 .bp-brand-filter-defs {
   position: absolute;
   width: 0;
@@ -23,9 +22,8 @@
   display: block;
   width: min(100%, 260px);
   line-height: 0;
-  border-radius: 3px;
-  background: #f1f1f1;
-  overflow: hidden;
+  background: transparent;
+  overflow: visible;
 }
 .bp-brand--official .bp-brand-lockup {
   display: block;
@@ -45,39 +43,6 @@
 .bp-brand--official:focus-visible {
   outline: 3px solid #e8b94b;
   outline-offset: 4px;
-}
-@supports (filter: url("#mengo-brand-on-navy")) {
-  .bp-footer .bp-brand--official {
-    background: transparent;
-    overflow: visible;
-    border-radius: 0;
-  }
-  .bp-footer .bp-brand--official img {
-    filter: url("#mengo-brand-on-navy");
-  }
-  /* Render the supplied tagline as real text, at the original location.
-     Only the tagline area is clipped; the complete shield/emblem remains. */
-  @supports (clip-path: polygon(0 0,100% 0,100% 100%,0 100%)) and (font-size: 1cqw) {
-    .bp-footer .bp-brand--official img {
-      clip-path: polygon(0 0,100% 0,100% 79%,21.6% 79%,21.6% 100%,0 100%);
-    }
-    .bp-footer .bp-brand--official .bp-brand-tagline {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: .35em;
-      position: absolute;
-      inset-inline-start: 22.5%;
-      inset-inline-end: 3.5%;
-      bottom: 7.5%;
-      color: #f1d17b;
-      font: 650 3.65cqw/1.12 Manrope, Arial, sans-serif;
-      letter-spacing: .035em;
-      white-space: nowrap;
-      pointer-events: none;
-    }
-    .bp-brand-tagline-divider { opacity: .72; }
-  }
 }
 @media (min-width: 1450px) {
   .bp-header .bp-nav > .bp-brand--official { width: 252px; }
@@ -124,31 +89,32 @@
 }
 .bp-header .bp-utility-content p .bp-utility-separator { color: #e8b94b; }
 .bp-header .bp-utility-content .bp-utility-contact:hover { color: #f1d17b; }
-.bp-header .bp-nav > .bp-brand--official img {
+.bp-header .bp-nav > .bp-brand--official img,
+.bp-footer .bp-brand--official img {
   filter: none;
   clip-path: none;
   mix-blend-mode: normal;
 }
 @supports (filter: url("#mengo-brand-light-sharp")) {
-  .bp-header .bp-nav > .bp-brand--official img {
+  .bp-header .bp-nav > .bp-brand--official img,
+  .bp-footer .bp-brand--official img {
     filter: url("#mengo-brand-light-sharp");
   }
 }
-/* Keep the original unfiltered asset in print and high-contrast mode. */
-@media print, (forced-colors: active) {
-  .bp-header .bp-nav > .bp-brand--official img { filter: none; }
-}
-.bp-header .bp-brand--official .bp-brand-tagline { display: none; }
+.bp-header .bp-brand--official .bp-brand-tagline,
+.bp-footer .bp-brand--official .bp-brand-tagline { display: none; }
 
 /* A warm gold halo on interaction with the original brand motto. On capable
    browsers render the motto as sharp text rather than enlarging the
    compressed lettering embedded in the image. The shield, globe and
    wordmark are retained from the supplied artwork. */
 @supports (clip-path: polygon(0 0,100% 0,100% 100%,0 100%)) and (font-size: 1cqw) {
-  .bp-header .bp-nav > .bp-brand--official img {
+  .bp-header .bp-nav > .bp-brand--official img,
+  .bp-footer .bp-brand--official img {
     clip-path: polygon(0 0,100% 0,100% 79%,21.6% 79%,21.6% 100%,0 100%);
   }
-  .bp-header .bp-brand--official .bp-brand-tagline {
+  .bp-header .bp-brand--official .bp-brand-tagline,
+  .bp-footer .bp-brand--official .bp-brand-tagline {
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -169,14 +135,7 @@
     text-shadow: none;
     transition: text-shadow 280ms ease-out;
   }
-  .bp-header .bp-brand-tagline-divider { color: #94671d; opacity: 1; }
-  .bp-footer .bp-brand--official .bp-brand-tagline {
-    --bp-brand-motto-glow:
-      0 0 3px rgba(246, 204, 97, .86),
-      0 0 8px rgba(232, 185, 75, .56);
-    text-shadow: none;
-    transition: text-shadow 280ms ease-out;
-  }
+  :is(.bp-header, .bp-footer) .bp-brand-tagline-divider { color: #94671d; opacity: 1; }
   /* The motto stays crisp and unlit at rest. Keyboard focus and actual
      pointer hover activate the same halo without creating a sticky hover
      state on touch devices. */
@@ -258,4 +217,40 @@
 .bp-header .bp-utility-contact:focus-visible {
   outline: 2px solid #e8b94b;
   outline-offset: 3px;
+}
+
+/* The footer shares the exact same light surface as the masthead. This
+   removes the need for an inverted or boxed logo and keeps navy and
+   antique gold as the institutional colours on every public page. */
+.bp-footer {
+  background: #f1f1f1;
+  color: #263b50;
+  border-top: 1px solid #d5d9df;
+  box-shadow: inset 0 3px 0 #0b2042;
+}
+.bp-footer h2 {
+  color: #0b2042;
+  font-size: 14px;
+  font-weight: 750;
+  letter-spacing: .015em;
+  text-transform: none;
+}
+.bp-footer p { color: #35495d; }
+.bp-footer > div a:not(.bp-brand) { color: #35495d; }
+.bp-footer > div a:not(.bp-brand):hover {
+  color: #805515;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.bp-footer .bp-footer-contact,
+.bp-footer .bp-footer-note > a { color: #805515 !important; }
+.bp-footer .bp-footer-note { border-left-color: #cbd1d8; }
+.bp-footer .bp-footer-bottom {
+  border-top-color: #cbd1d8;
+  color: #46586a;
+}
+.bp-footer .bp-footer-bottom a:not(.bp-brand) { color: inherit; }
+.bp-footer .bp-brand--official:focus-visible {
+  outline: 2px solid #123d70;
+  outline-offset: 4px;
 }
