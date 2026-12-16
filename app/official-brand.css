@@ -140,7 +140,7 @@
 }
 .bp-header .bp-brand--official .bp-brand-tagline { display: none; }
 
-/* A readable, warm gold halo on the original brand motto. On capable
+/* A warm gold halo on interaction with the original brand motto. On capable
    browsers render the motto as sharp text rather than enlarging the
    compressed lettering embedded in the image. The shield, globe and
    wordmark are retained from the supplied artwork. */
@@ -162,16 +162,43 @@
     letter-spacing: .025em;
     white-space: nowrap;
     pointer-events: none;
-    text-shadow:
-      0 0 .22em rgba(255, 218, 126, .85),
-      0 0 .55em rgba(237, 176, 53, .62),
-      0 0 .95em rgba(237, 176, 53, .30);
+    --bp-brand-motto-glow:
+      0 0 .22em rgba(255, 218, 126, .95),
+      0 0 .55em rgba(237, 176, 53, .78),
+      0 0 .95em rgba(237, 176, 53, .45);
+    text-shadow: none;
+    transition: text-shadow 280ms ease-out;
   }
   .bp-header .bp-brand-tagline-divider { color: #94671d; opacity: 1; }
   .bp-footer .bp-brand--official .bp-brand-tagline {
-    text-shadow:
-      0 0 3px rgba(246, 204, 97, .72),
-      0 0 8px rgba(232, 185, 75, .44);
+    --bp-brand-motto-glow:
+      0 0 3px rgba(246, 204, 97, .86),
+      0 0 8px rgba(232, 185, 75, .56);
+    text-shadow: none;
+    transition: text-shadow 280ms ease-out;
+  }
+  /* The motto stays crisp and unlit at rest. Keyboard focus and actual
+     pointer hover activate the same halo without creating a sticky hover
+     state on touch devices. */
+  .bp-brand--official:focus-visible .bp-brand-tagline {
+    text-shadow: var(--bp-brand-motto-glow, none);
+  }
+  @media screen and (hover: hover) and (pointer: fine) {
+    .bp-brand--official:hover .bp-brand-tagline {
+      text-shadow: var(--bp-brand-motto-glow, none);
+    }
+  }
+  /* A passive scroll listener applies this state only while scrolling
+     and clears it after scrolling settles. */
+  @media screen and (prefers-reduced-motion: no-preference) {
+    html[data-chamber-brand-scrolling] :is(.bp-header, .bp-footer) .bp-brand--official .bp-brand-tagline {
+      text-shadow: var(--bp-brand-motto-glow, none);
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    :is(.bp-header, .bp-footer) .bp-brand--official .bp-brand-tagline {
+      transition: none;
+    }
   }
 }
 /* The original embedded motto is the fallback in both print and

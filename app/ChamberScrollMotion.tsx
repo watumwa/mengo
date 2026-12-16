@@ -25,6 +25,47 @@ const revealSelector = [
 export function ChamberScrollMotion() {
   const pathname = usePathname();
 
+  // The brand motto lights up during a scroll gesture, then fades back to
+  // its normal gold. This works on touch and desktop without React renders.
+  useEffect(() => {
+    const root = document.documentElement;
+    const preference = window.matchMedia("(prefers-reduced-motion: reduce)");
+    let settleTimer: number | undefined;
+
+    const clearGlow = () => {
+      if (settleTimer !== undefined) {
+        window.clearTimeout(settleTimer);
+        settleTimer = undefined;
+      }
+      root.removeAttribute("data-chamber-brand-scrolling");
+    };
+
+    const onScroll = () => {
+      if (preference.matches) {
+        clearGlow();
+        return;
+      }
+      if (!root.hasAttribute("data-chamber-brand-scrolling")) {
+        root.setAttribute("data-chamber-brand-scrolling", "true");
+      }
+      if (settleTimer !== undefined) window.clearTimeout(settleTimer);
+      settleTimer = window.setTimeout(clearGlow, 180);
+    };
+
+    const onMotionPreferenceChange = () => {
+      if (preference.matches) clearGlow();
+    };
+
+    window.addEventListener("scroll", onScroll, { passive: true });
+    preference.addEventListener("change", onMotionPreferenceChange);
+
+    return () => {
+      window.removeEventListener("scroll", onScroll);
+      preference.removeEventListener("change", onMotionPreferenceChange);
+      clearGlow();
+    };
+  }, [pathname]);
+
   useEffect(() => {
     if (
       !("IntersectionObserver" in window) ||
