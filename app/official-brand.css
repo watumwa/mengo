@@ -1,6 +1,7 @@
-/* The official blue-and-gold logo is displayed unaltered in the light
-   masthead. Its original pale canvas matches the navigation surface.
-   The existing dark-background presentation is retained only in the footer. */
+/* The light masthead uses the original blue-and-gold asset, with a
+   non-destructive presentation filter to improve edge clarity.
+   Its pale canvas matches the navigation surface. The existing
+   dark-background presentation remains isolated to the footer. */
 .bp-brand-filter-defs {
   position: absolute;
   width: 0;
@@ -127,6 +128,15 @@
   filter: none;
   clip-path: none;
   mix-blend-mode: normal;
+}
+@supports (filter: url("#mengo-brand-light-sharp")) {
+  .bp-header .bp-nav > .bp-brand--official img {
+    filter: url("#mengo-brand-light-sharp");
+  }
+}
+/* Keep the original unfiltered asset in print and high-contrast mode. */
+@media print, (forced-colors: active) {
+  .bp-header .bp-nav > .bp-brand--official img { filter: none; }
 }
 .bp-header .bp-brand--official .bp-brand-tagline { display: none; }
 .bp-header .bp-desktop-nav :is(.bp-nav-link, .bp-nav-trigger) {
