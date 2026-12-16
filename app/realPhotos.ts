@@ -311,4 +311,65 @@ export const realPhotos = {
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
     }
   },
+  membershipArtisan: {
+    src: "/images/membership/artisan.webp",
+    alt: "A drum maker working in a traditional workshop in Mpambire, Mpigi District",
+    position: "center 15%",
+    credit: { author: "Ssemmanda will", source: "https://commons.wikimedia.org/wiki/File:Artisan_crafting_a_traditional_drum_in_a_workshop,_Mpambire_village,_Mpigi_District,_Uganda_01.jpg", license: "CC BY-SA 4.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/" },
+  },
+  membershipCoffee: {
+    src: "/images/membership/coffee-farmer.webp",
+    alt: "A coffee farmer harvesting ripe coffee cherries in Uganda",
+    position: "center 46%",
+    credit: { author: "Jameswasswa", source: "https://commons.wikimedia.org/wiki/File:Coffee_farmer_during_harvesting_time.jpg", license: "CC BY-SA 4.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/" },
+  },
+  membershipTailors: {
+    src: "/images/membership/tailors.webp",
+    alt: "Tailors at their workstations in downtown Kampala",
+    position: "center 72%",
+    credit: { author: "Rachit.14", source: "https://commons.wikimedia.org/wiki/File:Tailors_at_work.jpg", license: "CC BY-SA 4.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/" },
+  },
+  coffeePlantationHero: {
+    src: "/images/sectors/coffee-plantation.webp",
+    alt: "Coffee and matooke intercropping on a Ugandan plantation",
+    position: "center 55%",
+    credit: { author: "Kateregga1", source: "https://commons.wikimedia.org/wiki/File:Coffee_and_banana_plantation_in_Uganda.jpg", license: "CC BY-SA 4.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/" },
+  },
+  sectorAgriculture: {
+    src: "/images/sectors/agriculture.webp",
+    alt: "Coffee growers harvesting ripe cherries in Uganda",
+    position: "center 48%",
+    credit: { author: "Jameswasswa", source: "https://commons.wikimedia.org/wiki/File:Coffee_farmers_harvesting_coffee.jpg", license: "CC BY-SA 4.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/" },
+  },
+  sectorEducation: {
+    src: "/images/sectors/education.webp",
+    alt: "Students studying at Makerere University’s Freedom Square, Kampala",
+    position: "center 58%",
+    credit: { author: "MUSINGUZI JAMIL", source: "https://commons.wikimedia.org/wiki/File:Students_makerere.jpg", license: "CC BY-SA 4.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/" },
+  },
+  sectorHealthcare: {
+    src: "/images/sectors/healthcare.webp",
+    alt: "Kawempe General Hospital, Kampala, photographed in 2016",
+    position: "center 48%",
+    credit: { author: "Thorkild Tylleskar", source: "https://commons.wikimedia.org/wiki/File:Kawempe_General_Hospital_2016.jpg", license: "CC BY-SA 4.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/" },
+  },
+  sectorInfrastructure: {
+    src: "/images/sectors/infrastructure.webp",
+    alt: "Urban development and property in Kampala",
+    position: "center 60%",
+    credit: { author: "Dr. S-mon", source: "https://commons.wikimedia.org/wiki/File:View_of_Kampala_city_1.jpg", license: "CC BY 4.0", licenseUrl: "https://creativecommons.org/licenses/by/4.0/" },
+  },
+  sectorMedia: {
+    src: "/images/sectors/media.webp",
+    alt: "On air at Record FM radio studio, Uganda",
+    position: "center 42%",
+    credit: { author: "Jiame Josh", source: "https://commons.wikimedia.org/wiki/File:Sherry_Matovu_at_97.7_Record_FM_Radio_Uganda.jpg", license: "CC BY-SA 4.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/" },
+  },
+  sectorTourism: {
+    src: "/images/sectors/tourism.webp",
+    alt: "Lake Victoria shoreline on the Ssese Islands",
+    position: "center 55%",
+    credit: { author: "Jiame Josh", source: "https://commons.wikimedia.org/wiki/File:Shores_of_Lake_Victoria_at_Ssese_Islands.jpg", license: "CC BY-SA 4.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/" },
+  },
 } satisfies Record<string, ChamberPhoto>;
+

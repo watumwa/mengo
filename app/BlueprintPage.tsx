@@ -8,7 +8,7 @@ import { PhotoPageHero } from "./PhotoPageHero";
 import { PhotoCredit } from "./PhotoCredit";
 import type { ChamberPhoto } from "./realPhotos";
 
-type ContentCard = { title: string; text: string; href?: string; label?: string };
+type ContentCard = { title: string; text: string; href?: string; label?: string; photo?: ChamberPhoto };
 type ContentSection = { eyebrow: string; title: string; text: string; cards?: ContentCard[] };
 type EditorialPresentation = "classic" | "split" | "feature" | "journal";
 export type BlueprintPageProps = {
@@ -70,14 +70,21 @@ export function BlueprintPage({ eyebrow, title, description, heroImage, leadPhot
               <h2>{section.title}</h2>
               <p className="bp-editorial-lead">{section.text}</p>
             </div>}
-            {section.cards && <div className="bp-editorial-card-grid">{section.cards.map(card =>
-              <article key={card.title}>
+            {section.cards && <div className={`bp-editorial-card-grid${section.cards.some(card => card.photo) ? " bp-editorial-card-grid--photos" : ""}`}>{section.cards.map(card => {
+              const content = <>
                 {card.label && <span>{card.label}</span>}
                 <h3>{card.title}</h3>
                 <p>{card.text}</p>
                 {card.href && <Link href={card.href} aria-label={`Read more about ${card.title}`}>Read more <ArrowRight size={15} aria-hidden="true" /></Link>}
-              </article>
-            )}</div>}
+              </>;
+              return card.photo ? <article key={card.title} className="bp-editorial-card--photo">
+                <figure className="bp-editorial-card-photo">
+                  <div className="bp-editorial-card-photo-frame"><ResponsivePhoto photo={card.photo} width={1280} height={720} sizes="(max-width:700px) 100vw, 50vw" /></div>
+                  <figcaption>{card.photo.alt}<PhotoCredit photo={card.photo} /></figcaption>
+                </figure>
+                <div className="bp-editorial-card-body">{content}</div>
+              </article> : <article key={card.title}>{content}</article>;
+            })}</div>}
           </div>
         </section>
         {index === 0 && featurePlacement === "after-intro" && feature}
@@ -104,3 +111,4 @@ export function BlueprintPage({ eyebrow, title, description, heroImage, leadPhot
     </main>
   </Shell>;
 }
+

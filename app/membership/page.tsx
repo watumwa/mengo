@@ -8,6 +8,7 @@ import {
 import { Shell } from "../components";
 import { ResponsivePhoto } from "../ResponsivePhoto";
 import { PhotoCredit } from "../PhotoCredit";
+import { ClosingPhotoCarousel } from "./ClosingPhotoCarousel";
 import { realPhotos } from "../realPhotos";
 import styles from "./membership.module.css";
 
@@ -216,9 +217,7 @@ export default function Membership() {
         </section>
 
         <section className={styles.closing} aria-labelledby="closing-title">
-          <div className={styles.closingPhoto} aria-hidden="true">
-            <ResponsivePhoto photo={realPhotos.pewosaEnterprise} width={1080} height={720} sizes="(max-width: 850px) 100vw, 65vw" style={{ objectPosition: "center 18%" }} />
-          </div>
+          <ClosingPhotoCarousel />
           <div className={styles.shell + " " + styles.closingInner}>
             <div>
               <p className={styles.eyebrow}>Twezimbe · Uplifting Livelihoods</p>
@@ -232,3 +231,4 @@ export default function Membership() {
     </Shell>
   );
 }
+

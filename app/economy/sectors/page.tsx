@@ -12,29 +12,35 @@ export default function EconomySectors() {
     "cards": [
       {
         "title": "Agriculture & agribusiness",
+        "photo": realPhotos.sectorAgriculture,
         "text": "Coffee, matooke, food crops, livestock, fisheries, processing and cooperative enterprise.",
         "href": "/economy/sectors#agriculture"
       },
       {
         "title": "Education & skills",
+        "photo": realPhotos.sectorEducation,
         "text": "Muteesa I Royal University, Buganda Royal Institute and Kingdom schools contribute to education and skills development.",
         "href": "/kingdom/institutions#education-institutions"
       },
       {
         "title": "Healthcare & community services",
+        "photo": realPhotos.sectorHealthcare,
         "text": "Medical services, community organisations and related supply chains."
       },
       {
         "title": "Property & infrastructure",
+        "photo": realPhotos.sectorInfrastructure,
         "text": "Construction, transport, property services and infrastructure development."
       },
       {
         "title": "Media & ICT",
+        "photo": realPhotos.sectorMedia,
         "text": "Radio (CBS 88.8 and 89.2 FM), television (BBS Terefayina), media production, telecommunications (K2 Telecom), digital publishing (Gambuuze Online) and official Kingdom communications.",
         "href": "/kingdom/institutions#media-institutions"
       },
       {
         "title": "Tourism & hospitality",
+        "photo": realPhotos.sectorTourism,
         "text": "Heritage, destinations, hospitality and visitor services, including Kabaka’s Lake, royal palaces and sacred sites.",
         "href": "/kingdom/culture-tourism#heritage-destinations"
       }
@@ -59,3 +65,4 @@ export default function EconomySectors() {
   }
 ]} action={{"label":"Discover the Chamber","href":"/about"}} />;
 }
+
