@@ -5,6 +5,7 @@ import Link from "next/link";
 import { ArrowRight, ChevronDown, ChevronRight, Menu, Search, X } from "lucide-react";
 import { useEffect, useRef, useState, type CSSProperties } from "react";
 import { usePathname } from "next/navigation";
+import { socialProfiles } from "./social-links";
 
 type NavigationItem = {
   label: string;
@@ -119,7 +120,76 @@ const footerColumns = [
   { title: "Resources", links: [["Publications", "/publications"], ["Discover Businesses", "/businesses/discover"], ["Business by County", "/centres"], ["Kabaka’s Markets", "/commercial-centres"], ["Accessibility", "/accessibility"], ["Privacy", "/privacy"]] },
 ];
 
-export function Footer() { return <footer className="bp-footer"><div className="bp-shell"><div className="bp-footer-grid"><div className="bp-footer-brand"><Brand/><p>Mengo Chamber of Commerce Limited is a business-facing institution that helps showcase, connect and enable enterprise participation across Buganda.</p><Link href="/contact" className="bp-footer-contact">Contact information <ArrowRight size={15}/></Link></div>{footerColumns.map((column) => <div key={column.title}><h2>{column.title}</h2>{column.links.map(([label, href]) => <Link href={href} key={href}>{label}</Link>)}</div>)}<div className="bp-footer-note"><h2>Stay informed</h2><p>Explore the Chamber's business themes, event information and publications.</p><Link href="/insights">Explore news and insights <ArrowRight size={15}/></Link></div></div><div className="bp-footer-bottom"><span>© 2026 Mengo Chamber of Commerce Limited. All rights reserved.</span><Link href="/terms">Terms of use</Link></div></div></footer>; }
+function FooterSocialLinks() {
+  const hasActiveProfiles = socialProfiles.some(({ href }) => href !== null);
+  const hasPendingProfiles = socialProfiles.some(({ href }) => href === null);
+
+  return (
+    <section className="bp-footer-social-section" aria-label="Social media">
+      <h2>Social media</h2>
+      <div className="bp-footer-social-icons">
+        {socialProfiles.map((profile) =>
+          profile.href ? (
+            <a
+              key={profile.label}
+              href={profile.href}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="bp-footer-social-icon"
+              aria-label={`Mengo Chamber of Commerce on ${profile.label} (opens in a new tab)`}
+              title={profile.label}
+            >
+              <Image src={profile.icon} alt="" width={22} height={22} unoptimized />
+            </a>
+          ) : (
+            <span key={profile.label} className="bp-footer-social-icon" title={`${profile.label} — profile link coming soon`}>
+              <Image src={profile.icon} alt={`${profile.label} — profile link coming soon`} width={22} height={22} unoptimized />
+            </span>
+          )
+        )}
+      </div>
+      {hasPendingProfiles && (
+        <p className="bp-footer-social-note">
+          {hasActiveProfiles ? "More profile links coming soon." : "Profile links coming soon."}
+        </p>
+      )}
+    </section>
+  );
+}
+
+export function Footer() {
+  return (
+    <footer className="bp-footer">
+      <div className="bp-shell">
+        <div className="bp-footer-grid">
+          <div className="bp-footer-brand">
+            <Brand />
+            <p>Mengo Chamber of Commerce Limited is a business-facing institution that helps showcase, connect and enable enterprise participation across Buganda.</p>
+            <Link href="/contact" className="bp-footer-contact">Contact information <ArrowRight size={15} /></Link>
+            <FooterSocialLinks />
+          </div>
+          {footerColumns.map((column) => (
+            <div key={column.title}>
+              <h2>{column.title}</h2>
+              {column.links.map(([label, href]) => (
+                <Link href={href} key={href}>{label}</Link>
+              ))}
+            </div>
+          ))}
+          <div className="bp-footer-note">
+            <h2>Stay informed</h2>
+            <p>Explore the Chamber's business themes, event information and publications.</p>
+            <Link href="/insights">Explore news and insights <ArrowRight size={15} /></Link>
+          </div>
+        </div>
+        <div className="bp-footer-bottom">
+          <span>© 2026 Mengo Chamber of Commerce Limited. All rights reserved.</span>
+          <Link href="/terms">Terms of use</Link>
+        </div>
+      </div>
+    </footer>
+  );
+}
 
 export function Shell({ children }: { children: React.ReactNode }) { return <><Header/><div id="main-content">{children}</div><Footer/></>; }
 
