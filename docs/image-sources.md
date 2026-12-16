@@ -62,3 +62,25 @@ Replaced the generic CBS and BBS event photos with the official CBS Lumamyo stud
 - K2 Telecom: Official Airtel and K2 Telecom partnership branding. [Source](https://k2telecom.ug/).
 - Buganda Media Centre: Formal meeting photograph bearing the Buganda Media Centre emblem. [Source](https://mulengeranews.com/segona-dares-nup-foot-soldiers-i-cant-be-sorry-for-being-oweekitiibwawearing-nice-suits-being-an-eloquent-english-speaker/).
 - Gambuuze Online: Gambuuze special edition celebrating the Kabaka's seventieth birthday in April 2025. [Source](https://www.bugandauk.com/en/news/buganda-news/the-kabakas-journey-at-70).
+
+
+## December 2026 photographic art direction
+
+The 31 client originals were individually reviewed for subject, aspect ratio and composition. The public photo gallery at `/media-gallery` contains each client image plus the Chamber inauguration photograph, grouped by trade, institutions, heritage and community. The gallery is an archive, not decorative duplication. The site's prebuild photo audit limits each catalogued photo to two distinct editorial components outside that archive and rejects uncatalogued local JPEGs.
+
+| Section | Lead image and editorial purpose |
+| --- | --- |
+| Home | Static Bulange landmark; authentic Chamber inauguration; Mwanyi Terimba products (real commerce); BBS forum and PEWOSA nursery (story previews) |
+| About / Leadership | Chamber inauguration is featured on Home and About; leadership features authentic portraits only, with missing portraits displayed as name and role and a link to the gallery |
+| Strategy | CEO retreat group; the speech remains available in the gallery |
+| Economy / Sectors | Authentic Kasubi market and coffee roastery imagery, PEWOSA seedlings and Mwanyi Terimba products; export container shown in its original portrait orientation |
+| Membership / Services | Rexba enterprise team and institutional visit; contextual images not claims of membership |
+| Centres / Commercial centres | Masaka commercial street and Owino Market, with original market-stall photo for local trading context |
+| Investment / Opportunities | Kampala skyline, portrait-oriented coffee export evidence, and market stalls |
+| Kingdom / History | Real palace imagery and Lukiiko budget session; Twekobe on History; clan heads and institutional heritage |
+| Kingdom leadership | Royal portraits, Nnaabagereka programme image, Lukiiko, ceremonial procession |
+| Institutions | Education ceremony, K2 Telecom launch, Ekisaakaate panel |
+| Culture & tourism | Credited dance photograph, royal cultural performance, religious and community gatherings; individually sourced heritage destinations |
+| Community achievements | Kabaka Birthday Run, youth and Oluwalo community photographs |
+
+Keep the exact wording of documentary captions factual. Use a text-only treatment where no meaningful approved photograph exists, especially publications, forms and utilities. Prefer the original client-provided picture to stock imagery; obtain high-resolution original portraits for the two missing board members and the original China Henan Chamber event photographs before adding that event. Never publish a screenshot from social media as an original photograph. Preserve author and licence links for public-source images, and confirm client-supplied publication rights before launch.

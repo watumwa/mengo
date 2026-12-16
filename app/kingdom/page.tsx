@@ -13,12 +13,12 @@ export const metadata: Metadata = {
 };
 
 const stories = [
-  { title: "History & Heritage", description: "Explore the royal sites, traditions and history of Buganda.", caption: "Twekobe Palace, Mengo — Kateregga1, CC BY-SA 4.0 (display crop).", image: { ...realPhotos.palaceLocal, fallbackSources: ["https://upload.wikimedia.org/wikipedia/commons/b/be/Twekobe.jpg"] }, href: "/kingdom/history" },
-  { title: "Kingdom Leadership", description: "The Kabaka, Katikkiro, Lukiiko and traditional institutions.", caption: "A formal session in the Buganda Lukiiko.", image: realPhotos.lukiikoSession, href: "/kingdom/leadership" },
-  { title: "Culture & Tourism", description: "Cultural practices, sacred sites, language and the arts.", caption: "A traditional cultural performance.", image: realPhotos.culturalPerformance, href: "/kingdom/culture-tourism" },
-  { title: "Masaza & Gombolola", description: "The traditional counties and their regional identities.", caption: "Teams and supporters at a Buganda Bika tournament.", image: realPhotos.bikaTournament, href: "/kingdom/masaza" },
+  { title: "History & Heritage", description: "Explore the royal sites, traditions and history of Buganda.", caption: "The Kabaka’s Palace in Mengo.", image: realPhotos.kabakaPalaceHero, href: "/kingdom/history" },
+  { title: "Kingdom Leadership", description: "The Kabaka, Katikkiro, Lukiiko and traditional institutions.", caption: "The Buganda Lukiiko during a budget reading.", image: realPhotos.budgetAssembly, href: "/kingdom/leadership" },
+  { title: "Culture & Tourism", description: "Cultural practices, sacred sites, language and the arts.", caption: "A royal ceremonial procession.", image: realPhotos.royalCeremony, href: "/kingdom/culture-tourism" },
+  { title: "Masaza & Gombolola", description: "The traditional counties and their regional identities.", caption: "Team jersey presentation at a Masaza Cup launch.", image: realPhotos.masazaCup, href: "/kingdom/masaza" },
   { title: "Education & Institutions", description: "Kingdom schools, universities, media and other institutions.", caption: "Graduates celebrating at an education ceremony.", image: realPhotos.educationCelebration, href: "/kingdom/institutions" },
-  { title: "Community Development", description: "Community programmes, education and social initiatives.", caption: "A panel at the Nnaabagereka Ekisaakaate programme.", image: realPhotos.ekisaakaatePanel, href: "/kingdom/achievements" },
+  { title: "Community Development", description: "Community programmes, education and social initiatives.", caption: "Women gathered at a Buganda Women’s Day celebration.", image: realPhotos.womenCelebration, href: "/kingdom/achievements" },
 ];
 
 const sectors = [
@@ -83,7 +83,7 @@ export default function Kingdom() {
                 </Link>
               ))}
             </div>
-            <p className={styles.officialLink}>Twekobe Palace photograph: <a href="https://commons.wikimedia.org/wiki/File:Twekobe.jpg" target="_blank" rel="noopener noreferrer">Kateregga1</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a> (cropped for display).</p>
+            
           </div>
         </section>
 

@@ -54,15 +54,25 @@ const collectTsx = (directory) => {
 collectTsx(join(process.cwd(), "app"));
 
 const siteUsage = new Map();
+const archivePath = "app/media-gallery/page.tsx";
+const archivePhotos = new Set(photoRefs(read(archivePath)));
+const allUsage = new Set();
 for (const file of tsxFiles) {
-  for (const key of photoRefs(readFileSync(file, "utf8"))) {
-    assert(knownPhotos.has(key), "Unknown photo " + key + " in " + relative(process.cwd(), file));
+  const path = relative(process.cwd(), file);
+  for (const key of new Set(photoRefs(readFileSync(file, "utf8")))) {
+    assert(knownPhotos.has(key), "Unknown photo " + key + " in " + path);
+    // The gallery is the intentional archive; the legacy service-cards component
+    // is not mounted on any public page. Count only public editorial placements.
+    if (path === "app/HeroServiceCards.tsx") continue;
+    allUsage.add(key);
+    if (path === archivePath) continue;
     const references = siteUsage.get(key) ?? [];
-    references.push(relative(process.cwd(), file));
+    references.push(path);
     siteUsage.set(key, references);
   }
 }
-const maximumSiteReferences = 6;
+assert(!tsxFiles.some(file => relative(process.cwd(), file) !== "app/HeroServiceCards.tsx" && /\bHeroServiceCards\b/.test(readFileSync(file, "utf8"))), "Legacy service cards were reintroduced; audit their photo assignments");
+const maximumSiteReferences = 2;
 for (const [key, references] of siteUsage) {
   assert(
     references.length <= maximumSiteReferences,
@@ -70,7 +80,8 @@ for (const [key, references] of siteUsage) {
   );
 }
 for (const [src, key] of cataloguedLocalPhotos) {
-  assert(siteUsage.has(key), "Local photo " + src + " is catalogued but not rendered on a content page");
+  assert(allUsage.has(key), "Local photo " + src + " is catalogued but not rendered on a content page or gallery");
+  if (src.startsWith("/images/client/")) assert(archivePhotos.has(key), "Client photo missing from the dedicated archive: " + src);
 }
 
 const groups = {
@@ -98,6 +109,6 @@ assert(heroPhoto(history) !== heroPhoto(culture), "Kingdom history and culture s
 console.log(
   "Photo audit passed: " + locations.size +
   " distinct client photos in the streamlined homepage carousel; all " + localPhotoFiles.length +
-  " local photographs are catalogued and rendered; no catalogued photo exceeds " +
-  maximumSiteReferences + " site references."
+  " local photographs are catalogued and rendered; every client photo is in the archive; no catalogued photo exceeds " +
+  maximumSiteReferences + " editorial component placements (excluding the intentional archive)."
 );

@@ -1,9 +1,8 @@
 import { BlueprintPage } from "../BlueprintPage";
-import { realPhotos } from "../realPhotos";
 
 export default function Publications() {
   return <BlueprintPage presentation="journal" eyebrow="Reports & Publications" title="Knowledge, Research & Reports" description="Learn about the strategic documents and information resources that support business planning and Chamber priorities."
-     image={realPhotos.essuubiCommunity} imageCaption="A publication presented at an Essuubi Lyo Zambogo office." sections={[
+     sections={[
   {
     "eyebrow": "Key documents",
     "title": "The Chamber's strategic direction",

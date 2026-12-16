@@ -5,6 +5,7 @@ import { ArrowRight, ArrowUpRight, ExternalLink } from "lucide-react";
 import { PageHero, Shell } from "./components";
 import { ResponsivePhoto } from "./ResponsivePhoto";
 import { PhotoPageHero } from "./PhotoPageHero";
+import { PhotoCredit } from "./PhotoCredit";
 import type { ChamberPhoto } from "./realPhotos";
 
 type ContentCard = { title: string; text: string; href?: string; label?: string };
@@ -39,7 +40,7 @@ export function BlueprintPage({ eyebrow, title, description, heroImage, leadPhot
         {image && <figure className="bp-editorial-media-card">
           <ResponsivePhoto photo={image} width={1200} height={630} sizes="(max-width:800px) 100vw, 1100px" />
           <div className="bp-editorial-media-meta">
-            <figcaption>{imageCaption ?? image.alt}</figcaption>
+            <figcaption>{imageCaption ?? image.alt}<PhotoCredit photo={image} /></figcaption>
             {source && <a href={source.href} target="_blank" rel="noopener noreferrer" className="bp-source-link">{source.label} <ExternalLink size={14} aria-hidden="true" /></a>}
           </div>
         </figure>}
@@ -58,7 +59,7 @@ export function BlueprintPage({ eyebrow, title, description, heroImage, leadPhot
                 {image && <figure className="bp-editorial-media-card">
                   <ResponsivePhoto photo={image} width={1200} height={630} sizes="(max-width:760px) 100vw, 50vw" />
                   <div className="bp-editorial-media-meta">
-                    <figcaption>{imageCaption ?? image.alt}</figcaption>
+                    <figcaption>{imageCaption ?? image.alt}<PhotoCredit photo={image} /></figcaption>
                     {source && <a href={source.href} target="_blank" rel="noopener noreferrer" className="bp-source-link">{source.label} <ExternalLink size={14} aria-hidden="true" /></a>}
                   </div>
                 </figure>}
@@ -84,7 +85,7 @@ export function BlueprintPage({ eyebrow, title, description, heroImage, leadPhot
           <div className={`bp-shell bp-related-photo-grid bp-related-photo-grid--${Math.min(gallery.length, 4)}`}>
             {gallery.map(({ photo, label }) => <figure key={photo.src}>
               <ResponsivePhoto photo={photo} width={750} height={470} sizes="(max-width:700px) 100vw, 50vw" />
-              <figcaption>{label}</figcaption>
+              <figcaption>{label}<PhotoCredit photo={photo} /></figcaption>
             </figure>)}
           </div>
         </section>}

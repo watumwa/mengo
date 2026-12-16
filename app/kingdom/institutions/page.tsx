@@ -12,10 +12,9 @@ export default function Institutions() {
     feature={<InstitutionDirectory />}
     featurePlacement="after-intro"
     gallery={[
-      { photo: realPhotos.budgetAddress, label: "The Buganda budget address presented in the Lukiiko" },
       { photo: realPhotos.educationCelebration, label: "Celebration at an education ceremony" },
-      { photo: realPhotos.essuubiCommunity, label: "An Essuubi Lyo Zambogo community initiative" },
-      { photo: realPhotos.ekisaakaate, label: "The Nnaabagereka presenting the Ekisaakaate programme identity" },
+      { photo: realPhotos.k2Launch, label: "Group at a K2 Telecom launch" },
+      { photo: realPhotos.ekisaakaatePanel, label: "Panel discussion at the Nnaabagereka Ekisaakaate programme" },
     ]} sections={[
   {
     "eyebrow": "Institutional landscape",

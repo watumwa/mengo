@@ -1,7 +1,7 @@
 import { BlueprintPage } from "../BlueprintPage";
 import { realPhotos } from "../realPhotos";
 
-export default function Diaspora(){ return <BlueprintPage presentation="feature" eyebrow="Diaspora & Enterprise" title="Connecting Buganda's Global Community" description="People living abroad can maintain strong links with local enterprise, culture and professional networks in Buganda." image={realPhotos.coffeeContainer} imageCaption="Coffee sacks in an export container, illustrating international market links." gallery={[{ photo: realPhotos.enterpriseGroup, label: "Enterprise team outside Rexba Ltd" }, { photo: realPhotos.k2Launch, label: "Enterprise gathering at a K2 Telecom event" }]} sections={[
+export default function Diaspora(){ return <BlueprintPage presentation="feature" eyebrow="Diaspora & Enterprise" title="Connecting Buganda's Global Community" description="People living abroad can maintain strong links with local enterprise, culture and professional networks in Buganda." leadPhoto={realPhotos.homeCommerceCity} sections={[
   {
     "eyebrow": "Global connections",
     "title": "Knowledge, markets and partnerships",

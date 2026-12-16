@@ -6,7 +6,6 @@ import Link from "next/link";
 import Image from "next/image";
 import { ArrowRight, ArrowUpRight, UserRound } from "lucide-react";
 import { Shell } from "../../components";
-import { ResponsivePhoto } from "../../ResponsivePhoto";
 import { realPhotos, type ChamberPhoto } from "../../realPhotos";
 import "./leadership.css";
 
@@ -23,7 +22,7 @@ const members: Leader[] = [
 const secretary: Leader = { name: "Francis Asisi Kimbowa", role: "Company Secretary", affiliation: "Buganda Royal Law Chambers" };
 
 function Portrait({ leader, featured = false }: { leader: Leader; featured?: boolean }) {
-  if (!leader.photo) return <div className="mcl-portrait mcl-portrait--missing"><UserRound size={38} strokeWidth={1.15} aria-hidden="true"/><span>Portrait unavailable</span></div>;
+  if (!leader.photo) return null;
   return <figure className="mcl-portrait">
     <Image src={leader.photo.src.replace(/\.(jpg|webp)$/, "-white.svg")} alt={leader.photo.alt} fill unoptimized
       sizes={featured ? "(max-width: 600px) 90vw, 380px" : "(max-width: 520px) 40vw, (max-width: 1050px) 45vw, 280px"}
@@ -33,7 +32,7 @@ function Portrait({ leader, featured = false }: { leader: Leader; featured?: boo
 }
 
 function Profile({ leader, featured = false }: { leader: Leader; featured?: boolean }) {
-  return <article className={"mcl-profile" + (featured ? " mcl-profile--featured" : "") + (leader.role === "Chairman" ? " mcl-profile--chair" : "")}>
+  return <article className={"mcl-profile" + (featured ? " mcl-profile--featured" : "") + (!leader.photo ? " mcl-profile--text-only" : "") + (leader.role === "Chairman" ? " mcl-profile--chair" : "")}>
     <Portrait leader={leader} featured={featured}/>
     <div className="mcl-profile-copy">
       <p className="mcl-position">{leader.role}</p>
@@ -72,7 +71,8 @@ export default function Leadership() {
 
       <section className="mcl-board" aria-labelledby="mcl-board-title"><div className="bp-shell">
         <div className="mcl-section-heading"><h2 id="mcl-board-title">Board members</h2></div>
-        <div className="mcl-member-grid">{members.map(leader => <Profile key={leader.name} leader={leader}/>)}</div>
+        <div className="mcl-member-grid mcl-member-grid--portraits">{members.filter(leader => leader.photo).map(leader => <Profile key={leader.name} leader={leader}/>)}</div>
+        <div className="mcl-member-grid mcl-member-grid--names">{members.filter(leader => !leader.photo).map(leader => <Profile key={leader.name} leader={leader}/>)}</div>
         <section className="mcl-secretary" aria-labelledby="mcl-secretary-title">
           <div><h2 id="mcl-secretary-title">Company Secretary</h2></div>
           <article className="mcl-secretary-profile">
@@ -82,9 +82,8 @@ export default function Leadership() {
         </section>
       </div></section>
 
-      <section className="mcl-inauguration" aria-labelledby="mcl-inauguration-title"><div className="bp-shell mcl-story-grid">
-        <figure className="mcl-group-photo"><ResponsivePhoto photo={realPhotos.chamberInauguration} width={1000} height={650} sizes="(max-width:760px) 100vw, 58vw"/><figcaption>Group photograph from the inauguration of Mengo Chamber of Commerce Limited.</figcaption></figure>
-        <div><h2 id="mcl-inauguration-title">The Chamber’s inauguration</h2><p>Explore the Chamber’s mandate, values and approach to connecting enterprises and supporting business growth.</p><Link className="mcl-text-link" href="/about">Our story &amp; mandate <ArrowRight size={16} aria-hidden="true"/></Link></div>
+      <section className="mcl-inauguration" aria-labelledby="mcl-inauguration-title"><div className="bp-shell mcl-story-grid mcl-story-grid--text">
+        <div><h2 id="mcl-inauguration-title">The Chamber’s inauguration</h2><p>Explore the Chamber’s mandate, values and approach to connecting enterprises and supporting business growth.</p></div><div className="mcl-inauguration-links"><Link className="mcl-text-link" href="/about">Our story &amp; mandate <ArrowRight size={16} aria-hidden="true"/></Link><Link className="mcl-text-link" href="/media-gallery#institutions">Inauguration photographs <ArrowRight size={16} aria-hidden="true"/></Link></div>
       </div></section>
 
       <section className="mcl-governance" aria-labelledby="mcl-governance-title"><div className="bp-shell mcl-governance-grid">

@@ -1,7 +1,7 @@
 import { BlueprintPage } from "../BlueprintPage";
 import { realPhotos } from "../realPhotos";
 
-export default function Intelligence(){ return <BlueprintPage presentation="journal" eyebrow="Market Intelligence" title="Knowledge for Better Business Decisions" description="Research, market information and business insight can help entrepreneurs understand change and plan for growth." image={realPhotos.businessForum} imageCaption="Participants discussing business issues at the BBS Business Forum." gallery={[{ photo: realPhotos.marketStalls, label: "Local trading activity from the REXBA collection" }, { photo: realPhotos.coffeeProducts, label: "Value-added coffee products from Mwanyi Terimba" }]} sections={[
+export default function Intelligence(){ return <BlueprintPage presentation="journal" eyebrow="Market Intelligence" title="Knowledge for Better Business Decisions" description="Research, market information and business insight can help entrepreneurs understand change and plan for growth." image={realPhotos.budgetAddress} imageCaption="The Buganda budget address in the Lukiiko, a context for understanding economic policy." sections={[
   {
     "eyebrow": "Business research",
     "title": "Why market information matters",

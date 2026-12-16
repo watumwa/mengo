@@ -1162,3 +1162,15 @@ main:not(.mc-nema-home):not(.business-directory-page) .connect-match-grid articl
 .bp-editorial-page.bp-kingdom-institutions .bp-editorial-section:first-child .bp-editorial-card-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 .bp-editorial-page.bp-kingdom-institutions .bp-editorial-section:first-child .bp-editorial-heading{max-width:900px}
 @media(max-width:700px){.bp-editorial-page.bp-kingdom-institutions .bp-editorial-section:first-child .bp-editorial-card-grid{grid-template-columns:minmax(0,1fr)}}
+
+/* Documentary photo standards: let group photographs breathe; preserve original portrait and map geometry. */
+.bp-editorial-page .bp-related-photo-grid--1{grid-template-columns:minmax(0,1fr);max-width:820px}
+.bp-editorial-page .bp-related-photo-grid--1 img{height:auto;aspect-ratio:3/2;object-fit:cover;}
+.bp-editorial-page .bp-editorial-media-card img[data-photo-fit="contain"],.bp-editorial-page .bp-related-photo-grid img[data-photo-fit="contain"],.detail-image img[data-photo-fit="contain"]{object-fit:contain;background:#eeece5;}
+.detail-image img[data-photo-fit="contain"]{height:clamp(320px,36vw,510px);aspect-ratio:9/16;width:auto;max-width:100%;margin-inline:auto;display:block}
+.bp-editorial-page.bp-editorial--split .bp-editorial-intro-split-media img:not([data-photo-fit="contain"]){aspect-ratio:3/2;}
+.bp-editorial-page.bp-editorial--feature .bp-editorial-media img:not([data-photo-fit="contain"]){aspect-ratio:16/10;max-height:640px;}
+.mc-photo-credit{font-size:.92em;color:inherit}.mc-photo-credit a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+
+.bp-editorial--split .bp-editorial-intro-split-media img[data-photo-fit="contain"]{height:clamp(320px,38vw,510px);width:100%;aspect-ratio:auto;object-fit:contain;}
+@media(max-width:760px){.bp-editorial--split .bp-editorial-intro-split-media img[data-photo-fit="contain"]{height:clamp(300px,88vw,480px);}}

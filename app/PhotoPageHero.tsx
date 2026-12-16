@@ -1,5 +1,6 @@
 import type { ChamberPhoto } from "./realPhotos";
 import { ResponsivePhoto } from "./ResponsivePhoto";
+import { PhotoCredit } from "./PhotoCredit";
 import styles from "./photo-page-hero.module.css";
 
 export function PhotoPageHero({ eyebrow, title, description, photo }: {
@@ -17,7 +18,7 @@ export function PhotoPageHero({ eyebrow, title, description, photo }: {
         <ResponsivePhoto photo={photo} width={1280} height={850}
           loading="eager" fetchPriority="high" sizes="(max-width:760px) 100vw, 50vw"
           className={styles.image} />
-        <figcaption>{photo.alt}{photo.credit && <> · <a href={photo.credit.source} target="_blank" rel="noopener noreferrer">{photo.credit.author}</a> · <a href={photo.credit.licenseUrl} target="_blank" rel="noopener noreferrer">{photo.credit.license}</a></>}</figcaption>
+        <figcaption>{photo.alt}<PhotoCredit photo={photo} /></figcaption>
       </figure>
     </div>
   </header>;

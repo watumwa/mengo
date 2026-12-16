@@ -21,10 +21,10 @@ const stories = [
   },
   {
     label: "AGRIBUSINESS",
-    title: "Supporting value addition and trade",
-    description: "Coffee products from Mwanyi Terimba illustrate opportunities for local enterprise and value addition.",
-    href: "/economy",
-    photo: realPhotos.coffeeProducts,
+    title: "Agricultural enterprise and practical learning",
+    description: "A CBS PEWOSA demonstration at a seedling nursery illustrates agricultural enterprise and practical learning.",
+    href: "/economy/sectors#agriculture",
+    photo: realPhotos.pewosaAgriculture,
   },
 ] as const;
 

@@ -3,7 +3,7 @@ import { realPhotos } from "../realPhotos";
 
 export default function Economy() {
   return <BlueprintPage leadPhoto={realPhotos.heroKasubiMarket} presentation="split" eyebrow="Buganda Economy" title="Enterprise Across Buganda" description="Agriculture, trade, manufacturing, tourism and services connect communities and markets throughout Buganda."
-    image={realPhotos.coffeeContainer} imageCaption="Coffee sacks stacked in a shipping container at Mwanyi Terimba." gallery={[{ photo: realPhotos.pewosaAgriculture, label: "Agricultural seedlings at a CBS PEWOSA demonstration" }, { photo: realPhotos.k2Launch, label: "Enterprise gathering at a K2 Telecom event" }]} sections={[
+    image={realPhotos.heroCoffeeRoastery} imageCaption="A worker operating a coffee roasting machine in Uganda." gallery={[{ photo: realPhotos.k2Launch, label: "Group at a K2 Telecom launch" }]} sections={[
   {
     "eyebrow": "Economic activity",
     "title": "Key economic sectors",

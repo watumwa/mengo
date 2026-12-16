@@ -2,7 +2,7 @@ import Link from "next/link";
 import { notFound, redirect } from "next/navigation";
 import { ArrowRight, ArrowUpRight } from "lucide-react";
 import { PageHero, Shell } from "../components";
-import { realPhotos } from "../realPhotos";
+import { realPhotos, type ChamberPhoto } from "../realPhotos";
 import { ResponsivePhoto } from "../ResponsivePhoto";
 
 type Detail = { title: string; description: string; intro: string; items: { title: string; text: string }[]; cta: string };
@@ -308,7 +308,6 @@ const legacyRoutes: Record<string,string> = {
  "policy-briefs":"/policy-advocacy",
  "resources":"/publications",
  "news-announcements":"/insights",
- "media-gallery":"/insights",
  "news":"/insights",
  "entrepreneurship":"/services",
  "agriculture":"/economy/sectors#agriculture",
@@ -331,21 +330,12 @@ const legacyRoutes: Record<string,string> = {
  "training":"/services"
 };
 
-const visualBySlug: Record<string, { src: string; alt: string; position?: string }> = {
-  "policy-advocacy": realPhotos.businessForum,
-  "regional-networks": realPhotos.k2Launch,
-  "trade-missions": realPhotos.coffeeContainer,
-  "leadership": realPhotos.chamberInauguration,
-  "secretariat": realPhotos.institutionVisit,
-  "strategic-goals": realPhotos.pewosaAgriculture,
-  "strategic-propositions": realPhotos.pewosaEnterprise,
-  "investment": realPhotos.coffeeProducts,
-  "events": realPhotos.educationCelebration,
-  "impact": realPhotos.essuubiCommunity,
+const visualBySlug: Record<string, ChamberPhoto> = {
+  "impact": realPhotos.womenCelebration,
 };
 
 export function generateStaticParams() {
-  return Object.keys(pages).map((slug) => ({ slug }));
+  return Object.keys(pages).filter(slug => slug !== "media-gallery").map((slug) => ({ slug }));
 }
 
 export default async function DetailPage({ params }: { params: Promise<{ slug: string }> }) {

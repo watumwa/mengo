@@ -8,8 +8,8 @@ export type ChamberPhoto = {
 };
 
 /*
- * These are local project assets. They are used as contextual Buganda imagery,
- * rather than presented as photographs of Chamber programmes or members.
+ * Original client-supplied and credited public photographs. Contextual Buganda
+ * images must not be represented as photographs of Chamber programmes or members.
  */
 export const realPhotos = {
   bulange: {
@@ -142,13 +142,14 @@ export const realPhotos = {
   },
   coffeeProducts: {
     src: "/images/client/mwanyi-coffee-products.jpg",
-    alt: "Mwanyi Terimba coffee products displayed at the business premises",
-    position: "center 45%",
+    alt: "A woman beside packaged Mwanyi Terimba coffee products at the business premises",
+    position: "center 44%",
   },
   coffeeContainer: {
     src: "/images/client/mwanyi-export-container.jpg",
-    alt: "Bags of coffee stacked in a shipping container",
+    alt: "Coffee sacks and a worker at an export container",
     position: "center",
+    fit: "contain",
   },
   businessForum: {
     src: "/images/client/bbs-business-forum.jpg",
@@ -229,6 +230,7 @@ export const realPhotos = {
     src: "/images/buganda-amasaza-map.jpg",
     alt: "Map illustrating Buganda traditional counties",
     position: "center",
+    fit: "contain",
   },
   palaceLocal: {
     src: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Twekobe.jpg/1280px-Twekobe.jpg",

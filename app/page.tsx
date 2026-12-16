@@ -63,8 +63,8 @@ export default function HomePage() {
             <div className={styles.links}><Link href="/about" className={styles.solidLink}>Discover the Chamber <ArrowRight size={17} aria-hidden="true" /></Link><Link href="/about/leadership" className={styles.textLink}>Meet our leadership <ArrowUpRight size={16} aria-hidden="true" /></Link></div>
           </div>
           <figure className={styles.aboutPhoto}>
-            <ResponsivePhoto photo={realPhotos.chamberInauguration} width={1200} height={800} sizes="(max-width: 850px) 100vw, 55vw" />
-            <figcaption>Inauguration of Mengo Chamber of Commerce Limited</figcaption>
+            <ResponsivePhoto photo={realPhotos.chamberInauguration} width={1024} height={683} sizes="(max-width: 850px) 100vw, 55vw" />
+            <figcaption>Inauguration of Mengo Chamber of Commerce Limited.</figcaption>
           </figure>
         </div>
       </section>
@@ -98,10 +98,10 @@ export default function HomePage() {
           <div className={styles.commerceGrid}>
             <article className={styles.commerceFeature}>
               <Link href="/invest" className={styles.commerceMain}>
-                <ResponsivePhoto photo={realPhotos.ceoRetreatSession} width={1800} height={1200} sizes="(max-width:850px) 100vw, 55vw" />
+                <ResponsivePhoto photo={realPhotos.coffeeProducts} width={1080} height={810} sizes="(max-width:850px) 100vw, 55vw" />
                 <div className={styles.commerceCaption}><div><span>Trade &amp; investment</span><h3>Connecting enterprise to markets</h3><p>Discover investment and market linkages.</p></div><ArrowUpRight size={25} aria-hidden="true" /></div>
               </Link>
-              <p className={styles.imageNote}>Business and institutional dialogue at the Buganda CEOs Retreat.</p>
+              <p className={styles.imageNote}>Mwanyi Terimba coffee products on display at the business premises.</p>
             </article>
             <Link href="/centres" className={styles.regionalFeature}><MapPinned size={32} strokeWidth={1.5} aria-hidden="true" /><span>Regional network</span><strong>18</strong><h3>Masaza. Shared opportunity.</h3><p>Explore the Chamber’s regional business network and economic clusters.</p><div className={styles.regionalLink}>Explore regional centres <ArrowRight size={17} aria-hidden="true" /></div></Link>
           </div>
@@ -110,7 +110,7 @@ export default function HomePage() {
 
       <section className={`mc-home-featured ${styles.news}`} aria-labelledby="mc-home-featured-title">
         <div className="bp-shell">
-          <div className={styles.sectionHeader}><div><p className={styles.kicker}>From the business community</p><h2 id="mc-home-featured-title">News, events &amp; trade</h2></div><div className={styles.newsLinks}><Link href="/insights" className={styles.textLink}>All updates <ArrowUpRight size={15} aria-hidden="true" /></Link><Link href="/events-calendar" className={styles.textLink}>Events <ArrowUpRight size={15} aria-hidden="true" /></Link></div></div>
+          <div className={styles.sectionHeader}><div><p className={styles.kicker}>From the business community</p><h2 id="mc-home-featured-title">News, events &amp; trade</h2></div><div className={styles.newsLinks}><Link href="/insights" className={styles.textLink}>All updates <ArrowUpRight size={15} aria-hidden="true" /></Link><Link href="/events-calendar" className={styles.textLink}>Events <ArrowUpRight size={15} aria-hidden="true" /></Link><Link href="/media-gallery" className={styles.textLink}>Photo gallery <ArrowUpRight size={15} aria-hidden="true" /></Link></div></div>
           <div className="mc-home-featured-carousel"><HeroStoryCarousel /></div>
         </div>
       </section>

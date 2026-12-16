@@ -47,7 +47,7 @@ export default function KingdomLeadership() {
               <div className={styles.profileCopy}><p className={styles.kicker}>Kamalabyonna · Prime Minister</p><h3>Owek. Charles Peter Mayiga</h3><p>The Katikkiro, in office since 2013, heads the Cabinet and coordinates the Kingdom’s administration on behalf of the Kabaka.</p><a className={styles.textLink} href="https://buganda.or.ug/minister/owek-charles-peter-mayiga/" target="_blank" rel="noopener noreferrer">Official profile <ArrowUpRight size={16} aria-hidden="true"/></a></div>
             </article>
             <article className={styles.profile}>
-              <figure className={styles.eventPhoto}><ResponsivePhoto photo={realPhotos.ekisaakaatePanel} width={650} height={720} sizes="(max-width:760px) 100vw, 40vw"/><figcaption>A panel at the Nnaabagereka Ekisaakaate programme</figcaption></figure>
+              <figure className={styles.eventPhoto}><ResponsivePhoto photo={realPhotos.ekisaakaate} width={1130} height={788} sizes="(max-width:760px) 100vw, 40vw"/><figcaption>The Nnaabagereka beside the Ekisaakaate programme display.</figcaption></figure>
               <div className={styles.profileCopy}><p className={styles.kicker}>Her Royal Highness · Queen consort</p><h3>Nnaabagereka Sylvia Nagginda</h3><p>The Nnaabagereka supports cultural education and community development, including initiatives that promote Kiganda values and opportunities for children and families.</p><a className={styles.textLink} href="https://buganda.or.ug/nnaabagereka/" target="_blank" rel="noopener noreferrer">Official profile &amp; portrait <ArrowUpRight size={16} aria-hidden="true"/></a></div>
             </article>
           </div>
@@ -66,8 +66,7 @@ export default function KingdomLeadership() {
         <div className={styles.heading}><div><p className={styles.kicker}>Royal and institutional life</p><h2 id="context-heading">The Kingdom in pictures</h2></div><p>Royal landmarks and gatherings of Kingdom institutions.</p></div>
         <div className={styles.gallery}>
           <figure><ResponsivePhoto photo={realPhotos.kabakaPalaceHero} width={700} height={450} sizes="(max-width:760px) 100vw, 33vw"/><figcaption>The Kabaka’s Palace, Mengo.</figcaption></figure>
-          <figure><ResponsivePhoto photo={realPhotos.ceoRetreatGroup} width={700} height={450} sizes="(max-width:760px) 100vw, 33vw"/><figcaption>Participants at the Buganda CEOs Retreat.</figcaption></figure>
-          <figure><ResponsivePhoto photo={realPhotos.ceoRetreatSession} width={700} height={450} sizes="(max-width:760px) 100vw, 33vw"/><figcaption>Strategic dialogue at the Buganda CEOs Retreat.</figcaption></figure>
+          <figure><ResponsivePhoto photo={realPhotos.royalCeremony} width={1800} height={1200} sizes="(max-width:760px) 100vw, 33vw"/><figcaption>A ceremonial procession at a Buganda Royal event.</figcaption></figure>
           <figure><ResponsivePhoto photo={realPhotos.budgetAssembly} width={700} height={450} sizes="(max-width:760px) 100vw, (max-width:1050px) 50vw, 25vw"/><figcaption>Members assembled in the Buganda Lukiiko during a budget reading.</figcaption></figure>
         </div>
       </div></section>

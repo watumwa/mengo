@@ -47,8 +47,8 @@ export default function StrategicFramework() {
               <a className={styles.primaryLink} href="#strategic-goals">Explore the strategic goals <ArrowRight size={17} aria-hidden="true" /></a>
             </div>
             <figure className={styles.heroPhoto}>
-              <ResponsivePhoto photo={realPhotos.ceoRetreatSession} width={1200} height={800} loading="eager" fetchPriority="high" sizes="(max-width:760px) 100vw, 50vw" />
-              <figcaption>A speaker addressing participants at the Buganda CEOs Retreat.</figcaption>
+              <ResponsivePhoto photo={realPhotos.ceoRetreatGroup} width={1200} height={800} loading="eager" fetchPriority="high" sizes="(max-width:760px) 100vw, 50vw" />
+              <figcaption>Participants at the Buganda CEOs Retreat.</figcaption>
             </figure>
           </div>
         </div>

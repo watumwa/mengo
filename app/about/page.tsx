@@ -277,12 +277,12 @@ export default function About() {
             </div>
             <div className="mc-about-v2-photo-stories-grid">
               <figure>
-                <Image src={realPhotos.ceoRetreatSession.src} alt={realPhotos.ceoRetreatSession.alt} width={960} height={640} sizes="(max-width: 680px) 100vw, 46vw" quality={82} />
-                <figcaption><strong>Business dialogue</strong><span>Speaker addressing participants at the Buganda CEOs Retreat.</span></figcaption>
+                <Image src={realPhotos.businessForum.src} alt={realPhotos.businessForum.alt} width={960} height={640} sizes="(max-width: 680px) 100vw, 46vw" quality={82} />
+                <figcaption><strong>Business dialogue</strong><span>Panel discussion at the BBS Business Forum.</span></figcaption>
               </figure>
               <figure>
-                <Image src={realPhotos.enterpriseGroup.src} alt={realPhotos.enterpriseGroup.alt} width={960} height={640} sizes="(max-width: 680px) 100vw, 46vw" quality={82} />
-                <figcaption><strong>Enterprise community</strong><span>Business team outside Rexba Ltd.</span></figcaption>
+                <Image src={realPhotos.institutionVisit.src} alt={realPhotos.institutionVisit.alt} width={960} height={640} sizes="(max-width: 680px) 100vw, 46vw" quality={82} />
+                <figcaption><strong>Institutional connections</strong><span>A group during a visit to an institutional office.</span></figcaption>
               </figure>
             </div>
           </div>

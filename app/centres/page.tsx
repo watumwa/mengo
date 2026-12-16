@@ -3,7 +3,6 @@ import { ArrowRight } from "lucide-react";
 import { Shell } from "../components";
 import { PhotoPageHero } from "../PhotoPageHero";
 import { RegionalClusterExplorer } from "../RegionalClusterExplorer";
-import { PhotoMoments } from "../PhotoMoments";
 import { realPhotos } from "../realPhotos";
 
 export default function RegionalCentres() {
@@ -17,14 +16,6 @@ export default function RegionalCentres() {
           description="Interact with the six Regional Chamber Clusters and the Ssaza that make up the Chamber's regional representation framework."
         />
         <RegionalClusterExplorer/>
-        <PhotoMoments
-          label="Community and commercial activity in Buganda"
-          items={[
-            { photo: realPhotos.pewosaEnterprise, caption: "Enterprise and community activity at a CBS PEWOSA event" },
-            { photo: realPhotos.pewosaAgriculture, caption: "Agricultural enterprise activity at a CBS PEWOSA event" },
-            { photo: realPhotos.k2Launch, caption: "Enterprise gathering at a K2 Telecom event" },
-          ]}
-        />
         <section className="bp-editorial-cta"><div className="bp-shell"><div>
           <p className="bp-eyebrow">CHAMBER MEMBERSHIP</p>
           <h2>Connect with your regional business community.</h2>

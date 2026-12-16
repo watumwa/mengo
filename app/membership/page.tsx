@@ -3,9 +3,9 @@ import { realPhotos } from "../realPhotos";
 import Link from "next/link";
 
 export default function Membership() {
-  return <BlueprintPage presentation="feature" eyebrow="Membership" title="Connect with the Business Community" description="Discover how participation in a Chamber of Commerce can create connections, shared knowledge and a stronger business voice."
+  return <BlueprintPage presentation="split" eyebrow="Membership" title="Connect with the Business Community" description="Discover how participation in a Chamber of Commerce can create connections, shared knowledge and a stronger business voice."
      feature={<section className="bp-membership-invitation" aria-labelledby="membership-invitation-title"><div className="bp-shell"><div><h2 id="membership-invitation-title">Interested in Chamber membership?</h2><p>Submit your business details for review. No payment is required.</p></div><Link href="/membership/apply">Apply for membership <span aria-hidden="true">→</span></Link></div></section>}
-     image={realPhotos.enterpriseGroup} imageCaption="Enterprise team photographed outside Rexba Ltd." gallery={[{ photo: realPhotos.chamberInauguration, label: "Group photograph from the Chamber inauguration" }, { photo: realPhotos.institutionVisit, label: "Participants attending an institutional visit" }]} sections={[
+     image={realPhotos.enterpriseGroup} imageCaption="Enterprise team photographed outside Rexba Ltd." gallery={[{ photo: realPhotos.pewosaEnterprise, label: "Community enterprise activity at a CBS PEWOSA programme" }]} sections={[
   {
     "eyebrow": "Why membership matters",
     "title": "Be part of a wider network",
