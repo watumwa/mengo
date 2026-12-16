@@ -1,0 +1,55 @@
+/* Contact-page-only WhatsApp brand mark. A real link is rendered once
+   the official WhatsApp contact URL is supplied in social-links.ts. */
+.whatsapp {
+  position: fixed;
+  z-index: 40;
+  inset-inline-end: max(22px, env(safe-area-inset-right));
+  bottom: max(22px, env(safe-area-inset-bottom));
+  width: 60px;
+  height: 60px;
+  display: inline-flex;
+  box-sizing: border-box;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  border: 2px solid #ffffff;
+  background: #25d366;
+  color: #ffffff;
+  box-shadow: 0 5px 19px rgb(12 70 39 / .22);
+  text-decoration: none;
+}
+.whatsapp img {
+  display: block;
+  width: 32px;
+  height: 32px;
+  object-fit: contain;
+}
+a.whatsapp {
+  cursor: pointer;
+  transition: background-color 180ms ease, box-shadow 180ms ease, transform 180ms ease;
+}
+a.whatsapp:hover {
+  background: #1caf53;
+  box-shadow: 0 7px 24px rgb(12 70 39 / .28);
+  transform: translateY(-2px);
+}
+a.whatsapp:focus-visible {
+  outline: 3px solid #0b2042;
+  outline-offset: 3px;
+}
+@media (max-width: 700px) {
+  .whatsapp {
+    width: 54px;
+    height: 54px;
+    inset-inline-end: max(16px, env(safe-area-inset-right));
+    bottom: max(16px, env(safe-area-inset-bottom));
+  }
+  .whatsapp img { width: 29px; height: 29px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  a.whatsapp { transition: none; }
+  a.whatsapp:hover { transform: none; }
+}
+@media print {
+  .whatsapp { display: none; }
+}

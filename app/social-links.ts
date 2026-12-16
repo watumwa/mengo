@@ -14,3 +14,11 @@ export const socialProfiles: readonly SocialProfile[] = [
   { label: "LinkedIn", icon: "/images/social/linkedin.svg", href: null },
   { label: "YouTube", icon: "/images/social/youtube.svg", href: null },
 ];
+
+/** Contact-page-only WhatsApp profile. Add an official contact URL only
+ * after the Chamber supplies one; no telephone number is configured. */
+export const whatsappContact: SocialProfile = {
+  label: "WhatsApp",
+  icon: "/images/social/whatsapp.svg",
+  href: null,
+};

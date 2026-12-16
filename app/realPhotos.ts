@@ -12,6 +12,14 @@ export type ChamberPhoto = {
  * images must not be represented as photographs of Chamber programmes or members.
  */
 export const realPhotos = {
+  // Dedicated Contact-page photo; original by Jim Joel, resized and encoded
+  // for web delivery under the original CC BY-SA 4.0 license.
+  bulangeContact: {
+    src: "/images/heritage/bulange-contact.webp",
+    alt: "Bulange, the administrative headquarters of the Buganda Kingdom, Mengo",
+    position: "center 52%",
+    credit: { author: "Jim Joel", source: "https://commons.wikimedia.org/wiki/File:Bulange,_royal_seat_of_the_Buganda_Kingdom_photo_by_Jim_Joel.jpg", license: "CC BY-SA 4.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/" },
+  },
   bulange: {
     src: "https://commons.wikimedia.org/wiki/Special:Redirect/file/Bulange_Mengo.jpg?width=1600",
     alt: "Bulange, the administrative headquarters of Buganda Kingdom, by Alvinategyeka (2020), CC BY-SA 4.0",
