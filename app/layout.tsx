@@ -42,6 +42,7 @@ import "./art-direction.css";
 import "./official-brand.css";
 import "./commerce-discovery.css";
 import { ChamberScrollMotion } from "./ChamberScrollMotion";
+import { BrandColorFilter } from "./BrandColorFilter";
 export const metadata: Metadata = {
   title: "Mengo Chamber of Commerce | Connecting Commerce. Building Prosperity.",
   description: "Connecting commercial centres, traders, enterprises and market opportunities in Buganda and beyond.",
@@ -51,4 +52,4 @@ export const metadata: Metadata = {
     apple: [{ url: "/images/mengo-chamber-icon.png", type: "image/png", sizes: "192x192" }],
   },
 };
-export default function RootLayout({ children }: Readonly<{children: React.ReactNode}>) { return <html lang="en"><body>{children}<ChamberScrollMotion /></body></html>; }
+export default function RootLayout({ children }: Readonly<{children: React.ReactNode}>) { return <html lang="en"><body><BrandColorFilter />{children}<ChamberScrollMotion /></body></html>; }

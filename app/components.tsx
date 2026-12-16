@@ -54,14 +54,19 @@ const navigation: NavigationItem[] = [
 function Brand({ onClick, compact = false }: { onClick?: () => void; compact?: boolean }) {
   return (
     <Link href="/" className={`bp-brand bp-brand--official${compact ? " bp-brand-compact" : ""}`} onClick={onClick} aria-label="Mengo Chamber of Commerce Limited home">
-      <Image
-        src="/images/mengo-chamber-logo.webp"
-        alt="Mengo Chamber of Commerce — Twezimbe | Uplifting Livelihoods"
-        width={635}
-        height={211}
-        sizes={compact ? "(max-width: 700px) 204px, (max-width: 1320px) 214px, 240px" : "260px"}
-        priority={compact}
-      />
+      <span className="bp-brand-lockup">
+        <Image
+          src="/images/mengo-chamber-logo.webp"
+          alt="Mengo Chamber of Commerce — Twezimbe | Uplifting Livelihoods"
+          width={635}
+          height={211}
+          unoptimized
+          priority={compact}
+        />
+        <span className="bp-brand-tagline" aria-hidden="true">
+          <span>Twezimbe</span><span className="bp-brand-tagline-divider">|</span><span>Uplifting Livelihoods</span>
+        </span>
+      </span>
     </Link>
   );
 }

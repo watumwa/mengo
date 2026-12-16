@@ -1,24 +1,26 @@
-/* The client-approved Mengo Chamber logo is a single lockup. Keep the
-   original colours and aspect ratio on its own light canvas, not an inverted
-   approximation of the mark on the dark-blue navigation. */
+/*
+ * Navy-background treatment of the exact official client-supplied lockup.
+ * The unmodified original stays in /images/mengo-chamber-logo.webp. The
+ * presentation filter removes its pale canvas and maps navy ink to ivory
+ * while retaining the gold details. No artwork is generated or substituted.
+ */
+.bp-brand-filter-defs {
+  position: absolute;
+  width: 0;
+  height: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
 .bp-header .bp-nav > .bp-brand--official {
   display: block;
   flex: 0 0 auto;
-  width: 226px;
-  margin-block: 5px;
+  width: 234px;
+  margin-block: 8px;
   max-width: 100%;
   line-height: 0;
   border-radius: 3px;
   background: #f1f1f1;
   overflow: hidden;
-}
-.bp-header .bp-nav > .bp-brand--official img,
-.bp-footer .bp-brand--official img {
-  display: block;
-  width: 100%;
-  height: auto;
-  object-fit: contain;
-  aspect-ratio: 635 / 211;
 }
 .bp-footer .bp-brand--official {
   display: block;
@@ -28,15 +30,66 @@
   background: #f1f1f1;
   overflow: hidden;
 }
+.bp-brand--official .bp-brand-lockup {
+  display: block;
+  position: relative;
+  width: 100%;
+  container-type: inline-size;
+}
+.bp-header .bp-nav > .bp-brand--official img,
+.bp-footer .bp-brand--official img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  aspect-ratio: 635 / 211;
+}
+.bp-brand--official .bp-brand-tagline { display: none; }
 .bp-brand--official:focus-visible {
   outline: 3px solid #e8b94b;
   outline-offset: 4px;
 }
+@supports (filter: url("#mengo-brand-on-navy")) {
+  .bp-header .bp-nav > .bp-brand--official,
+  .bp-footer .bp-brand--official {
+    background: transparent;
+    overflow: visible;
+    border-radius: 0;
+  }
+  .bp-header .bp-nav > .bp-brand--official img,
+  .bp-footer .bp-brand--official img {
+    filter: url("#mengo-brand-on-navy");
+  }
+  /* Render the supplied tagline as real text, at the original location.
+     Only the tagline area is clipped; the complete shield/emblem remains. */
+  @supports (clip-path: polygon(0 0,100% 0,100% 100%,0 100%)) and (font-size: 1cqw) {
+    .bp-header .bp-nav > .bp-brand--official img,
+    .bp-footer .bp-brand--official img {
+      clip-path: polygon(0 0,100% 0,100% 79%,21.6% 79%,21.6% 100%,0 100%);
+    }
+    .bp-brand--official .bp-brand-tagline {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: .35em;
+      position: absolute;
+      inset-inline-start: 22.5%;
+      inset-inline-end: 3.5%;
+      bottom: 7.5%;
+      color: #f1d17b;
+      font: 650 3.65cqw/1.12 Manrope, Arial, sans-serif;
+      letter-spacing: .035em;
+      white-space: nowrap;
+      pointer-events: none;
+    }
+    .bp-brand-tagline-divider { opacity: .72; }
+  }
+}
 @media (min-width: 1450px) {
-  .bp-header .bp-nav > .bp-brand--official { width: 240px; }
+  .bp-header .bp-nav > .bp-brand--official { width: 252px; }
 }
 @media (min-width: 1151px) and (max-width: 1320px) {
-  .bp-header .bp-nav > .bp-brand--official { width: 214px; }
+  .bp-header .bp-nav > .bp-brand--official { width: 218px; }
 }
 @media (max-width: 1150px) {
   .bp-header .bp-nav > .bp-brand--official { width: 204px; }
@@ -46,4 +99,13 @@
     width: clamp(170px, 57vw, 204px);
     margin-block: 4px;
   }
+}
+/* Keep the approved original light-background lockup in print and high-
+   contrast modes, including its original embedded tagline. */
+@media print, (forced-colors: active) {
+  .bp-header .bp-nav > .bp-brand--official,
+  .bp-footer .bp-brand--official { background: #f1f1f1; forced-color-adjust: none; }
+  .bp-header .bp-nav > .bp-brand--official img,
+  .bp-footer .bp-brand--official img { filter: none; clip-path: none; }
+  .bp-brand--official .bp-brand-tagline { display: none; }
 }
