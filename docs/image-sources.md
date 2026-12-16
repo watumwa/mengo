@@ -39,7 +39,6 @@ Images now appear within existing directory cards. The MRU Kirumba photograph ha
 - Lubiri High School — Mengo Campus: Signposted entrance to Lubiri High School, Mengo. [Source](https://lubirihighschoolmengo.ac.ug/about-us/).
 - Lubiri High School — Buloba Campus: Nnamasole Sarah building at Lubiri High School Buloba during school assembly. [Source](https://x.com/LubiriHighSch/status/1619873498318647298).
 - Metropolitan International University: Entrance to Metropolitan International University. [Source](https://miu.ac.ug/).
-- Mwanyi Terimba: Mwanyi Terimba coffee products displayed at the business premises. Chamber-supplied photograph.
 - Buganda Broadcasting Service (BBS Terefayina): Panel at the BBS Business Forum. Chamber-supplied photograph.
 - Central Broadcasting Service (CBS FM): Community gathering at CBS Enkuuka. Chamber-supplied photograph.
 - Nnabagereka Development Foundation: Panel at the Nnaabagereka Ekisaakaate programme. Chamber-supplied photograph.
@@ -66,14 +65,14 @@ Replaced the generic CBS and BBS event photos with the official CBS Lumamyo stud
 
 ## December 2026 photographic art direction
 
-The 31 client originals were individually reviewed for subject, aspect ratio and composition. The public photo gallery at `/media-gallery` contains each client image plus the Chamber inauguration photograph, grouped by trade, institutions, heritage and community. The gallery is an archive, not decorative duplication. The site's prebuild photo audit limits each catalogued photo to two distinct editorial components outside that archive and rejects uncatalogued local JPEGs.
+The 31 client originals were individually reviewed for subject, aspect ratio and composition. The public photo gallery at `/media-gallery` contains 30 retained client photographs plus the Chamber inauguration photograph, grouped by trade, institutions, heritage and community. The gallery is an archive, not decorative duplication. The site's prebuild photo audit limits each catalogued photo to two distinct editorial components outside that archive and rejects uncatalogued local JPEGs.
 
 | Section | Lead image and editorial purpose |
 | --- | --- |
-| Home | Static Bulange landmark; authentic Chamber inauguration; Mwanyi Terimba products (real commerce); BBS forum and PEWOSA nursery (story previews) |
+| Home | Static Bulange landmark; authentic Chamber inauguration; Buganda CEOs Retreat session (business engagement); BBS forum and PEWOSA nursery (story previews) |
 | About / Leadership | Chamber inauguration is featured on Home and About; leadership features authentic portraits only, with missing portraits displayed as name and role and a link to the gallery |
 | Strategy | CEO retreat group; the speech remains available in the gallery |
-| Economy / Sectors | Authentic Kasubi market and coffee roastery imagery, PEWOSA seedlings and Mwanyi Terimba products; export container shown in its original portrait orientation |
+| Economy / Sectors | Authentic Kasubi market and coffee roastery imagery, PEWOSA seedlings; export container shown in its original portrait orientation |
 | Membership / Services | Rexba enterprise team and institutional visit; contextual images not claims of membership |
 | Centres / Commercial centres | Masaka commercial street and Owino Market, with original market-stall photo for local trading context |
 | Investment / Opportunities | Kampala skyline, portrait-oriented coffee export evidence, and market stalls |
@@ -84,3 +83,5 @@ The 31 client originals were individually reviewed for subject, aspect ratio and
 | Community achievements | Kabaka Birthday Run, youth and Oluwalo community photographs |
 
 Keep the exact wording of documentary captions factual. Use a text-only treatment where no meaningful approved photograph exists, especially publications, forms and utilities. Prefer the original client-provided picture to stock imagery; obtain high-resolution original portraits for the two missing board members and the original China Henan Chamber event photographs before adding that event. Never publish a screenshot from social media as an original photograph. Preserve author and licence links for public-source images, and confirm client-supplied publication rights before launch.
+
+The previously used Mwanyi Terimba product portrait has been retired from the public website at the client's request. The homepage trade feature uses the client-supplied Buganda CEOs Retreat session instead. No substitute street-market image was added. The Mwanyi Terimba institution entry remains available without its own photo pending an appropriate approved replacement.

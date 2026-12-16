@@ -70,5 +70,5 @@
 .commerceFeature .imageNote a{color:inherit;text-decoration:underline;text-underline-offset:2px}
 .commerceFeature .imageNote a:hover{color:var(--gold-dark)}
 
-/* Portrait-sensitive commerce photograph: retain the person and product display. */
-.commerceFeature .commerceMain img{aspect-ratio:4/3;object-position:center 43%;}
+/* Preserve the conference photograph’s natural landscape composition. */
+.commerceFeature .commerceMain img{aspect-ratio:3/2;object-position:center 40%;}

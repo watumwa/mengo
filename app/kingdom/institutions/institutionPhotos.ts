@@ -39,11 +39,6 @@ export const institutionPhotos: Record<string, InstitutionPhoto> = {
     "credit": "Metropolitan International University · official website",
     "source": "https://miu.ac.ug/"
   },
-  "Mwanyi Terimba": {
-    "src": "/images/client/mwanyi-coffee-products.jpg",
-    "alt": "Mwanyi Terimba coffee products displayed at the business premises",
-    "credit": "Chamber-supplied photograph"
-  },
   "Buganda Broadcasting Service (BBS Terefayina)": {
     "src": "https://pbs.twimg.com/amplify_video_thumb/2026618898922033152/img/lIlpHuit5BlKGJPW.jpg",
     "alt": "BBS Terefayina presenter and guest on a branded television studio set",

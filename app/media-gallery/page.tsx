@@ -14,7 +14,7 @@ export const metadata: Metadata = {
 
 const collections: { id: string; title: string; href: string; photos: ChamberPhoto[] }[] = [
   { id: "enterprise", title: "Trade & enterprise", href: "/economy", photos: [
-    realPhotos.coffeeProducts, realPhotos.enterpriseGroup, realPhotos.marketStalls,
+    realPhotos.enterpriseGroup, realPhotos.marketStalls,
     realPhotos.coffeeContainer, realPhotos.pewosaAgriculture, realPhotos.pewosaEnterprise,
     realPhotos.businessForum, realPhotos.institutionVisit, realPhotos.k2Launch,
   ] },

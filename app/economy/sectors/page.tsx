@@ -4,7 +4,7 @@ import { AgricultureSection } from "./AgricultureSection";
 
 export default function EconomySectors() {
   return <BlueprintPage leadPhoto={realPhotos.homeCoffeeProcessing} presentation="feature" feature={<AgricultureSection />} featurePlacement="after-intro" eyebrow="Economic Sectors" title="Industries & Enterprise" description="An introduction to the sectors that support trade, jobs, community life and investment across Buganda."
-     image={realPhotos.pewosaAgriculture} imageCaption="Agricultural demonstration at a CBS PEWOSA programme." gallery={[{ photo: realPhotos.coffeeProducts, label: "Packaged Mwanyi Terimba coffee products" }]} sections={[
+     image={realPhotos.pewosaAgriculture} imageCaption="Agricultural demonstration at a CBS PEWOSA programme." sections={[
   {
     "eyebrow": "Core sectors",
     "title": "A diverse commercial landscape",

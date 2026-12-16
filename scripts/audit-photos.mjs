@@ -19,6 +19,11 @@ const assert = (condition, message) => {
   if (!condition) throw new Error("Photo audit: " + message);
 };
 
+// Client-rejected photo: keep it out of both the website's public assets and catalogue.
+const retiredPhoto = "/images/client/mwanyi-coffee-products.jpg";
+assert(!existsSync(join(process.cwd(), "public", retiredPhoto)), "Client-rejected photograph was restored to public assets");
+assert(!catalog.includes(retiredPhoto), "Client-rejected photograph was restored to the catalogue");
+
 // Every local photograph in the central catalogue must actually exist.
 for (const match of catalog.matchAll(/\bsrc:\s*"(\/images\/[^"]+)"/g)) {
   assert(existsSync(join(process.cwd(), "public", match[1])), "Missing asset " + match[1]);
@@ -48,7 +53,7 @@ const collectTsx = (directory) => {
   for (const entry of readdirSync(directory, { withFileTypes: true })) {
     const path = join(directory, entry.name);
     if (entry.isDirectory()) collectTsx(path);
-    else if (entry.isFile() && entry.name.endsWith(".tsx")) tsxFiles.push(path);
+    else if (entry.isFile() && /\.(tsx|ts|css)$/.test(entry.name)) tsxFiles.push(path);
   }
 };
 collectTsx(join(process.cwd(), "app"));
@@ -59,7 +64,9 @@ const archivePhotos = new Set(photoRefs(read(archivePath)));
 const allUsage = new Set();
 for (const file of tsxFiles) {
   const path = relative(process.cwd(), file);
-  for (const key of new Set(photoRefs(readFileSync(file, "utf8")))) {
+  const source = readFileSync(file, "utf8");
+  assert(!source.includes(retiredPhoto), "Client-rejected photograph referenced in " + path);
+  for (const key of new Set(photoRefs(source))) {
     assert(knownPhotos.has(key), "Unknown photo " + key + " in " + path);
     // The gallery is the intentional archive; the legacy service-cards component
     // is not mounted on any public page. Count only public editorial placements.

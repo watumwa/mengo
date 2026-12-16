@@ -140,11 +140,6 @@ export const realPhotos = {
     alt: "Group on stage at the launch of the Kabaka Birthday Run",
     position: "center 43%",
   },
-  coffeeProducts: {
-    src: "/images/client/mwanyi-coffee-products.jpg",
-    alt: "A woman beside packaged Mwanyi Terimba coffee products at the business premises",
-    position: "center 44%",
-  },
   coffeeContainer: {
     src: "/images/client/mwanyi-export-container.jpg",
     alt: "Coffee sacks and a worker at an export container",
