@@ -34,7 +34,12 @@ export default function KingdomLeadership() {
               <p className={styles.lead}>His Majesty is the 36th Kabaka of Buganda, enthroned on 31 July 1993. The monarchy embodies the Kingdom’s heritage, cultural identity and unity.</p>
               <a className={styles.heroLink} href="https://buganda.or.ug/kabaka/" target="_blank" rel="noopener noreferrer">Office of the Kabaka <ArrowUpRight size={18} aria-hidden="true"/></a>
             </div>
-            <figure className={styles.royalPortrait}><ResponsivePhoto photo={realPhotos.kabakaPortrait} width={800} height={1000} sizes="(max-width:760px) 100vw, 42vw" loading="eager" fetchPriority="high"/><figcaption>His Majesty the Kabaka in ceremonial attire</figcaption></figure>
+            <figure className={styles.royalPortrait}>
+              <div className={styles.royalPortraitFrame}>
+                <ResponsivePhoto photo={realPhotos.kabakaPortrait} width={822} height={822} sizes="(max-width:480px) calc(100vw - 56px), (max-width:760px) 400px, 460px" loading="eager" fetchPriority="high"/>
+              </div>
+              <figcaption>His Majesty the Kabaka of Buganda</figcaption>
+            </figure>
           </div>
         </div>
       </header>

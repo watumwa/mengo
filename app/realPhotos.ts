@@ -38,8 +38,8 @@ export const realPhotos = {
   },
   kabakaPortrait: {
     src: "/images/leadership/kabaka.jpg",
-    alt: "Portrait of the Kabaka in ceremonial attire",
-    position: "center 24%",
+    alt: "His Majesty the Kabaka of Buganda, Ronald Muwenda Mutebi II",
+    position: "center",
     fit: "contain",
   },
   kabakaPalaceHero: {
