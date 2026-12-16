@@ -27,6 +27,11 @@ export default function CultureTourism() {
         "text": "Discover locations that reflect Buganda's historical and cultural identity."
       },
       {
+        "title": "CBS Enkuuka",
+        "text": "The annual celebration and the Kabaka’s ceremonial opening of the new year.",
+        "href": "/kingdom/culture-tourism/enkuuka"
+      },
+      {
         "title": "Language and tradition",
         "text": "Luganda, customary practices and shared heritage remain central to community life."
       },

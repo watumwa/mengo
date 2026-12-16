@@ -87,6 +87,7 @@ export function RegionalClusterExplorer() {
                 <span><UsersRound size={17} aria-hidden="true"/> SELECTED COUNTY</span>
                 <strong>Ssaza {selectedCounty}</strong>
                 <p>Part of the {active.name} Chamber cluster. Its detailed committee membership and active programmes require official confirmation.</p>
+                <Link href={`/centres/${selectedCounty.toLowerCase()}`}>Explore {selectedCounty} business profile <ArrowUpRight size={15} aria-hidden="true" /></Link>
                 <a href={"https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(selectedCounty+" Buganda Uganda")} target="_blank" rel="noopener noreferrer">Search approximate area on Google Maps <ArrowUpRight size={15} aria-hidden="true" /></a>
               </div>
             </div>

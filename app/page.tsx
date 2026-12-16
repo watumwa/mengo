@@ -10,8 +10,8 @@ import styles from "./home-premium.module.css";
 
 const services = [
   { title: "Membership", text: "Become part of a connected business community.", href: "/membership", icon: UsersRound },
-  { title: "Business directory", text: "Discover enterprises by sector and district.", href: "/businesses", icon: Building2 },
-  { title: "Trade & investment", text: "Explore markets, investment and commercial partnerships.", href: "/opportunities", icon: Globe2 },
+  { title: "Discover businesses", text: "Explore enterprises by traditional county and sector.", href: "/businesses/discover", icon: Building2 },
+  { title: "Trade & investment", text: "Explore Kingdom-led investment opportunities and commercial partnerships.", href: "/invest", icon: Globe2 },
   { title: "Business support", text: "Access enterprise advisory and market-readiness pathways.", href: "/services", icon: BriefcaseBusiness },
 ];
 const commitments = [
@@ -103,7 +103,7 @@ export default function HomePage() {
               </Link>
               <p className={styles.imageNote}>Business and institutional leaders during the Buganda CEOs Retreat.</p>
             </article>
-            <Link href="/centres" className={styles.regionalFeature}><MapPinned size={32} strokeWidth={1.5} aria-hidden="true" /><span>Regional network</span><strong>18</strong><h3>Masaza. Shared opportunity.</h3><p>Explore the Chamber’s regional business network and economic clusters.</p><div className={styles.regionalLink}>Explore regional centres <ArrowRight size={17} aria-hidden="true" /></div></Link>
+            <Link href="/centres" className={styles.regionalFeature}><MapPinned size={32} strokeWidth={1.5} aria-hidden="true" /><span>Regional network</span><strong>18</strong><h3>Masaza. Shared opportunity.</h3><p>Discover businesses, markets and investment opportunities county by county.</p><div className={styles.regionalLink}>Discover the 18 counties <ArrowRight size={17} aria-hidden="true" /></div></Link>
           </div>
         </div>
       </section>

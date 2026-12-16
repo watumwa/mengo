@@ -1,53 +1,30 @@
-import { BlueprintPage } from "../BlueprintPage";
+import Link from "next/link";
+import { ArrowUpRight } from "lucide-react";
+import { Shell } from "../components";
+import { PhotoPageHero } from "../PhotoPageHero";
+import { DiscoveryVisual } from "../DiscoveryVisual";
 import { realPhotos } from "../realPhotos";
+import { biculPortfolio, biculProfile, discoveryPhotos } from "../commerceDiscovery";
+import type { ChamberPhoto } from "../realPhotos";
 
+export const metadata={title:"Invest in Buganda | Mengo Chamber of Commerce",description:"Explore published opportunities from the Kingdom’s investment arm, BICUL, across agriculture, tourism, real estate, education, media, trade and healthcare."};
+const sectors:{name:string;photo:ChamberPhoto;context:string;projects:string[];description:string}[]=[
+ {name:"Agriculture",photo:realPhotos.heroLukaya,context:"Rice fields near Lukaya — regional agricultural landscape, not a proposed BICUL farm site.",description:"Consider agricultural production, farm development and value addition.",projects:["Jeza agricultural land","Ssesse Island farmland","Masaka agricultural campus","Rakai commercial farm"]},
+ {name:"Tourism & heritage",photo:discoveryPhotos.lake,context:"Actual Kabaka’s Lake, photographed before proposed redevelopment.",description:"Explore cultural heritage, visitor experiences and tourism infrastructure.",projects:["Kabaka’s Lake tourism redevelopment","Cultural village at Kabaka’s Lake"]},
+ {name:"Real estate",photo:discoveryPhotos.property,context:"An existing residential and office building in Naguru, Kampala — sector context, not a proposed BICUL site.",description:"Residential, commercial and mixed-use property opportunities.",projects:["Mutundwe Hill","Affordable housing: Masaka and Mayembe","Villas and apartments: Kigo and Sentema","Lubiri redevelopment"]},
+ {name:"Trade & commerce",photo:realPhotos.heroCoffeeRoastery,context:"Coffee roasting in Uganda — sector context, not a photograph of Mwanyi Terimba.",description:"Enterprise development, value chains and commercial infrastructure.",projects:["Mwanyi Terimba agro-commerce","Jumia-linked digital commerce","County centre redevelopment","Kyaggwe granite and mineral deposits"]},
+ {name:"Education",photo:discoveryPhotos.education,context:"Makerere University’s Main Building — education sector context, not a BICUL project.",description:"Training infrastructure and student accommodation.",projects:["Youth training centre development","Dormitories and hostels"]},
+ {name:"Media & technology",photo:discoveryPhotos.media,context:"Eddy Kenzo in Record FM's studio — sector context, not BBS or K2 premises.",description:"Media production, digital services and technology partnerships.",projects:["BBS content development","K2 fintech innovation"]},
+ {name:"Healthcare",photo:discoveryPhotos.hospital,context:"Old Mulago Hospital — health infrastructure context, not a BICUL development.",description:"Healthcare facilities and medical education infrastructure.",projects:["Proposed Wakiso women’s and children’s hospital","Proposed Lubiri teaching hospital"]},
+];
 export default function Invest(){
- return <BlueprintPage leadPhoto={realPhotos.heroKampalaSkyline} presentation="split" eyebrow="Trade & Investment" title="Explore Investment Potential in Buganda" description="Understand the sectors, partnerships and enterprise opportunities that can support long-term economic growth." image={realPhotos.coffeeContainer} imageCaption="Coffee sacks and a worker at an export container at Mwanyi Terimba." sections={[
-  {
-    "eyebrow": "Investment landscape",
-    "title": "Investment sectors",
-    "text": "The region's economic activity spans agriculture, processing, trade, logistics, tourism, industry, services and technology.",
-    "cards": [
-      {
-        "title": "Agriculture & value addition",
-        "text": "Opportunities in crop production, storage, agricultural processing, livestock and fisheries value chains.",
-        "href": "/economy/sectors#agriculture"
-      },
-      {
-        "title": "Manufacturing & industry",
-        "text": "Enterprise expansion, industrial services and productive capacity."
-      },
-      {
-        "title": "Tourism & hospitality",
-        "text": "Heritage, destinations, accommodation and visitor services."
-      },
-      {
-        "title": "Trade & distribution",
-        "text": "Market links, logistics, supply networks and commercial infrastructure."
-      }
-    ]
-  },
-  {
-    "eyebrow": "Responsible engagement",
-    "title": "Investment due diligence",
-    "text": "The Chamber seeks to support business linkages and informed investment conversations. Named projects, financial returns and offers must be confirmed with their promoters and the appropriate authorities.",
-    "cards": [
-      {
-        "title": "Sector overview",
-        "text": "Explore the wider business landscape.",
-        "href": "/economy/sectors"
-      },
-      {
-        "title": "Our strategy",
-        "text": "Read about the Chamber's trade and investment priorities.",
-        "href": "/strategy"
-      },
-      {
-        "title": "Contact information",
-        "text": "Find guidance about reaching the Chamber through official channels.",
-        "href": "/contact"
-      }
-    ]
-  }
-]} action={{"label":"Explore economic sectors","href":"/economy/sectors"}} />;
+ return <Shell><main className="mcd">
+   <PhotoPageHero photo={realPhotos.heroKampalaSkyline} eyebrow="Trade &amp; investment" title="Invest in Buganda’s future" description="Explore published investment opportunities from the Kingdom’s investment arm and discover productive sectors across the 18 counties."/>
+   <section className="mcd-section mcd-tint"><div className="bp-shell"><div className="mcd-heading"><div><p className="mcd-kicker">Kingdom-led opportunities</p><h2>Explore the BICUL investment portfolio</h2><p>BICUL (Buganda Investment and Commercial Undertaking) publishes opportunities across agriculture, property, education, tourism, trade, media and health. Explore the individual initiatives and confirm their status with the promoter.</p></div><a className="mcd-link" href={biculPortfolio} target="_blank" rel="noopener noreferrer">Official investment portfolio <ArrowUpRight size={16} style={{display:"inline"}}/></a></div>
+   <div className="mcd-grid">{sectors.map(sector=><article key={sector.name} className="mcd-card"><DiscoveryVisual photo={sector.photo} caption={sector.context}/><div className="mcd-card-copy"><h3>{sector.name}</h3><p>{sector.description}</p><ul className="mcd-list">{sector.projects.map(project=><li key={project}>{project}</li>)}</ul><a href={biculPortfolio} target="_blank" rel="noopener noreferrer">View promoter’s listing <ArrowUpRight size={15} style={{display:"inline"}}/></a></div></article>)}</div>
+   <p className="mcd-note">Photographs show actual Buganda or Ugandan places and activities. Contextual photographs are identified as such; they do not depict a finished or approved BICUL project. Published opportunities do not guarantee current availability, completion or returns.</p></div></section>
+   <section className="mcd-section"><div className="bp-shell"><div className="mcd-heading"><div><p className="mcd-kicker">Kingdom agricultural estates</p><h2>Explore working estates and proposed farm development</h2><p>The Nkuluze Royal Treasury describes two farms under its agriculture department. BICUL’s third investment profile also identifies them for development.</p></div></div><div className="mcd-grid two"><article className="mcd-card mcd-card-copy"><h3>Kagongo Farm</h3><p><strong>Kyaggwe County · Buikwe District</strong></p><p>Animal husbandry is the farm’s reported focus. Explore the agricultural estate and proposed investment described in the Kingdom investment profile.</p><Link href="/centres/kyaggwe">Explore Kyaggwe</Link></article><article className="mcd-card mcd-card-copy"><h3>Kyabbugga Farm</h3><p><strong>Bulemeezi County · Luweero District</strong></p><p>A crop-production estate for which BICUL describes opportunities in mixed farming, including dairy and poultry development.</p><Link href="/centres/bulemeezi">Explore Bulemeezi</Link></article></div><p className="mcd-note"><a href="https://nkuluzetrust.or.ug/agriculture-department/" target="_blank" rel="noopener noreferrer">Official Nkuluze agriculture information and photographs</a> · <a href={biculProfile} target="_blank" rel="noopener noreferrer">BICUL investment profile</a></p></div></section>
+   <section className="mcd-section"><div className="bp-shell"><div className="mcd-heading"><div><p className="mcd-kicker">Investment by location</p><h2>Go deeper into the counties</h2><p>BICUL's investment profile describes proposed development locations across the Masaza, including sports infrastructure in each of the 18 counties and several commercial developments.</p></div></div><div className="mcd-grid two"><article className="mcd-card mcd-card-copy"><h3>County-level opportunities</h3><p>Explore county profiles and find local enterprise leads and named locations identified in the Kingdom’s investment profile.</p><Link href="/centres#counties">Explore all 18 county profiles</Link></article><article className="mcd-card mcd-card-copy"><h3>Official investment profile</h3><p>Read the third edition of the Kingdom investment profile for promoter information and project descriptions.</p><a href={biculProfile} target="_blank" rel="noopener noreferrer">Read BICUL investment profile (PDF) <ArrowUpRight size={16} style={{display:"inline"}}/></a></article></div></div></section>
+   <section className="mcd-section mcd-tint"><div className="bp-shell"><div className="mcd-heading"><div><p className="mcd-kicker">Beyond named projects</p><h2>Discover Buganda’s productive economy</h2><p>Explore livestock, dairy, poultry, coffee, fisheries and other sectors for general business context.</p></div></div><div className="mcd-actions"><Link className="mcd-action" href="/economy/sectors#agriculture">Agriculture &amp; agribusiness</Link><Link className="mcd-action secondary" href="/commercial-centres">Markets &amp; trading centres</Link><Link className="mcd-action secondary" href="/contact">Discuss an opportunity</Link></div></div></section>
+ </main></Shell>;
 }

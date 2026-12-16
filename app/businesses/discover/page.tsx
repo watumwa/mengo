@@ -1,0 +1,23 @@
+import Link from "next/link";
+import { ArrowUpRight } from "lucide-react";
+import { Shell } from "../../components";
+import { countyNames, publicBusinesses, kingdomEnterprises, countySlug } from "../../commerceDiscovery";
+export const metadata={title:"Discover Enterprises across Buganda | Mengo Chamber of Commerce",description:"Browse publicly documented enterprises by traditional county and sector."};
+type Query={q?:string|string[];county?:string|string[];sector?:string|string[]};
+const clean=(value:Query[keyof Query])=>(typeof value==="string"?value:"").slice(0,100).trim();
+export default async function Discover({searchParams}:{searchParams:Promise<Query>}){
+ const query=await searchParams;
+ const q=clean(query.q),county=clean(query.county),sector=clean(query.sector);
+ const sectors=[...new Set(publicBusinesses.map(b=>b.sector))].sort();
+ const results=publicBusinesses.filter(b=>(!county||b.county===county)&&(!sector||b.sector===sector)&&(!q||[b.name,b.location,b.sector,b.description].join(" ").toLowerCase().includes(q.toLowerCase())));
+ return <Shell><main className="mcd"><header className="mcd-hero-simple"><div className="bp-shell"><p className="mcd-kicker">Enterprise discovery</p><h1>Find businesses across Buganda</h1><p>Explore public business information by county, sector and name. These are independently documented enterprises, not a claim of Chamber membership or endorsement.</p><div className="mcd-actions"><Link className="mcd-action secondary" href="/centres#counties">Browse all 18 counties</Link><Link className="mcd-action secondary" href="/businesses">Chamber-approved directory</Link></div></div></header>
+ <section className="mcd-section mcd-tint"><div className="bp-shell">
+ <div className="mcd-heading"><div><h2>County-based enterprise discovery</h2><p>Filter the documented enterprise leads below. The directory will grow as county committees submit business information.</p></div></div>
+ <form action="/businesses/discover" method="get" role="search" className="mcd-form"><label>Business or service<input name="q" defaultValue={q} placeholder="e.g. food manufacturing"/></label><label>County<select name="county" defaultValue={county}><option value="">All counties</option>{countyNames.map(c=><option key={c}>{c}</option>)}</select></label><label>Sector<select name="sector" defaultValue={sector}><option value="">All sectors</option>{sectors.map(s=><option key={s}>{s}</option>)}</select></label><button className="mcd-action" type="submit">Search</button><Link className="mcd-action secondary" href="/businesses/discover">Reset</Link></form>
+ <p className="mcd-source" style={{marginBottom:16}}>{results.length} documented {results.length===1?"enterprise":"enterprises"}{county?" in "+county:""}</p>
+ {results.length?<div className="mcd-grid">{results.map(b=><article className="mcd-card mcd-card-copy" key={b.name}><p className="mcd-kicker">{b.sector}</p><h3>{b.name}</h3><p><strong>{b.location}</strong></p><Link href={`/centres/${countySlug(b.county)}`}>{b.county} County</Link><p>{b.description}</p><a href={b.source} target="_blank" rel="noopener noreferrer">View public source <ArrowUpRight size={15} style={{display:"inline"}}/></a></article>)}</div>:<div className="mcd-note"><strong>No matching public leads yet.</strong> Try another county or sector, or <Link href="/contact">share a business lead with the Chamber</Link>. A missing listing does not mean that a county has no businesses.</div>}
+ </div></section>
+ <section className="mcd-section"><div className="bp-shell"><div className="mcd-heading"><div><p className="mcd-kicker">Kingdom commercial ecosystem</p><h2>Buganda’s enterprises &amp; institutions</h2><p>Selected organisations in BICUL’s publicly listed subsidiary network. These operate across sectors and are not assigned to a county without reliable location information.</p></div></div><div className="mcd-grid">{kingdomEnterprises.map(b=><article key={b.name} className="mcd-card mcd-card-copy"><p className="mcd-kicker">{b.sector}</p><h3>{b.name}</h3></article>)}</div><p className="mcd-note"><a href="https://bicul.co.ug/subsidiaries/" target="_blank" rel="noopener noreferrer">Explore BICUL’s official subsidiary list</a> · <Link href="/kingdom/institutions">Kingdom institutions</Link></p></div></section>
+ <section className="mcd-section mcd-tint"><div className="bp-shell"><h2>Make your business discoverable</h2><p style={{marginTop:10}}>Share your county, business profile and contact details through the Chamber for review.</p><div className="mcd-actions"><Link className="mcd-action" href="/membership/apply">Apply for membership</Link><Link className="mcd-action secondary" href="/contact">Contact the Chamber</Link></div></div></section>
+ </main></Shell>;
+}

@@ -40,6 +40,7 @@ import "./content-hub.css";
 import "./premium-refinement.css";
 import "./art-direction.css";
 import "./official-brand.css";
+import "./commerce-discovery.css";
 import { ChamberScrollMotion } from "./ChamberScrollMotion";
 export const metadata: Metadata = {
   title: "Mengo Chamber of Commerce | Connecting Commerce. Building Prosperity.",

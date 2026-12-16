@@ -31,14 +31,15 @@ const navigation: NavigationItem[] = [
   ] },
   { label: "Economy", href: "/economy", items: [
     { label: "Economic Sectors", href: "/economy/sectors", description: "Sectors, institutions and context" },
-    { label: "Business Directory", href: "/businesses", description: "Enterprise and sector information" },
+    { label: "Discover Businesses", href: "/businesses/discover", description: "Find enterprises by traditional county and sector" },
+    { label: "Chamber Directory", href: "/businesses", description: "Chamber-approved business listings" },
     { label: "SACCOs & Cooperatives", href: "/cooperatives", description: "Cooperative enterprise discovery" },
-    { label: "Commercial Centres", href: "/commercial-centres", description: "Markets and trading areas" },
+    { label: "Kabaka’s Markets & Centres", href: "/commercial-centres", description: "Royal markets and commercial trading destinations" },
     { label: "Economic Map", href: "/economic-map", description: "Regional business geography" },
-    { label: "Regional Chamber Clusters", href: "/centres", description: "Interact with the six Amabendobendo and 18 Ssaza" },
+    { label: "Business by County", href: "/centres", description: "Explore all 18 Masaza and regional business links" },
   ] },
   { label: "Invest", href: "/invest", items: [
-    { label: "Trade & Investment", href: "/invest", description: "Sectors, partnerships and market links" },
+    { label: "Kingdom Investment Portfolio", href: "/invest", description: "Published BICUL opportunities and investment locations" },
     { label: "Trade Opportunities", href: "/opportunities", description: "Trade and partnership information" },
     { label: "Investor Enquiries", href: "/contact?subject=investment", description: "Start an investment conversation" },
   ] },
@@ -110,7 +111,7 @@ export function Header() {
 const footerColumns = [
   { title: "Discover", links: [["Our Kingdom", "/kingdom"], ["Buganda Economy", "/economy"], ["Investment & Opportunities", "/invest"], ["News & Events", "/insights"], ["Economic Map", "/economic-map"]] },
   { title: "The Chamber", links: [["Our Story & Mandate", "/about"], ["Membership", "/membership"], ["Services", "/services"], ["Our Strategy", "/strategy"], ["Contact", "/contact"]] },
-  { title: "Resources", links: [["Publications", "/publications"], ["Business Directory", "/businesses"], ["Commercial Centres", "/commercial-centres"], ["Accessibility", "/accessibility"], ["Privacy", "/privacy"]] },
+  { title: "Resources", links: [["Publications", "/publications"], ["Discover Businesses", "/businesses/discover"], ["Business by County", "/centres"], ["Kabaka’s Markets", "/commercial-centres"], ["Accessibility", "/accessibility"], ["Privacy", "/privacy"]] },
 ];
 
 export function Footer() { return <footer className="bp-footer"><div className="bp-shell"><div className="bp-footer-grid"><div className="bp-footer-brand"><Brand/><p>Mengo Chamber of Commerce Limited is a business-facing institution that helps showcase, connect and enable enterprise participation across Buganda.</p><Link href="/contact" className="bp-footer-contact">Contact information <ArrowRight size={15}/></Link></div>{footerColumns.map((column) => <div key={column.title}><h2>{column.title}</h2>{column.links.map(([label, href]) => <Link href={href} key={href}>{label}</Link>)}</div>)}<div className="bp-footer-note"><h2>Stay informed</h2><p>Explore the Chamber's business themes, event information and publications.</p><Link href="/insights">Explore news and insights <ArrowRight size={15}/></Link></div></div><div className="bp-footer-bottom"><span>© 2026 Mengo Chamber of Commerce Limited. All rights reserved.</span><Link href="/terms">Terms of use</Link></div></div></footer>; }
