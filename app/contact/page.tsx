@@ -75,5 +75,5 @@ export default function Contact() {
       }
     ]
   }
-]} action={{"label":"Explore membership","href":"/membership"}} />;
+]} action={{ label: "Explore membership", href: "/membership", photo: realPhotos.ceoRetreatGroup }} />;
 }

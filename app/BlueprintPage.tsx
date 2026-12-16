@@ -26,7 +26,7 @@ export type BlueprintPageProps = {
   gallery?: Array<{ photo: ChamberPhoto; label: string }>;
   source?: { label: string; href: string };
   sections: ContentSection[];
-  action?: { label: string; href: string };
+  action?: { label: string; href: string; photo?: ChamberPhoto };
 };
 
 export function BlueprintPage({ eyebrow, title, description, heroImage, leadPhoto, image, feature, featurePlacement = "before-content", presentation = "classic", kingdomTheme, imageCaption, gallery, source, sections, action }: BlueprintPageProps) {
@@ -91,10 +91,16 @@ export function BlueprintPage({ eyebrow, title, description, heroImage, leadPhot
         </section>}
         </Fragment>
       )}</div>
-      {action && <section className="bp-editorial-cta"><div className="bp-shell"><div>
-        <p className="bp-eyebrow">RELATED INFORMATION</p>
-        <h2>{action.label}</h2>
-        </div><Link href={action.href} aria-label={`Continue: ${action.label}`}>Continue <ArrowUpRight size={18} aria-hidden="true" /></Link></div></section>}
+      {action && <section className={`bp-editorial-cta${action.photo ? " bp-editorial-cta--photo" : ""}`}>
+        {action.photo && <div className="bp-editorial-cta-photo" aria-hidden="true">
+          <ResponsivePhoto photo={action.photo} width={1800} height={1200} sizes="(max-width:700px) 100vw, 68vw" />
+        </div>}
+        <div className="bp-shell"><div>
+          <p className="bp-eyebrow">RELATED INFORMATION</p>
+          <h2>{action.label}</h2>
+        </div><Link href={action.href} aria-label={`Continue: ${action.label}`}>Continue <ArrowUpRight size={18} aria-hidden="true" /></Link></div>
+        {action.photo?.credit && <div className="bp-editorial-cta-credit">Photo<PhotoCredit photo={action.photo} /></div>}
+      </section>}
     </main>
   </Shell>;
 }
