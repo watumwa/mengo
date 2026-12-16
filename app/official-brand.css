@@ -1,9 +1,6 @@
-/*
- * Navy-background treatment of the exact official client-supplied lockup.
- * The unmodified original stays in /images/mengo-chamber-logo.webp. The
- * presentation filter removes its pale canvas and maps navy ink to ivory
- * while retaining the gold details. No artwork is generated or substituted.
- */
+/* The official blue-and-gold logo is displayed unaltered in the light
+   masthead. Its original pale canvas matches the navigation surface.
+   The existing dark-background presentation is retained only in the footer. */
 .bp-brand-filter-defs {
   position: absolute;
   width: 0;
@@ -18,9 +15,8 @@
   margin-block: 8px;
   max-width: 100%;
   line-height: 0;
-  border-radius: 3px;
-  background: #f1f1f1;
-  overflow: hidden;
+  background: transparent;
+  overflow: visible;
 }
 .bp-footer .bp-brand--official {
   display: block;
@@ -50,24 +46,21 @@
   outline-offset: 4px;
 }
 @supports (filter: url("#mengo-brand-on-navy")) {
-  .bp-header .bp-nav > .bp-brand--official,
   .bp-footer .bp-brand--official {
     background: transparent;
     overflow: visible;
     border-radius: 0;
   }
-  .bp-header .bp-nav > .bp-brand--official img,
   .bp-footer .bp-brand--official img {
     filter: url("#mengo-brand-on-navy");
   }
   /* Render the supplied tagline as real text, at the original location.
      Only the tagline area is clipped; the complete shield/emblem remains. */
   @supports (clip-path: polygon(0 0,100% 0,100% 100%,0 100%)) and (font-size: 1cqw) {
-    .bp-header .bp-nav > .bp-brand--official img,
     .bp-footer .bp-brand--official img {
       clip-path: polygon(0 0,100% 0,100% 79%,21.6% 79%,21.6% 100%,0 100%);
     }
-    .bp-brand--official .bp-brand-tagline {
+    .bp-footer .bp-brand--official .bp-brand-tagline {
       display: flex;
       justify-content: space-between;
       align-items: center;
@@ -108,4 +101,78 @@
   .bp-header .bp-nav > .bp-brand--official img,
   .bp-footer .bp-brand--official img { filter: none; clip-path: none; }
   .bp-brand--official .bp-brand-tagline { display: none; }
+}
+
+/* Light masthead — shared by all Blueprint pages. Keep dark navy as the
+   identity and utility colour; the primary navigation needs a light canvas
+   so the supplied full-colour logo does not appear inside a separate tile. */
+.bp-header .bp-nav-wrap {
+  background: #f1f1f1;
+  border-bottom: 1px solid #d5d9df;
+  box-shadow: 0 4px 18px rgb(11 32 66 / .075);
+}
+.bp-header .bp-utility-bar {
+  background: #0b2042;
+  color: #f1f1f1;
+  border-bottom: 1px solid #0b2042;
+}
+.bp-header .bp-utility-content,
+.bp-header .bp-utility-content .bp-utility-translation,
+.bp-header .bp-utility-content .bp-utility-contact {
+  color: #f1f1f1;
+}
+.bp-header .bp-utility-content p .bp-utility-separator { color: #e8b94b; }
+.bp-header .bp-utility-content .bp-utility-contact:hover { color: #f1d17b; }
+.bp-header .bp-nav > .bp-brand--official img {
+  filter: none;
+  clip-path: none;
+  mix-blend-mode: normal;
+}
+.bp-header .bp-brand--official .bp-brand-tagline { display: none; }
+.bp-header .bp-desktop-nav :is(.bp-nav-link, .bp-nav-trigger) {
+  color: #0b2042;
+  background: transparent;
+}
+.bp-header .bp-desktop-nav :is(.bp-nav-link, .bp-nav-trigger):is(:hover, [aria-current], [aria-expanded=true]) {
+  color: #123d70;
+  background: transparent;
+}
+.bp-header .bp-desktop-nav :is(.bp-nav-link, .bp-nav-trigger)::after {
+  background: #a47b39;
+  height: 2px;
+}
+.bp-header .bp-desktop-nav :is(.bp-nav-link, .bp-nav-trigger):is([aria-current], [aria-expanded=true])::after {
+  background: #a47b39;
+  height: 2px;
+  opacity: 1;
+  transform: scaleX(1);
+}
+.bp-header .bp-nav-actions :is(.bp-search-button, .bp-menu-button) {
+  color: #0b2042;
+  background: transparent;
+  border: 1px solid #bcc7d5;
+  border-radius: 6px;
+}
+.bp-header .bp-nav-actions :is(.bp-search-button, .bp-menu-button):hover {
+  color: #0b2042;
+  background: #e7ebef;
+  border-color: #8c9caf;
+}
+.bp-header .bp-nav-actions .bp-join-button {
+  color: #0b2042;
+  background: #e8b94b;
+  border-color: #cc9f38;
+}
+.bp-header .bp-nav-actions .bp-join-button:hover {
+  color: #0b2042;
+  background: #f1ca6a;
+  border-color: #cc9f38;
+}
+.bp-header .bp-nav :is(a, button):focus-visible {
+  outline: 2px solid #123d70;
+  outline-offset: 3px;
+}
+.bp-header .bp-utility-contact:focus-visible {
+  outline: 2px solid #e8b94b;
+  outline-offset: 3px;
 }
