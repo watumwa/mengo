@@ -39,14 +39,15 @@ import "./featured-news.css";
 import "./content-hub.css";
 import "./premium-refinement.css";
 import "./art-direction.css";
+import "./official-brand.css";
 import { ChamberScrollMotion } from "./ChamberScrollMotion";
 export const metadata: Metadata = {
   title: "Mengo Chamber of Commerce | Connecting Commerce. Building Prosperity.",
   description: "Connecting commercial centres, traders, enterprises and market opportunities in Buganda and beyond.",
   icons: {
-    icon: [{ url: "/images/buganda-kingdom-crest-mark.png", type: "image/png" }],
-    shortcut: "/images/buganda-kingdom-crest-mark.png",
-    apple: [{ url: "/images/buganda-kingdom-crest-mark.png", type: "image/png" }],
+    icon: [{ url: "/images/mengo-chamber-icon.png", type: "image/png", sizes: "192x192" }],
+    shortcut: "/images/mengo-chamber-icon.png",
+    apple: [{ url: "/images/mengo-chamber-icon.png", type: "image/png", sizes: "192x192" }],
   },
 };
 export default function RootLayout({ children }: Readonly<{children: React.ReactNode}>) { return <html lang="en"><body>{children}<ChamberScrollMotion /></body></html>; }

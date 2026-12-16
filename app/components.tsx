@@ -51,8 +51,18 @@ const navigation: NavigationItem[] = [
 ];
 
 function Brand({ onClick, compact = false }: { onClick?: () => void; compact?: boolean }) {
-  const crest = compact ? "/images/buganda-kingdom-crest-mark.png" : "/images/buganda-kingdom-crest.png";
-  return <Link href="/" className={compact ? "bp-brand bp-brand-compact" : "bp-brand"} onClick={onClick} aria-label="Mengo Chamber of Commerce Limited home"><Image src={crest} alt="" width={64} height={64} priority /><span><strong>Mengo Chamber</strong><b>of Commerce Limited</b></span></Link>;
+  return (
+    <Link href="/" className={`bp-brand bp-brand--official${compact ? " bp-brand-compact" : ""}`} onClick={onClick} aria-label="Mengo Chamber of Commerce Limited home">
+      <Image
+        src="/images/mengo-chamber-logo.webp"
+        alt="Mengo Chamber of Commerce — Twezimbe | Uplifting Livelihoods"
+        width={635}
+        height={211}
+        sizes={compact ? "(max-width: 700px) 204px, (max-width: 1320px) 214px, 240px" : "260px"}
+        priority={compact}
+      />
+    </Link>
+  );
 }
 
 export function Header() {
