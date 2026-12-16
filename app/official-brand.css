@@ -139,6 +139,52 @@
   .bp-header .bp-nav > .bp-brand--official img { filter: none; }
 }
 .bp-header .bp-brand--official .bp-brand-tagline { display: none; }
+
+/* A readable, warm gold halo on the original brand motto. On capable
+   browsers render the motto as sharp text rather than enlarging the
+   compressed lettering embedded in the image. The shield, globe and
+   wordmark are retained from the supplied artwork. */
+@supports (clip-path: polygon(0 0,100% 0,100% 100%,0 100%)) and (font-size: 1cqw) {
+  .bp-header .bp-nav > .bp-brand--official img {
+    clip-path: polygon(0 0,100% 0,100% 79%,21.6% 79%,21.6% 100%,0 100%);
+  }
+  .bp-header .bp-brand--official .bp-brand-tagline {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: absolute;
+    inset-inline-start: 22.5%;
+    inset-inline-end: 3.5%;
+    bottom: 7.5%;
+    gap: .35em;
+    color: #805515;
+    font: 750 3.65cqw/1.15 Manrope, Arial, sans-serif;
+    letter-spacing: .025em;
+    white-space: nowrap;
+    pointer-events: none;
+    text-shadow:
+      0 0 .22em rgba(255, 218, 126, .85),
+      0 0 .55em rgba(237, 176, 53, .62),
+      0 0 .95em rgba(237, 176, 53, .30);
+  }
+  .bp-header .bp-brand-tagline-divider { color: #94671d; opacity: 1; }
+  .bp-footer .bp-brand--official .bp-brand-tagline {
+    text-shadow:
+      0 0 3px rgba(246, 204, 97, .72),
+      0 0 8px rgba(232, 185, 75, .44);
+  }
+}
+/* The original embedded motto is the fallback in both print and
+   forced-colors mode. Avoid duplicate text or clipping in these modes. */
+@media print, (forced-colors: active) {
+  .bp-header .bp-nav > .bp-brand--official img,
+  .bp-footer .bp-brand--official img { filter: none; clip-path: none; }
+  .bp-header .bp-brand--official .bp-brand-tagline,
+  .bp-footer .bp-brand--official .bp-brand-tagline {
+    display: none;
+    text-shadow: none;
+  }
+}
 .bp-header .bp-desktop-nav :is(.bp-nav-link, .bp-nav-trigger) {
   color: #0b2042;
   background: transparent;
