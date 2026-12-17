@@ -116,11 +116,16 @@ export default function HomePage() {
       </section>
       <LatestChamberUpdates />
       <section className={styles.membership} aria-labelledby="mc-home-membership-title">
+        <div className={styles.membershipBackdrop} aria-hidden="true">
+          <ResponsivePhoto photo={{ ...realPhotos.homeMembershipPartnership, position: undefined }} width={1280} height={960} sizes="100vw" />
+        </div>
         <div className={`bp-shell ${styles.membershipGrid}`}>
           <div><p className={styles.kicker}>Membership</p><h2 id="mc-home-membership-title">Be part of the Chamber.</h2></div>
           <div><p>Connect with enterprises, institutions and partners working to expand commercial opportunity and improve livelihoods across Buganda and beyond.</p><div className={styles.links}><Link href="/membership/apply" className={styles.goldLink}>Apply to join <ArrowRight size={17} aria-hidden="true" /></Link><Link href="/membership" className={styles.outlineLink}>Explore membership <ArrowUpRight size={16} aria-hidden="true" /></Link></div></div>
         </div>
+        <p className={styles.membershipPhotoNote}>Henan Chamber leadership ceremony, Kololo · <a href="https://bugandauk.com/en/news/buganda-news/china-henan-chamber-commerce-new-leadership-sun-zhongyi-kampala-2026" target="_blank" rel="noopener noreferrer">Photo source</a></p>
       </section>
     </main>
   </Shell>;
 }
+

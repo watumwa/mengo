@@ -371,5 +371,10 @@ export const realPhotos = {
     position: "center 55%",
     credit: { author: "Jiame Josh", source: "https://commons.wikimedia.org/wiki/File:Shores_of_Lake_Victoria_at_Ssese_Islands.jpg", license: "CC BY-SA 4.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/" },
   },
+  homeMembershipPartnership: {
+    src: "/images/membership/henan-chamber-partnership.webp",
+    alt: "Business representatives attending the China Henan Chamber of Commerce leadership ceremony in Kololo, Kampala",
+    position: "center 26%",
+  },
 } satisfies Record<string, ChamberPhoto>;
 
