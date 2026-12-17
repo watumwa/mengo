@@ -58,9 +58,9 @@ export const realPhotos = {
     alt: "Portrait of Omuk. John Fred Freeman Kiyimba, Chairman of Mengo Chamber of Commerce",
     position: "center 22%",
   },
-  chamberViceChairKayiwa: {
-    src: "/images/leadership/chamber/steven-kayiwa.jpg",
-    alt: "Portrait of Owek. Steven Kayiwa, Vice Chairman of Mengo Chamber of Commerce",
+  chamberMemberRobertNsereko: {
+    src: "/images/leadership/chamber/robert-nsereko.jpg",
+    alt: "Portrait of Omuk. Robert Nsereko, Mengo Chamber of Commerce board member",
     position: "center 22%",
   },
   chamberMemberSarahSsemanda: {

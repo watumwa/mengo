@@ -12,11 +12,11 @@ import "./leadership.css";
 type Leader = { name: string; role: string; photo?: ChamberPhoto; affiliation?: string };
 
 const chair: Leader = { name: "Omuk. John Fred Freeman Kiyimba", role: "Chairman", photo: realPhotos.chamberChairKiyimba };
-const vice: Leader = { name: "Owek. Steven Kayiwa", role: "Vice Chairman", photo: realPhotos.chamberViceChairKayiwa };
+const vice: Leader = { name: "Owek. Steven Kayiwa", role: "Vice Chairman" };
 const members: Leader[] = [
   { name: "Omuk. Sarah Kironde Ssemanda", role: "Board Member", photo: realPhotos.chamberMemberSarahSsemanda },
   { name: "Owek. Ritah Namyalo Waggwa", role: "Board Member" },
-  { name: "Omuk. Robert Nsereko", role: "Board Member" },
+  { name: "Omuk. Robert Nsereko", role: "Board Member", photo: realPhotos.chamberMemberRobertNsereko },
   { name: "Muk. Mugere Musa", role: "Board Member", photo: realPhotos.chamberMemberMusaMugere },
 ];
 const secretary: Leader = { name: "Francis Asisi Kimbowa", role: "Company Secretary", affiliation: "Buganda Royal Law Chambers" };
@@ -93,3 +93,4 @@ export default function Leadership() {
     </main>
   </Shell>;
 }
+
