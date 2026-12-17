@@ -72,7 +72,7 @@ const destinations: Destination[] = [
     "description": "A waterfall and cultural landscape associated with Buganda’s oral traditions, offering a connection between nature and heritage.",
     "source": "https://www.kf.or.ug/kabakas-trail-2/",
     "photo": {
-      "file": "Ssezibwa Falls, Mukono District, Uganda.jpg",
+      "file": "Ssezibwa Falls from Below, Mukono District.jpg",
       "author": "Ssemmanda will",
       "license": "CC BY-SA 4.0"
     }
@@ -173,3 +173,4 @@ export function HeritageDestinations() {
     </div>
   </section>;
 }
+
