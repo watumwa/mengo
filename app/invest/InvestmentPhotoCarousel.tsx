@@ -99,18 +99,19 @@ export function InvestmentPhotoCarousel({ label, slides }: { label: string; slid
             />
           </div>
         ))}
+      </div>
+      <figcaption className={styles.caption}>
+        <div className={styles.captionText} aria-live={rotating ? "off" : "polite"} aria-atomic="true">
+          {slides.map(({ photo, caption }, index) => (
+            <div key={photo.src} className={styles.captionSlide} data-active={index === active} aria-hidden={index !== active} inert={index !== active}>
+              {caption}<PhotoCredit photo={photo} />
+            </div>
+          ))}
+        </div>
         <div className={styles.controls} role="group" aria-label={`${label} slideshow controls`}>
-          <div className={styles.dots} role="group" aria-label="Choose photograph">
-            {slides.map(({ photo }, index) => (
-              <button
-                type="button"
-                key={photo.src}
-                aria-label={`Show photograph ${index + 1} of ${slides.length}`}
-                aria-current={index === active ? "true" : undefined}
-                onClick={() => choose(index)}
-              ><span /></button>
-            ))}
-          </div>
+          <span className={styles.position} aria-label={`Photograph ${active + 1} of ${slides.length}`}>
+            {active + 1} / {slides.length}
+          </span>
           <div className={styles.actions}>
             <button type="button" onClick={() => choose(active - 1)} aria-label="Previous photograph" title="Previous photograph">
               <ChevronLeft size={17} aria-hidden="true" />
@@ -126,13 +127,6 @@ export function InvestmentPhotoCarousel({ label, slides }: { label: string; slid
             </button>
           </div>
         </div>
-      </div>
-      <figcaption className={styles.caption} aria-live={rotating ? "off" : "polite"} aria-atomic="true">
-        {slides.map(({ photo, caption }, index) => (
-          <div key={photo.src} className={styles.captionSlide} data-active={index === active} aria-hidden={index !== active} inert={index !== active}>
-            {caption}<PhotoCredit photo={photo} />
-          </div>
-        ))}
       </figcaption>
     </figure>
   );
