@@ -17,13 +17,13 @@ const chains: {title:string;description:string;opportunity:string;photo:ChamberP
     "title": "Food crops & horticulture",
     "description": "Maize, beans, cassava, sweet potatoes, fruits and vegetables support food security and supply urban and regional markets.",
     "opportunity": "Quality seed, irrigation, aggregation, storage, cold chains and processing.",
-    "photo": commonsPhoto("Maize garden 1.jpg","7/71","Denis kasozi","Maize cultivation in Uganda.","center","CC BY 4.0")
+    "photo": realPhotos.sectorMaize
   },
   {
     "title": "Livestock (Obulunzi)",
     "description": "Cattle, goats and pigs support meat production and household enterprise.",
     "opportunity": "Animal feed, breeding, veterinary care, meat processing and market access.",
-    "photo": commonsPhoto("Urban Livestock Farming 01.jpg","0/07","Ssemmanda will","Cattle farming in Kireka, Uganda.")
+    "photo": realPhotos.sectorLivestock
   },
   {
     "title": "Dairy (Amata)",
@@ -35,7 +35,7 @@ const chains: {title:string;description:string;opportunity:string;photo:ChamberP
     "title": "Poultry (Enkoko)",
     "description": "Egg and broiler production support commercial farms and smaller enterprises, from hatcheries to retail markets.",
     "opportunity": "Chicks, feed, housing, animal health, egg grading and poultry processing.",
-    "photo": discoveryPhotos.poultry
+    "photo": realPhotos.sectorPoultry
   },
   {
     "title": "Fisheries & aquaculture (Obuvubi)",

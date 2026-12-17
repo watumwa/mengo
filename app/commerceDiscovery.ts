@@ -74,7 +74,6 @@ export const discoveryPhotos = {
   hospital: commonsPhoto("Aerial view of old Mulago Hospital in Uganda.jpg","e/ed","Tusk media","Aerial view of Old Mulago Hospital — health infrastructure context, not a proposed BICUL site"),
   property: commonsPhoto("Apartment and office building with car park in Naguru, 2022.jpg","f/f8","Micheal Kaluba","A residential and office building in Naguru, Kampala — contextual real estate, not a BICUL development"),
   dairy: commonsPhoto("Mark Milking.jpg","c/c5","Timothy Akolamazima","Milking a cow on a farm in Uganda"),
-  poultry: commonsPhoto("Nabbaale in her broiler poultry farm.jpg","6/62","Emmanuel Ssekaggo","Nabbaale at her broiler poultry farm in Uganda"),
 };
 
 export const countyPhotos: Partial<Record<string, ChamberPhoto>> = {

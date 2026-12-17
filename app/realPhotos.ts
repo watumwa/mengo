@@ -5,6 +5,7 @@ export type ChamberPhoto = {
   fit?: "cover" | "contain";
   fallbackSources?: string[];
   credit?: { author: string; source: string; license: string; licenseUrl: string };
+  sourceCredit?: { label: string; href: string };
 };
 
 /*
@@ -343,9 +344,27 @@ export const realPhotos = {
   },
   sectorEducation: {
     src: "/images/sectors/education.webp",
-    alt: "Students studying at Makerere University’s Freedom Square, Kampala",
+    alt: "Buganda Royal Institute of Business and Technical Education campus, Kakeeka, Mengo",
+    position: "center 49%",
+    sourceCredit: { label: "Buganda Royal Institute — official gallery", href: "https://bribte.ac.ug/gallery.html" },
+  },
+  sectorMaize: {
+    src: "/images/sectors/maize.webp",
+    alt: "A farmer examining mature maize plants in Uganda",
+    position: "center 51%",
+    credit: { author: "Emmanuel Ssekaggo", source: "https://commons.wikimedia.org/wiki/File:A_man_in_his_maize_garden_01.jpg", license: "CC BY-SA 4.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/" },
+  },
+  sectorLivestock: {
+    src: "/images/sectors/livestock.webp",
+    alt: "A herd of cattle grazing on green pasture in Lira, Uganda",
     position: "center 58%",
-    credit: { author: "MUSINGUZI JAMIL", source: "https://commons.wikimedia.org/wiki/File:Students_makerere.jpg", license: "CC BY-SA 4.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/" },
+    credit: { author: "Ssemmanda will", source: "https://commons.wikimedia.org/wiki/File:Mixed_Herd_Grazing_in_Lira_%E2%80%93_Colors_and_Cattle_of_the_North.jpg", license: "CC BY-SA 4.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/" },
+  },
+  sectorPoultry: {
+    src: "/images/sectors/poultry.webp",
+    alt: "Layer chickens feeding in a Ugandan poultry farm",
+    position: "center 60%",
+    credit: { author: "Ssemmanda will", source: "https://commons.wikimedia.org/wiki/File:Layer_Chicken_feeding_03.jpg", license: "CC BY-SA 4.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/" },
   },
   sectorHealthcare: {
     src: "/images/sectors/healthcare.webp",
