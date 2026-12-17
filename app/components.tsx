@@ -121,9 +121,6 @@ const footerColumns = [
 ];
 
 function FooterSocialLinks() {
-  const hasActiveProfiles = socialProfiles.some(({ href }) => href !== null);
-  const hasPendingProfiles = socialProfiles.some(({ href }) => href === null);
-
   return (
     <section className="bp-footer-social-section" aria-label="Social media">
       <h2>Social media</h2>
@@ -148,11 +145,6 @@ function FooterSocialLinks() {
           )
         )}
       </div>
-      {hasPendingProfiles && (
-        <p className="bp-footer-social-note">
-          {hasActiveProfiles ? "More profile links coming soon." : "Profile links coming soon."}
-        </p>
-      )}
     </section>
   );
 }
@@ -201,3 +193,4 @@ export function PageHero({ title, description, eyebrow = "Mengo Chamber of Comme
 
   return <section className={backgroundImage ? "bp-page-hero bp-page-hero--image" : "bp-page-hero"} style={style}><div className="bp-shell"><p className="bp-eyebrow">{eyebrow}</p><h1>{title}</h1><p>{description}</p></div></section>;
 }
+
