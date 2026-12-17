@@ -392,6 +392,24 @@ export const realPhotos = {
     position: "center 42%",
     sourceCredit: { label: "Mengo Hospital — official handover article", href: busimbiHealthCentreArticle },
   },
+  healthcareCentreExterior: {
+    src: "/images/sectors/busiimbi-health-centre-exterior.webp",
+    alt: "Visitors standing outside the Kabaka Muteesa II Health Centre IV in Busiimbi, Ssingo",
+    position: "center 45%",
+    sourceCredit: { label: "Mengo Hospital — Investment Company", href: "https://mengohospital.org/mengo-hospital-investment-company/" },
+  },
+  healthcareCentreWard: {
+    src: "/images/sectors/busiimbi-health-centre-ward.webp",
+    alt: "Hospital ward with beds and clinical equipment pictured by Mengo Hospital Investment Company",
+    position: "center 43%",
+    sourceCredit: { label: "Mengo Hospital — Investment Company", href: "https://mengohospital.org/mengo-hospital-investment-company/" },
+  },
+  healthcareEyeScreening: {
+    src: "/images/sectors/ssingo-eye-screening.webp",
+    alt: "Eye examination with a slit-lamp microscope, pictured in Mengo Hospital's report on new eye-screening equipment in Ssingo",
+    position: "center 48%",
+    sourceCredit: { label: "Mengo Hospital — Ssingo eye-screening report", href: "https://mengohospital.org/muteesa-ii-health-centre-iv-in-ssingo-receives-modern-eye-screening-machine/" },
+  },
   sectorInfrastructure: {
     src: "/images/sectors/infrastructure.webp",
     alt: "Urban development and property in Kampala",
@@ -409,6 +427,12 @@ export const realPhotos = {
     alt: "Television production cameras and presenters in a BBS Terefayina studio",
     position: "center 50%",
     sourceCredit: { label: "BICUL — Buganda Investment Profile, 2025 (BBS Terefayina, p. 24)", href: "https://bicul.co.ug/wp-content/uploads/2025/09/BUGANDAINVESTMENTPROFILEED32025.pdf#page=14" },
+  },
+  investmentK2Partnership: {
+    src: "/images/sectors/k2-airtel-partnership.webp",
+    alt: "K2 Telecom and Airtel representatives at the golden partnership announcement",
+    position: "center 38%",
+    sourceCredit: { label: "K2 Telecom — partnership announcement", href: "https://k2telecom.ug/k2-telecom-and-airtel-re-confirm-golden-partnership/" },
   },
   sectorTourism: {
     src: "/images/sectors/tourism.webp",
