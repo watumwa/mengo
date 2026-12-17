@@ -69,8 +69,6 @@ export const discoveryPhotos = {
   masaka: commonsPhoto("Masaka Central Market in Uganda 01.jpg","2/2c","BalukuBrian","Masaka Central Market, Uganda"),
   kasubi: commonsPhoto("Fruits stall in Kasubi market.jpg","0/08","Bruno ashimwe winks","A fresh produce stall at Kasubi Market, Kampala"),
   lake: commonsPhoto("Kabaka's Lake 2.jpg","4/47","Kateregga1","Kabaka's Lake, Kampala, before any proposed redevelopment"),
-  education: commonsPhoto("New face of Makerere University Main Building.jpg","c/cf","Cupcakes45","Makerere University’s Main Building — education sector context, not a proposed BICUL site"),
-  media: commonsPhoto("Eddy Kenzo in Record FM Uganda Studio.jpg","d/de","Jiame Josh","Eddy Kenzo in Record FM's Uganda studio — broadcasting sector context, not BBS or K2"),
   property: commonsPhoto("Apartment and office building with car park in Naguru, 2022.jpg","f/f8","Micheal Kaluba","A residential and office building in Naguru, Kampala — contextual real estate, not a BICUL development"),
   dairy: commonsPhoto("Mark Milking.jpg","c/c5","Timothy Akolamazima","Milking a cow on a farm in Uganda"),
 };

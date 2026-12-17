@@ -33,12 +33,6 @@ export const institutionPhotos: Record<string, InstitutionPhoto> = {
     "credit": "Lubiri High School Buloba · published campus photograph",
     "source": "https://x.com/LubiriHighSch/status/1619873498318647298"
   },
-  "Metropolitan International University": {
-    "src": "https://miu.ac.ug/wp-content/uploads/2025/06/miu-kla-scaled.jpg",
-    "alt": "Entrance to Metropolitan International University",
-    "credit": "Metropolitan International University · official website",
-    "source": "https://miu.ac.ug/"
-  },
   "Buganda Broadcasting Service (BBS Terefayina)": {
     "src": "https://pbs.twimg.com/amplify_video_thumb/2026618898922033152/img/lIlpHuit5BlKGJPW.jpg",
     "alt": "BBS Terefayina presenter and guest on a branded television studio set",
@@ -84,3 +78,4 @@ export const institutionPhotos: Record<string, InstitutionPhoto> = {
     "credit": "Chamber-supplied photograph"
   }
 };
+

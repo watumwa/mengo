@@ -368,6 +368,12 @@ export const realPhotos = {
     position: "center 60%",
     credit: { author: "Ssemmanda will", source: "https://commons.wikimedia.org/wiki/File:Layer_Chicken_feeding_03.jpg", license: "CC BY-SA 4.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/" },
   },
+  investmentEducation: {
+    src: "/images/sectors/buganda-royal-institute-mulondo.webp",
+    alt: "Kabaka Mulondo Building at Buganda Royal Institute of Business and Technical Education, Mengo",
+    position: "center 42%",
+    sourceCredit: { label: "Buganda Royal Institute — official gallery", href: "https://bribte.ac.ug/gallery.html" },
+  },
   sectorHealthcare: {
     src: "/images/sectors/healthcare.webp",
     alt: "Entrance to Kabaka Muteesa II Health Centre IV in Busiimbi, Ssingo, during the handover visit",
@@ -394,9 +400,15 @@ export const realPhotos = {
   },
   sectorMedia: {
     src: "/images/sectors/media.webp",
-    alt: "On air at Record FM radio studio, Uganda",
-    position: "center 42%",
-    credit: { author: "Jiame Josh", source: "https://commons.wikimedia.org/wiki/File:Sherry_Matovu_at_97.7_Record_FM_Radio_Uganda.jpg", license: "CC BY-SA 4.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/" },
+    alt: "Broadcasters and radio production equipment inside the 89.2 CBS FM studio",
+    position: "center 45%",
+    sourceCredit: { label: "BICUL — Buganda Investment Profile, 2025 (CBS FM, p. 25)", href: "https://bicul.co.ug/wp-content/uploads/2025/09/BUGANDAINVESTMENTPROFILEED32025.pdf#page=14" },
+  },
+  investmentMedia: {
+    src: "/images/sectors/bbs-production-studio.webp",
+    alt: "Television production cameras and presenters in a BBS Terefayina studio",
+    position: "center 50%",
+    sourceCredit: { label: "BICUL — Buganda Investment Profile, 2025 (BBS Terefayina, p. 24)", href: "https://bicul.co.ug/wp-content/uploads/2025/09/BUGANDAINVESTMENTPROFILEED32025.pdf#page=14" },
   },
   sectorTourism: {
     src: "/images/sectors/tourism.webp",

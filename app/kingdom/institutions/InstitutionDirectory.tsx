@@ -27,19 +27,18 @@ function InstitutionImage({ photo }: { photo: InstitutionPhoto }) {
 export function InstitutionDirectory() {
   const [category, setCategory] = useState("All");
   const [query, setQuery] = useState("");
-  const [relationship, setRelationship] = useState("All");
   useEffect(() => {
     const resetForSection = () => {
-      if (groups.some(group => "#"+group.id === window.location.hash)) { setCategory("All"); setQuery(""); setRelationship("All"); }
+      if (groups.some(group => "#"+group.id === window.location.hash)) { setCategory("All"); setQuery(""); }
     };
     window.addEventListener("hashchange", resetForSection);
     return () => window.removeEventListener("hashchange", resetForSection);
   }, []);
-  const filtered = institutions.filter(item => (category === "All" || item.category === category) && (relationship === "All" || (relationship === "KEF participants" ? item.relationship === "KEF participation" : item.relationship !== "KEF participation")) && [item.name,item.category,item.location,item.description,item.relationship,...(mediaDetails[item.name] ?? []).map(service=>service.title+" "+service.text)].join(" ").toLowerCase().includes(query.trim().toLowerCase()));
+  const filtered = institutions.filter(item => (category === "All" || item.category === category) && [item.name,item.category,item.location,item.description,item.relationship,...(mediaDetails[item.name] ?? []).map(service=>service.title+" "+service.text)].join(" ").toLowerCase().includes(query.trim().toLowerCase()));
   const renderCard = (item: (typeof institutions)[number]) => { const Icon=icons[item.category as keyof typeof icons] || Building2; return <article className={styles.card} key={item.name}>
     {institutionPhotos[item.name] && <InstitutionImage photo={institutionPhotos[item.name]} />}
     <div className={styles.meta}><span className={styles.icon}><Icon size={24} strokeWidth={1.7} aria-hidden="true"/></span><span className={styles.category}>{item.category}</span></div>
-    <h3>{item.name}</h3><p className={styles.relation}>{item.relationship === "KEF participation" ? "Kabaka Education Fund participant" : item.relationship}</p>
+    <h3>{item.name}</h3><p className={styles.relation}>{item.relationship}</p>
     {item.location && <p className={styles.location}><MapPin size={15} aria-hidden="true"/>{item.location}</p>}
     <p className={styles.description}>{item.description}</p>
     {mediaDetails[item.name] && <div className={styles.mediaServices}>{mediaDetails[item.name].map(service=><div className={styles.mediaService} key={service.title}><h4>{service.title}</h4><p>{service.text}</p><a href={service.href} target="_blank" rel="noopener noreferrer">{service.linkLabel} <ArrowUpRight size={14} aria-hidden="true"/></a></div>)}</div>}
@@ -49,11 +48,10 @@ export function InstitutionDirectory() {
     <div className="bp-shell">
       <div className={styles.heading}>
         <div><p className={styles.kicker}>Education and institutional development</p><h2 id="directory-title">Explore the institutions of Buganda</h2></div>
-        <p>Discover Kingdom schools, higher education, agencies and organisations, alongside institutions named in the Kabaka Education Fund's public reporting.</p>
+        <p>Discover schools, universities, agencies and organisations established by or institutionally affiliated with the Kingdom of Buganda.</p>
       </div>
       <div className={styles.controls}>
         <label className={styles.search}><span>Search institutions</span><span className={styles.inputWrap}><Search size={18} aria-hidden="true"/><input type="search" value={query} onChange={event => setQuery(event.target.value)} placeholder="Search by name, sector or location" /></span></label>
-        <label className={styles.relationship}><span>Institutional relationship</span><select value={relationship} onChange={event=>setRelationship(event.target.value)}><option>All</option><option>Kingdom institutions & initiatives</option><option>KEF participants</option></select></label>
       </div>
       <div className={styles.categories} role="group" aria-label="Filter by sector">{categories.map(item=><button key={item} type="button" aria-pressed={category===item} onClick={()=>setCategory(item)}>{item}</button>)}</div>
       <p className={styles.count} aria-live="polite">{filtered.length} of {institutions.length} directory entries</p>
@@ -61,8 +59,9 @@ export function InstitutionDirectory() {
         <h3 id={group.id+"-heading"} className={styles.groupHeading}>{group.title}</h3>
         {matches.length > 0 ? <div className={styles.grid}>{matches.map(renderCard)}</div> : <p className={styles.groupEmpty}>No matching entries in this section.</p>}
       </section>})}
-      {filtered.length===0 && <div className={styles.empty}><h3>No institutions match your search</h3><button type="button" onClick={()=>{setQuery("");setCategory("All");setRelationship("All")}}>Clear filters</button></div>}
-      <aside className={styles.note}><h3>Institutional information</h3><p>Kingdom institutions and Kabaka Education Fund participants are listed separately. Fund participation does not imply Kingdom ownership or eligibility for financial assistance. Please contact each institution for admissions and services.</p><a href="https://buganda.or.ug/agencies/" target="_blank" rel="noopener noreferrer">Official Kingdom agency directory <ArrowUpRight size={16} aria-hidden="true"/></a><a href="https://bicul.co.ug/subsidiaries/" target="_blank" rel="noopener noreferrer">BICUL institutional directory <ArrowUpRight size={16} aria-hidden="true"/></a></aside>
+      {filtered.length===0 && <div className={styles.empty}><h3>No institutions match your search</h3><button type="button" onClick={()=>{setQuery("");setCategory("All")}}>Clear filters</button></div>}
+      <aside className={styles.note}><h3>Institutional information</h3><p>This directory includes only institutions and initiatives with a documented Buganda Kingdom affiliation. Please contact each institution directly to confirm its current services and eligibility requirements.</p><a href="https://buganda.or.ug/agencies/" target="_blank" rel="noopener noreferrer">Official Kingdom agency directory <ArrowUpRight size={16} aria-hidden="true"/></a><a href="https://bicul.co.ug/subsidiaries/" target="_blank" rel="noopener noreferrer">BICUL institutional directory <ArrowUpRight size={16} aria-hidden="true"/></a></aside>
     </div>
   </section>
 }
+

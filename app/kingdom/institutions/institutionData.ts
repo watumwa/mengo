@@ -1,4 +1,5 @@
-// Public-source directory; relationship labels describe the evidence, not a legal ownership determination.
+// Only institutions and initiatives with a documented Buganda Kingdom affiliation.
+// Participation in a scholarship scheme alone does not establish institutional affiliation.
 export const institutions = [
   {
     "name": "Muteesa I Royal University",
@@ -231,51 +232,6 @@ export const institutions = [
     "relationship": "Kingdom education initiative",
     "location": null,
     "description": "Education assistance and an alumni network supporting learning opportunities.",
-    "website": null,
-    "source": "https://buganda.or.ug/abayizi-abasomerako-ku-nsawo-ya-kabaka-kabaka-education-fund-bazizza-omuzigo/"
-  },
-  {
-    "name": "Metropolitan International University",
-    "category": "Higher education",
-    "relationship": "KEF participation",
-    "location": null,
-    "description": "University named in the Kingdom’s report on Kabaka Education Fund participants.",
-    "website": null,
-    "source": "https://buganda.or.ug/abayizi-abasomerako-ku-nsawo-ya-kabaka-kabaka-education-fund-bazizza-omuzigo/"
-  },
-  {
-    "name": "Mengo School of Nursing and Midwifery",
-    "category": "Higher education",
-    "relationship": "KEF participation",
-    "location": null,
-    "description": "Health training institution named in the Kingdom’s report on education fund participants.",
-    "website": null,
-    "source": "https://buganda.or.ug/abayizi-abasomerako-ku-nsawo-ya-kabaka-kabaka-education-fund-bazizza-omuzigo/"
-  },
-  {
-    "name": "Synergy School of Health Sciences",
-    "category": "Higher education",
-    "relationship": "KEF participation",
-    "location": null,
-    "description": "Health sciences school named in the Kingdom’s report on education fund participants.",
-    "website": null,
-    "source": "https://buganda.or.ug/abayizi-abasomerako-ku-nsawo-ya-kabaka-kabaka-education-fund-bazizza-omuzigo/"
-  },
-  {
-    "name": "Mpigi Mixed High School",
-    "category": "Schools",
-    "relationship": "KEF participation",
-    "location": null,
-    "description": "Secondary school named in the Kingdom’s report on education fund participants.",
-    "website": null,
-    "source": "https://buganda.or.ug/abayizi-abasomerako-ku-nsawo-ya-kabaka-kabaka-education-fund-bazizza-omuzigo/"
-  },
-  {
-    "name": "St Jude SS Katende",
-    "category": "Schools",
-    "relationship": "KEF participation",
-    "location": null,
-    "description": "Secondary school named in the Kingdom’s report on education fund participants.",
     "website": null,
     "source": "https://buganda.or.ug/abayizi-abasomerako-ku-nsawo-ya-kabaka-kabaka-education-fund-bazizza-omuzigo/"
   }
