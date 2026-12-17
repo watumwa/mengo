@@ -25,7 +25,8 @@ export default function EconomySectors() {
       {
         "title": "Healthcare & community services",
         "photo": realPhotos.sectorHealthcare,
-        "text": "Medical services, community organisations and related supply chains."
+        "text": "Kingdom-led healthcare development includes the Kabaka Muteesa II Health Centre IV in Busiimbi, Ssingo, handed over to Mengo Hospital for management. Healthcare and community services support local livelihoods and related enterprises.",
+        "href": "/centres/ssingo#healthcare-development"
       },
       {
         "title": "Property & infrastructure",

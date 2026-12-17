@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { ArrowRight, ArrowUpRight } from "lucide-react";
 import { Shell } from "../../components";
 import { DiscoveryVisual } from "../../DiscoveryVisual";
+import { busimbiHealthCentreArticle, realPhotos } from "../../realPhotos";
 import { counties, publicBusinesses, biculPortfolio, biculProfile, countyPhotos } from "../../commerceDiscovery";
 
 type Props={params:Promise<{county:string}>};
@@ -28,6 +29,21 @@ export default async function CountyPage({params}:Props){
       <div className="mcd-note"><strong>Local business records are being collected.</strong> The Chamber has not yet published a sourced list of individual enterprises for {item.name} here. Businesses can submit details through <Link href="/membership/apply">membership registration</Link>, or contact the Chamber to be considered for the directory.</div>}
       <div className="mcd-actions"><Link href="/businesses" className="mcd-action">Chamber-approved directory</Link><Link href="/commercial-centres" className="mcd-action secondary">Markets &amp; commercial centres</Link></div>
     </div></section>
+    {item.name === "Ssingo" && <section className="mcd-section" id="healthcare-development" aria-labelledby="healthcare-development-title">
+      <div className="bp-shell">
+        <div className="mcd-heading"><div><p className="mcd-kicker">Kingdom-led community development</p><h2 id="healthcare-development-title">Healthcare development in Ssingo</h2><p>Discover a documented initiative strengthening healthcare infrastructure in the county.</p></div></div>
+        <article className="mcd-card mcd-county-health-feature">
+          <DiscoveryVisual photo={realPhotos.healthcareCountyVisit}/>
+          <div className="mcd-card-copy">
+            <h3>Kabaka Muteesa II Health Centre IV</h3>
+            <p><strong>Busiimbi, Mityana · Ssingo County</strong></p>
+            <p>The Buganda Kingdom handed over the health centre to Mengo Hospital for management in 2025. The project reflects the Kingdom’s commitment to improving access to healthcare and community wellbeing.</p>
+            <p>For current services and operational information, consult Mengo Hospital directly.</p>
+            <a href={busimbiHealthCentreArticle} target="_blank" rel="noopener noreferrer">Read the official handover story <ArrowUpRight size={15} aria-hidden="true" style={{display:"inline"}}/></a>
+          </div>
+        </article>
+      </div>
+    </section>}
     <section className="mcd-section mcd-tint"><div className="bp-shell"><div className="mcd-heading"><div><p className="mcd-kicker">Kingdom-led development</p><h2>Published investment leads</h2><p>Explore opportunities identified by the Kingdom’s investment arm, BICUL. These are proposals or opportunities, not a claim that development is complete.</p></div></div>
     <div className="mcd-grid two"><article className="mcd-card mcd-card-copy"><h3>Sports &amp; recreation infrastructure</h3><p>BICUL’s third investment profile identifies {item.sportsSites.join(" and ")} in {item.name} for proposed sports infrastructure.</p><a href={biculProfile} target="_blank" rel="noopener noreferrer">Read the investment profile <ArrowUpRight size={15} style={{display:"inline"}}/></a></article>
       <article className="mcd-card mcd-card-copy"><h3>County cooperative finance</h3><p>BICUL’s investment profile also describes a county-based SACCO financing initiative. Contact the promoter to confirm the current programme and participating cooperatives.</p><a href={biculProfile} target="_blank" rel="noopener noreferrer">Read the official project profile</a></article>

@@ -8,6 +8,8 @@ export type ChamberPhoto = {
   sourceCredit?: { label: string; href: string };
 };
 
+export const busimbiHealthCentreArticle = "https://mengohospital.org/buganda-kingdom-hands-over-kabaka-edward-muteesa-ii-health-center-iv-in-busiimbi-mityana/";
+
 /*
  * Original client-supplied and credited public photographs. Contextual Buganda
  * images must not be represented as photographs of Chamber programmes or members.
@@ -368,9 +370,21 @@ export const realPhotos = {
   },
   sectorHealthcare: {
     src: "/images/sectors/healthcare.webp",
-    alt: "Kawempe General Hospital, Kampala, photographed in 2016",
-    position: "center 48%",
-    credit: { author: "Thorkild Tylleskar", source: "https://commons.wikimedia.org/wiki/File:Kawempe_General_Hospital_2016.jpg", license: "CC BY-SA 4.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/" },
+    alt: "Entrance to Kabaka Muteesa II Health Centre IV in Busiimbi, Ssingo, during the handover visit",
+    position: "center 23%",
+    sourceCredit: { label: "Mengo Hospital — official handover article", href: busimbiHealthCentreArticle },
+  },
+  healthcareHandover: {
+    src: "/images/sectors/busiimbi-hospital-handover.webp",
+    alt: "Delegation attending the handover of the Kabaka Muteesa II Health Centre IV in Busiimbi, Mityana",
+    position: "center 38%",
+    sourceCredit: { label: "Mengo Hospital — official handover article", href: busimbiHealthCentreArticle },
+  },
+  healthcareCountyVisit: {
+    src: "/images/sectors/busiimbi-hospital-visit.webp",
+    alt: "Delegates touring the Kabaka Muteesa II Health Centre IV in Ssingo during the handover",
+    position: "center 42%",
+    sourceCredit: { label: "Mengo Hospital — official handover article", href: busimbiHealthCentreArticle },
   },
   sectorInfrastructure: {
     src: "/images/sectors/infrastructure.webp",
