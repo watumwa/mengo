@@ -1,4 +1,4 @@
-Django>=5.2,<5.3
+Django>=5.2.20,<5.3
 djangorestframework>=3.16,<4
 django-cors-headers>=4.7,<5
 dj-database-url>=2.3,<3
